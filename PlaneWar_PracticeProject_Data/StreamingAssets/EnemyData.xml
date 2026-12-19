@@ -1,0 +1,69 @@
+<EnemyData>
+  <!-- Shooter.id 唯一。role 省略为 Minion，Wingman 为僚机。hp 为正整数。
+       prefab 是 Resources 内未激活的杂兵预制体路径，不带扩展名；僚机由 BattleMgr 的 Formation 槽位生成。
+       move 默认 Stationary 驻留，FlyThrough 沿负 Z 穿场，Patrol 从出生点左右巡航。
+       speed 默认 20 世界单位每秒，radius 默认 10 为单侧巡航距离，0 停留。
+       score 为每架杂兵或僚机被击毁的非负分数，默认 0。重生后可再得分，撞机、离屏和清场不计。Rule.attacks 以英文逗号分隔 PatternData 的 Volley.id。
+       trigger 默认 Timed；first 和 interval 默认 0，Timed 的 interval 必须大于 0，OnDeath 忽略二者。 -->
+  <!-- respawnDelay 为各僚机独立的重生秒数，省略或填 0 表示不复活；重生恢复配置血量和首次开火等待。 -->
+  <!-- 左右僚机与道中杂兵。Rule 只引用 Volley，可叠加，每条规则独立洗牌。
+       Timed 的 first 是首发延迟，interval 是重复间隔（秒）。
+       OnHit 的 interval 是反击冷却，0 表示每次命中都反击。致死命中也检查冷却。
+       OnDeath 仅血量归零时执行一次，与反击独立，离屏销毁无效。 -->
+  <!-- contactDamage 仅用于普通杂兵，Boss 忽略该值。杂兵撞机伤害，省略或 0 关闭。正数启用机身触发器，撞玩家自毁，
+       不触发 OnHit / OnDeath，避免贴身额外伤害。被玩家弹击毁仍执行原规则。 -->
+  <!-- 轨迹均在世界 XZ 平面。Diagonal 斜降，Curve 正弦下飞，DiagonalCurve 叠加两种横移。
+       穿场的 speed 是向下速度，drift 默认 0，正值每秒向出生点对侧横移相应距离，负值反向，居中出生正值向右。
+       radius 也是曲线的横向振幅，period 为往返周期，默认 3 游戏秒，必须为正。
+       Vertical 上下折返。Waypoints 依次访问至少两个 Point，x、z 是相对站位的世界偏移，默认 0，末点返回首点。
+       Stationary、Patrol、Vertical、Waypoints 可设 entrySpeed（世界单位/游戏秒），默认 0 直接出生。
+       正数从上沿或两侧上半区随机飞入，途中可受击和反击，Timed.first 从抵达起算。穿场机不设此值。
+       RandomGuard 仅供僚机，每次出场 50% 固定、25% 左右、25% 上下巡逻，radius 为单侧距离。
+       bullets 为逗号分隔的 BulletData 直线弹 ID，bulletPool 为 PatternData 的 Pool.id，二者互斥。
+       shotSpeed 指定抽取后的前进速度（世界单位/游戏秒），默认 0 沿用原弹种。正值须配置出生弹种，并高于开火时的最大机速（含斜降、曲线横移和入场反击）。
+       每架出生只抽一次并覆盖所有 Rule 的弹种，招式几何不变。都不填则按每次 Volley 自身设置抽取。 -->
+  <Shooter id="1" role="Wingman" move="RandomGuard" speed="24" radius="22" respawnDelay="12" hp="30" score="100"><Rule trigger="Timed" first="2" interval="6" attacks="301,302"/></Shooter>
+  <Shooter id="2" role="Wingman" move="RandomGuard" speed="24" radius="22" respawnDelay="12" hp="30" score="100"><Rule trigger="Timed" first="3" interval="6" attacks="301,302"/></Shooter>
+
+  <!-- 轻型穿场机。首段先展示直线，再引入横向移动。 -->
+  <Shooter id="12" shotSpeed="88" prefab="Model/Minion_12" hp="4" contactDamage="3" move="FlyThrough" speed="55" score="10" bullets="1,2,3,4">
+    <Rule trigger="Timed" first="0.6" interval="1.25" attacks="303"/>
+  </Shooter>
+  <Shooter id="14" shotSpeed="94" prefab="Model/Minion_12" hp="5" contactDamage="3" move="Diagonal" speed="53" drift="32" score="15" bullets="1,2,3,4">
+    <Rule trigger="Timed" first="0.7" interval="1.1" attacks="303"/>
+  </Shooter>
+  <Shooter id="15" shotSpeed="96" prefab="Model/Minion_13" hp="6" contactDamage="3" move="Curve" speed="46" radius="34" period="3.4" score="20" bullets="1,2,3,4">
+    <Rule trigger="Timed" first="0.8" interval="1" attacks="303"/>
+  </Shooter>
+  <!-- 重型穿场机。13 被击毁时放出弹环，16 在斜降中摆动。 -->
+  <Shooter id="13" shotSpeed="90" prefab="Model/Minion_13" hp="7" contactDamage="3" move="FlyThrough" speed="42" score="25" bulletPool="10">
+    <Rule trigger="OnDeath" attacks="305"/>
+  </Shooter>
+  <Shooter id="16" shotSpeed="108" prefab="Model/Minion_13" hp="8" contactDamage="3" move="DiagonalCurve" speed="44" drift="31" radius="25" period="3" score="30" bulletPool="10">
+    <Rule trigger="Timed" first="0.8" interval="0.95" attacks="303"/>
+  </Shooter>
+  <!-- 支援机。站位为入场终点，保留 11 的受击反击。 -->
+  <Shooter id="17" shotSpeed="90" prefab="Model/Minion_11" hp="10" contactDamage="3" move="Stationary" entrySpeed="135" score="30" bullets="1,2,3,4">
+    <Rule trigger="Timed" first="0.7" interval="2.4" attacks="304"/>
+  </Shooter>
+  <Shooter id="11" shotSpeed="104" prefab="Model/Minion_11" hp="12" contactDamage="3" move="Patrol" speed="48" radius="44" entrySpeed="98" score="40" bulletPool="10">
+    <Rule trigger="OnHit" interval="1.3" attacks="304"/>
+    <Rule trigger="Timed" first="1" interval="1.5" attacks="303"/>
+  </Shooter>
+  <Shooter id="18" shotSpeed="98" prefab="Model/Minion_11" hp="14" contactDamage="3" move="Vertical" speed="28" radius="26" entrySpeed="145" score="45" bulletPool="10">
+    <Rule trigger="Timed" first="0.8" interval="1.8" attacks="304"/>
+  </Shooter>
+  <Shooter id="19" shotSpeed="105" prefab="Model/Minion_11" hp="18" contactDamage="3" move="Waypoints" speed="68" entrySpeed="155" score="60" bulletPool="10">
+    <Point x="-95" z="-22"/><Point x="0" z="-42"/><Point x="95" z="-22"/><Point x="0" z="0"/>
+    <Rule trigger="Timed" first="0.7" interval="1.5" attacks="303,304"/>
+  </Shooter>
+  <!-- 冲锋机出生时从 1 至 4 抽一款直线弹，303 沿机头单发。机速和弹速同乘 pace，首发和间隔同乘 minionInterval。
+       20 从较远一侧沿出场时玩家横线冲刺（机身下沿不低于血条上沿），不转弯，换行可避开机体和子弹。
+       21 从上方整排下冲，首发留出飞入画面的时间，可击毁机体打开缺口。 -->
+  <Shooter id="20" prefab="Model/Minion_12" hp="14" contactDamage="2" move="SideRush" speed="88" score="30" bullets="1,2,3,4" shotSpeed="128">
+    <Rule trigger="Timed" first="0.65" interval="1.8" attacks="303"/>
+  </Shooter>
+  <Shooter id="21" prefab="Model/Minion_12" hp="4" contactDamage="1" move="FlyThrough" speed="96" score="10" bullets="1,2,3,4" shotSpeed="148">
+    <Rule trigger="Timed" first="0.5" interval="1.05" attacks="303"/>
+  </Shooter>
+</EnemyData>

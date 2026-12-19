@@ -1,0 +1,54 @@
+<BossData>
+  <!-- Boss.id 由 StageFlow 的 Boss 步骤引用。Phase.route 对应 Route.id。
+       Route 的 moveInterval 默认 0，省略 moveAttacks 时只在站点射击。
+       Stop.attacks 与 moveAttacks 可填 PatternData 中的招式编号，英文逗号分隔。 -->
+  <!-- hp 是出生血量。Phase.hp 是该阶段的剩余血量上限，严格递减。
+       重击直接选最终阶段，旧站等待取消，已创建的攻击独立完成。 -->
+  <!-- Boss 节点是本体。Shooter 的 role 默认 Minion，Wingman 为僚机。本体和僚机触碰玩家即死，自身无伤。 -->
+  <!-- score 为主 Boss 击毁奖励，非负整数，默认 0。一次战斗只结算最后致死的一击，阶段变化不计分。 -->
+  <Boss id="1" hp="300" score="1000">
+    <!-- Pressure 为难度独立的额外攻击，每档至多一行，删掉即关闭。difficulty 为 Easy、Normal 或 Lunatic。
+         aimed 引用 PatternData 的 Volley 编号，interval 为首次和每次全向瞄准间隔（正数，游戏秒）。
+         pursuit 仅 Lunatic 可用，引用追踪弹环 Volley，省略或 0 关闭。pursuitInterval 为首次及后续间隔（正数，游戏秒）。
+         两种攻击从开战起各自计时，阶段切换不重置，停站、巡逻均会发射。 -->
+    <Pressure difficulty="Easy" aimed="306" interval="5.5"/>
+    <Pressure difficulty="Normal" aimed="306" interval="4.0"/>
+    <Pressure difficulty="Lunatic" aimed="306" interval="3.5" pursuit="307" pursuitInterval="16"/>
+    <Phase hp="300" route="1"/>
+    <Phase hp="200" route="2"/>
+    <Phase hp="100" route="3"/>
+  </Boss>
+  <!-- Stop.x、z 为不重复的候选站点世界坐标，右、上为正。speed 为每游戏秒移动距离。
+       draw 默认 0 按原顺序循环，此时 reverse 默认 false，true 从首站逆序。正数表示每轮随机取几个不同的站点。
+       进阶段和走完整轮都重新洗牌，首站避开当前位置。draw 不超过候选数，随机模式忽略 reverse。
+       wait 为到站后出招前的等待秒数，stay 为出招后停留秒数，均非负。attacks 从本站列表洗牌抽取。
+       moveInterval 是累计实际飞行秒数，停留时不累加。moveAttacks 为途中随机抽取的招式 ID，逗号分隔。
+       minLower 默认 0，随机路线每轮至少访问这么多个屏幕下半区站点（当前相机中线 Z=0，严格小于 0 才计入）。
+       保底数量不能超过 draw 或下方候选数。最低点 Z=-9，半径 102 的图案展开下沿为 Z=-111。 -->
+  <Route id="1" draw="2" speed="65" moveInterval="2.1" moveAttacks="303,304,305">
+    <Stop x="-92" z="84" wait="1" stay="2.3" attacks="301,302"/>
+    <Stop x="92" z="84" wait="1" stay="2.3" attacks="301,302"/>
+    <Stop x="-42" z="66" wait="1" stay="2.3" attacks="301,302"/>
+    <Stop x="42" z="66" wait="1" stay="2.3" attacks="301,302"/>
+  </Route>
+  <Route id="2" minLower="1" draw="3" speed="75" moveInterval="1.65" moveAttacks="301,305,203">
+    <Stop x="-92" z="84" wait="0.7" stay="1.6" attacks="201,202,203,204"/>
+    <Stop x="0" z="96" wait="0.7" stay="1.6" attacks="201,202,203,204"/>
+    <Stop x="92" z="84" wait="0.7" stay="1.6" attacks="201,202,203,204"/>
+    <Stop x="-54" z="55" wait="0.7" stay="1.6" attacks="201,202,203,204"/>
+    <Stop x="54" z="55" wait="0.7" stay="1.6" attacks="201,202,203,204"/>
+    <Stop x="-80" z="-5" wait="0.7" stay="1.6" attacks="201,202,203,204"/>
+    <Stop x="80" z="-5" wait="0.7" stay="1.6" attacks="201,202,203,204"/>
+  </Route>
+  <Route id="3" minLower="2" draw="4" speed="80" moveInterval="1.5" moveAttacks="301,305,204">
+    <Stop x="-92" z="84" wait="0.55" stay="1.25" attacks="205,206"/>
+    <Stop x="0" z="96" wait="0.55" stay="1.25" attacks="205,206"/>
+    <Stop x="92" z="84" wait="0.55" stay="1.25" attacks="205,206"/>
+    <Stop x="-54" z="55" wait="0.55" stay="1.25" attacks="205,206"/>
+    <Stop x="54" z="55" wait="0.55" stay="1.25" attacks="205,206"/>
+    <Stop x="0" z="40" wait="0.55" stay="1.25" attacks="205,206"/>
+    <Stop x="-95" z="-5" wait="0.55" stay="1.25" attacks="205,206"/>
+    <Stop x="0" z="-9" wait="0.55" stay="1.25" attacks="205,206"/>
+    <Stop x="95" z="-5" wait="0.55" stay="1.25" attacks="205,206"/>
+  </Route>
+</BossData>

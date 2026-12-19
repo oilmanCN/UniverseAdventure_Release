@@ -1,0 +1,19 @@
+<StageFlow clearScene="FirstCombatClear" rescueScene="EmergencyRescue" failureScene="MissionFailed" clearStep="0.01" hpAlpha="0.38" shotAlpha="0.72" flashSeconds="0.22" exitSeconds="1.15">
+  <!-- clearScene 首次消弹、rescueScene 主战首次救援、failureScene 真实死亡，均填 DialogueDemo 的 Scene.id。
+       clearStep 默认 0.01 游戏秒，第 n 次成功消弹后冷却为 n 倍，0 不冷却。整局累计。
+       hpAlpha 为血格和框的透明度倍率，shotAlpha 为玩家弹原透明度倍率，均为 0 至 1，默认 0.38 和 0.72。
+       flashSeconds 为受伤时剩余血格高亮红色的游戏秒数，默认 0.22，0 关闭。
+       exitSeconds 为道中各段和 Boss 胜利时玩家停火飞离的真实秒数，默认 1.15，0 关闭飞离。与 Boss 爆炸同时播放，不计入成绩。
+       按以下顺序执行。Dialogue.id 是剧情段落号，等待完整播放后才继续，战斗教学也放在开战前。
+       Battle.waveId 引用 WaveData，Boss.bossId 引用 BossData。只允许一个最终 Boss。
+       Battle 和 Boss 的 bgm 引用 MusicTable 的 Track.id，从战斗开始循环，省略沿用当前配乐。
+       Result 必须排最后，击毁主机并看完战后 Dialogue 才记录一次特殊成绩。 -->
+  <Dialogue id="PublicRadio"/>
+  <Battle waveId="101" bgm="Hourai"/>
+  <Dialogue id="PriestessSignal"/>
+  <Battle waveId="102" bgm="Knights"/>
+  <Dialogue id="FlandreEncounter"/>
+  <Boss bossId="1" bgm="Flandre"/>
+  <Dialogue id="ReturnRoute"/>
+  <Result/>
+</StageFlow>

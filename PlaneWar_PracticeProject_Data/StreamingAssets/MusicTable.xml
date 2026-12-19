@@ -1,0 +1,16 @@
+<MusicTable>
+  <!-- Track 每行一首循环曲。id 唯一且区分大小写，Menu、Pause、Silence 保留给流程控制。
+       resource 从 Resources 开始，不含后缀。Imperial 和 Training 直接复用各自场景声源 A 的剪辑。
+       volume 为玩家设置音量的倍率，范围 0 至 1，省略为 1，0 仍在播放。 -->
+  <Track id="Imperial" volume="0.7"/>
+  <Track id="Training" volume="1"/>
+  <Track id="ClearedMenu" resource="BGM/Arknights_As_I_See" volume="0.7"/>
+  <Track id="LifeFlow" resource="BGM/Arknights_Life_Flow" volume="0.7"/>
+  <Track id="Playtime" resource="BGM/Arknights_Playtime" volume="0.5"/>
+  <Track id="Eclipse" resource="BGM/Arknights_Eclipse_Box" volume="0.5"/>
+  <Track id="BadApple" resource="BGM/Bad_Apple_Box" volume="0.5"/>
+  <Track id="Erin" resource="BGM/Help_Me_Erin" volume="0.5"/>
+  <Track id="Hourai" resource="BGM/Extend_Ash_Hourai_TAMUSIC" volume="0.5"/>
+  <Track id="Knights" resource="BGM/Night_Of_Knights" volume="0.5"/>
+  <Track id="Flandre" resource="BGM/Flandre_S" volume="0.5"/>
+</MusicTable>

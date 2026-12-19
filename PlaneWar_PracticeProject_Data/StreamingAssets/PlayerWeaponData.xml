@@ -1,0 +1,40 @@
+<!-- 特殊模式武器。按住任意 Shift 进入低速，主炮合为一颗制导弹。副炮始终制导。
+     slowMultiplier 为低速移动倍率，范围 (0,1]。常速 = RoleData.speed × speedFactor，单位世界距离/游戏秒。
+     directSpeed 为高速主弹直射速度，须高于机体常速。Main.interval 和 slowInterval 分别为高速、低速主炮默认间隔。
+     Sub.interval 是导弹基准间隔，乘 RoleData.speed 再除以 subReferenceSpeed（正数，默认 5），得到两档默认间隔。
+     所有射击间隔均为正游戏秒，越小越快。主副炮独立计时，换挡沿用各自上次开火时刻，立即按新间隔判断。
+     fastMainDamageRate、slowMainDamageRate 分别为高速和低速单炮口伤害千分比，默认 1000、750。
+     fastSubDamageRate、slowSubDamageRate 分别为高速和低速每颗导弹的伤害千分比，默认 1000、850。
+     全局伤害倍率为正整数，1000 为原值。基础伤害取弹体预制体，合炮再乘有效主炮口数，余数按目标累计，复活清零。
+     fastKillScoreRate 为高速击毁得分千分比，默认 1500，至少 1000。以致命弹出膛时的模式计分，四舍五入到整数，消弹仍加 1。 -->
+<PlayerWeaponData fastMainDamageRate="1000" slowMainDamageRate="750" fastSubDamageRate="1000" slowSubDamageRate="850" fastKillScoreRate="1500"
+                  slowMultiplier="0.45" slowInterval="0.64" speedFactor="32" subReferenceSpeed="5" directSpeed="300">
+  <!-- 每局抽一行，主副炮同色。想固定颜色时只保留对应的一行。路径相对 Resources。 -->
+  <Pair main="Bullet/PlayerbulletR" sub="Bullet/PlayerbulletSubR"/>
+  <Pair main="Bullet/PlayerbulletG" sub="Bullet/PlayerbulletSubG"/>
+  <Pair main="Bullet/PlayerbulletB" sub="Bullet/PlayerbulletSubB"/>
+  <Pair main="Bullet/PlayerbulletY" sub="Bullet/PlayerbulletSubY"/>
+  <!-- interval 与 straightTime 单位为游戏秒。制导弹从出膛起使用 speed（世界单位/秒）。
+       直飞距离 = speed × straightTime。turnSpeed 单位度/秒，arc 是玩家当前机头两侧的总射界，90 表示左右各 45 度。
+       仅首次锁定前检查机头射界，同时要求目标与弹体当前航向夹角不超过 90 度。锁定后跟随原目标，目标死亡、停用或离屏后沿最后航向直飞，不再索敌。 -->
+  <Main interval="0.25" speed="320" straightTime="0.06" turnSpeed="1440" arc="60"/>
+  <Sub interval="0.8" speed="360" straightTime="0.10" turnSpeed="1620" arc="90"/>
+  <!-- Plane 按 RoleInfo.assetPath 精确匹配 Resources 路径，不带扩展名，每机型最多一条。没有的炮口不会凭配置新增。
+       四个 DamageRate 属性与根节点同名，直接覆盖对应倍率，不叠乘。单机数值省略或填 0 表示继承，不能用 0 禁用。
+       fastMainInterval、slowMainInterval 为高低速主炮间隔。fastSubInterval、slowSubInterval 为高低速导弹间隔。
+       导弹间隔优先取分模式值，其次为旧版 Plane.subInterval（两档共用），最后按机速换算。固定间隔不随速度档位变化。 -->
+  <Plane assetPath="Model/plane1"
+         fastMainDamageRate="1000" slowMainDamageRate="850" fastMainInterval="0.25" slowMainInterval="0.64"
+         fastSubDamageRate="1000" slowSubDamageRate="850" fastSubInterval="0.80" slowSubInterval="0.80"/>
+  <Plane assetPath="Model/plane2"
+         fastMainDamageRate="1300" slowMainDamageRate="1100" fastMainInterval="0.25" slowMainInterval="0.64"
+         fastSubDamageRate="1100" slowSubDamageRate="950" fastSubInterval="0.96" slowSubInterval="0.96"/>
+  <Plane assetPath="Model/plane3"
+         fastMainDamageRate="1750" slowMainDamageRate="1500" fastMainInterval="0.25" slowMainInterval="0.64"
+         fastSubDamageRate="1200" slowSubDamageRate="1000" fastSubInterval="1.12" slowSubInterval="1.12"/>
+  <Plane assetPath="Model/plane4"
+         fastMainDamageRate="1250" slowMainDamageRate="1000" fastMainInterval="0.25" slowMainInterval="0.64"
+         fastSubDamageRate="1000" slowSubDamageRate="850" fastSubInterval="0.48" slowSubInterval="0.48"/>
+  <Plane assetPath="Model/plane5"
+         fastSubDamageRate="1600" slowSubDamageRate="1350" fastSubInterval="0.64" slowSubInterval="0.64"/>
+</PlayerWeaponData>

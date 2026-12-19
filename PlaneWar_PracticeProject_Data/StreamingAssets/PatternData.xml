@@ -1,0 +1,85 @@
+<PatternData>
+  <!-- 弹幕库。Volley.id 与 Attack.id 不能重复；Pool.id 是独立的弹种组号。
+       mode: Forward 沿炮口，Aimed 瞄准，Ring 圆环，Delayed 延时锁定。
+       Volley 默认 count=16、rings=1、gap=0.3、step=0、delay=0.6、pairs=0、spread=24、arc=120、edge=20。
+       pool 和 bullet 仅能有一个为正。角度用度，时间为游戏秒，距离为世界单位。 -->
+  <!-- 本体绑定 Boss ID，僚机与杂兵绑定 Shooter ID。Defaults 必须填全，Attack 可覆盖任意同名属性，省略即继承。
+       startRadius/endRadius 为初始/最终内圈半径，startSpan/span 为初始/最终内外半径差，单位为世界距离。
+       holdRatio 为只旋转的时间占比（0 至 0.9），previewTime 为展开后的预告秒数。
+       sizeMultiplier 同时缩放图像与碰撞器。半径、倍率、duration 必须为正，跨度与预告可为零。 -->
+  <Defaults startRadius="20" endRadius="40" startSpan="40" span="60" holdRatio="0.5"
+            duration="5" previewTime="0.25" cross="45" sizeMultiplier="1"/>
+  <!-- Volley 与 Attack 共用招式编号。pool 随机抽一种形色，bullet 固定直线弹 ID，二选一。杂兵配置了出生弹种时优先沿用本机弹种。
+       ovalSkinPool 仅与固定 bullet 配合，默认 0 沿用原图。正数引用 Pool.id，每轮等概率抽一行 O 列的椭圆弹体和对应消弹特效。
+       抽取不改变 bullet 的编号、速度、寿命和伤害，整轮共用同一颜色。杂兵已指定出生弹种时跳过外观抽取。
+       count 每圈颗数，rings 圈数，gap 圈间秒数，step 每圈偏转度数。
+       Delayed 在末圈后等 delay 秒统一瞄准一次。多圈固定在出招位置，发射者销毁也能发完。
+       Aimed 的 pairs 为两侧各几颗，spread 为总张角，arc 为射界，edge 为边界检查距离。 -->
+  <!-- 306 在开火瞬间瞄准玩家，不限制射界。307 仅用于 Lunatic，先径向展开再统一锁定。
+       turnRate 仅 Delayed 可用，锁定后每游戏秒最大转角（度），默认 0 表示只瞄准一次。
+       追踪时间由 BulletData 的完整寿命减去展开时间决定，提前离屏也会清理。 -->
+  <Volley id="306" mode="Aimed" bullet="141" ovalSkinPool="10" pairs="2" spread="36" arc="360" edge="10"/>
+  <Volley id="307" mode="Delayed" bullet="142" count="5" step="17" delay="0.85" turnRate="80"/>
+  <Volley id="301" mode="Ring" pool="10" count="20" step="7"/>
+  <Volley id="302" mode="Delayed" pool="10" count="10" rings="2" gap="0.5" step="15" delay="2"/>
+  <Volley id="303" mode="Forward" pool="10"/>
+  <Volley id="304" mode="Aimed" pool="10" pairs="1" spread="24" arc="360" edge="20"/>
+  <Volley id="305" mode="Ring" pool="10" count="8" rings="2" gap="0.35" step="22.5"/>
+  <!-- 每行一种颜色，A 箭头、O 椭圆、C 圆形。code 是颜色代号，其中 code="C" 表示青色。每行须填全三种形状的直线弹 ID。
+       每组圈数最多为 3，且不能超过颜色行数。组内形状和颜色均不重复，组间独立抽取。 -->
+  <Pool id="10">
+    <Color code="P" A="103" O="104" C="105"/>
+    <Color code="R" A="111" O="121" C="131"/>
+    <Color code="OR" A="112" O="122" C="132"/>
+    <Color code="Y" A="113" O="123" C="133"/>
+    <Color code="G" A="114" O="124" C="134"/>
+    <Color code="C" A="115" O="125" C="135"/>
+    <Color code="B" A="116" O="126" C="136"/>
+  </Pool>
+  <!-- Random 每个弹阵抽一次：CrossDown 固定偏角，CrossBottom 交叉，SpreadBottom 同侧散射。 -->
+  <!-- release 和 coverage 在 Attack 上填写。省略 release 为 CrossDown，使用 cross。
+       CrossBottom 在预告开始时反向映射整组横坐标到底边。coverage 默认 1 为全宽，
+       0.8 为中央八成，0 为底边中心。无法取得相机底边时回退到 cross。 -->
+  <!-- duration 展开秒数，cross 最大交叉角（度），span 为释放时内外半径差，单圈忽略。
+       Ring 从内到外，count 颗数、turns 有符号周数、angle 起始角（度）。
+       启动时读取配置，修改后重新进入场景。cross 范围 0 至 85 度。pool 引用 Pool ID，Ring 三个属性均必填。 -->
+  <Attack id="201" pool="10" release="Random" coverage="1" duration="3" cross="35" span="20">
+    <Ring count="8" turns="2.0" angle="0"/>
+    <Ring count="10" turns="-2.0" angle="9"/>
+    <Ring count="12" turns="2.0" angle="18"/>
+  </Attack>
+  <Attack id="202" pool="10" release="Random" coverage="1" duration="3" cross="22" span="26">
+    <Ring count="8" turns="-2.0" angle="4"/>
+    <Ring count="10" turns="2.0" angle="13"/>
+    <Ring count="12" turns="-2.0" angle="22"/>
+  </Attack>
+  <Attack id="203" pool="10" release="Random" coverage="1" duration="1.5" cross="32" span="20">
+    <Ring count="8" turns="1.0" angle="8"/>
+    <Ring count="10" turns="-1.0" angle="17"/>
+    <Ring count="12" turns="1.0" angle="26"/>
+  </Attack>
+  <Attack id="204" pool="10" release="Random" coverage="1" duration="1.5" cross="45" span="24">
+    <Ring count="8" turns="-1.0" angle="12"/>
+    <Ring count="10" turns="1.0" angle="21"/>
+    <Ring count="12" turns="-1.0" angle="30"/>
+  </Attack>
+  <!-- shape 省略为 Ring。Flower 仅改变演出轮廓，释放方向由 release 决定。
+       petals 至少 2；每层 count 必须是瓣数的整数倍，每瓣至少 4 颗，推荐偶数以采到最深凹口。
+       depth 在 0 与 1 之间，最终凹口半径 = 本层瓣尖半径 × (1 - depth)。
+       两层反向转一周，最终错开半瓣。第三阶段每站使用 attacks="205,206"。 -->
+  <Attack id="205" pool="10" release="Random" coverage="1" shape="Flower" petals="6" depth="0.32"
+          startRadius="36" endRadius="48" startSpan="24" span="54"
+          holdRatio="0.15" duration="3" previewTime="0.45" cross="35" sizeMultiplier="1">
+    <Ring count="24" turns="1" angle="0"/>
+    <Ring count="30" turns="-1" angle="30"/>
+  </Attack>
+  <!-- Pinwheel 单层风车。startRadius/endRadius 是叶根和叶尖半径，跨度与 depth 不参与。
+       petals 是片数，count 是总弹数，每片均分至少四颗。angle 为首片起始角。
+       turns 必须是 1 或 -1。bend 为叶尖偏角（±180 度以内），省略或填 0 为直叶。
+       duration 包含首片静止展示（holdRatio）与一周旋转，随后预告并交叉释放。 -->
+  <Attack id="206" pool="10" release="Random" coverage="1" shape="Pinwheel" petals="6" bend="38"
+          startRadius="18" endRadius="102" holdRatio="0.15" duration="3.6"
+          previewTime="0.45" cross="35" sizeMultiplier="1">
+    <Ring count="42" turns="1" angle="0"/>
+  </Attack>
+</PatternData>

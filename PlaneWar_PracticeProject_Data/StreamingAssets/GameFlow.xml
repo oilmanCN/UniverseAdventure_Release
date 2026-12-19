@@ -1,0 +1,40 @@
+<GameFlowData start="Opening">
+  <!-- start 是无进度时的入口。Step.id 是唯一存档键，改名需要迁移旧进度。
+       action 默认 Story，scene 填 DialogueDemo 的 Scene.id。view 为剧情底下的界面，
+       Menu 主菜单（默认）、Hangar 选机、Rank 训练榜、None 只保留背景。
+       next 是收到对应事件后进入的节点。back 是取消或中途退出后的恢复点。
+       Story 配置 back 时读档回到 back，避免从折跃途中直接开战。
+       aircraft 指定机库展示机号（1 至 5），省略沿用当前机体。NextAircraft 只放行右箭头。
+       hint 是菜单操作提示，不写进对白或已读记录。 -->
+  <Step id="Opening" scene="OpeningBriefing" view="None" next="TrainButton"/>
+  <!-- Start 只放行主菜单开始，Rank 只放行训练榜。Training 进入旧场景，
+       确认结算才走 next，主动退出仍停在 Training。 -->
+  <Step id="TrainButton" action="Start" hint="点击进入训练选机" next="TrainStory"/>
+  <Step id="TrainStory" scene="AircraftSelection" view="Hangar" next="TrainReady"/>
+  <Step id="TrainReady" action="Training" back="TrainButton" next="Debrief"/>
+  <Step id="Debrief" scene="TrainingDebrief" view="Menu" next="RankButton"/>
+  <Step id="RankButton" action="Rank" hint="点击查看训练排行榜" next="RankStory"/>
+  <Step id="RankStory" scene="RankBriefing" view="Rank" next="ReadRank"/>
+  <!-- CloseRank 等玩家看完成绩并关闭榜单。 -->
+  <Step id="ReadRank" action="CloseRank" next="SupportOrder"/>
+  <!-- 玩家关闭榜单才恢复主菜单并收到增援命令，读完后再引导点击 Start。 -->
+  <Step id="SupportOrder" scene="SupportOrder" view="Menu" next="MissionButton"/>
+  <Step id="MissionButton" action="Start" hint="为正式出击选择机体" next="MissionStory"/>
+  <Step id="MissionStory" scene="SortieAircraftSelection" view="Hangar" aircraft="1" next="Next1"/>
+  <Step id="Next1" action="NextAircraft" aircraft="1" hint="next→" next="MissionStory2"/>
+  <Step id="MissionStory2" scene="SortieAircraftSelection2" view="Hangar" aircraft="2" next="Next2"/>
+  <Step id="Next2" action="NextAircraft" aircraft="2" hint="next→" next="MissionStory3"/>
+  <Step id="MissionStory3" scene="SortieAircraftSelection3" view="Hangar" aircraft="3" next="Next3"/>
+  <Step id="Next3" action="NextAircraft" aircraft="3" hint="next→" next="MissionStory4"/>
+  <Step id="MissionStory4" scene="SortieAircraftSelection4" view="Hangar" aircraft="4" next="Next4"/>
+  <Step id="Next4" action="NextAircraft" aircraft="4" hint="next→" next="MissionStory5"/>
+  <Step id="MissionStory5" scene="SortieAircraftSelection5" view="Hangar" aircraft="5" next="MissionReady"/>
+  <!-- Sortie 点击开始后锁定机体。WarpCommand.command 是六位英文呼号，不分大小写。
+       输满自动校验，失败可重试，Esc 返回 back，成功闪烁完毕后进入 next。 -->
+  <Step id="MissionReady" action="Sortie" back="MissionButton" next="Authorize"/>
+  <Step id="Authorize" action="WarpCommand" command="ORAKLE" back="MissionReady" next="Warp"/>
+  <Step id="Warp" scene="Warp" view="None" next="Combat" back="MissionReady"/>
+  <!-- Battle 把控制交给 StageFlow。主动退出恢复 back，真实失败读完回收剧情后恢复 failure。
+       首轮全程 Easy，退出和死亡均回任务选机。SpecialRecords.completed 为真后开放自由选难度。 -->
+  <Step id="Combat" action="Battle" back="MissionReady" failure="MissionReady"/>
+</GameFlowData>

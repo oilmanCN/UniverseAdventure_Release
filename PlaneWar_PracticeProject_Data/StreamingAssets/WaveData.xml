@@ -1,0 +1,223 @@
+<WaveData>
+  <!-- Wave.id 唯一，end 默认 ClearAll（全部生成且全部离场），Survive 要求存活 seconds 游戏秒，
+       KillCount 要求玩家击毁 kills 架。seconds 和 kills 仅对应模式必填且为正，漏掉太多目标时本波失败。
+       Spawn.minDifficulty 为最低出场难度，默认 Easy 全档出场，Normal 在标准和最高档出场，Lunatic 仅最高档。
+       maxDifficulty 为最高出场难度，默认 Lunatic，上下限均包含本档。21 号的同一排按难度互斥，血量与开火节奏见 DifficultyData。
+       注释中的排数指完整编队。各档均须保留至少一架，KillCount 目标不可超过最低档可击毁数量。
+       Spawn.time 从本波开始计游戏秒，按升序填写，相同时间同时出现；enemyId 引用 EnemyData 的杂兵 Shooter.id。
+       x、z 是世界坐标，右上为正，Y 固定为 0。lifetime 可选，正数为强制撤退的游戏秒数，默认 0 不强撤。
+       rowSpacing 默认 0 表示单架；正数（至少 1）为横排最大间距，单位为世界单位，按相机可视宽度均分。
+       横排的 x 表示整排水平偏移，z 是入场高度。SideRush 单独生成，不填 x、z，自动锁定玩家横线，贴底时抬至血条上方，贴顶时保留半个机位。
+       驻留和巡航单位不主动飞出，建议配置 lifetime。离场、撤退和撞机都不算击毁。
+       消弹说明和暂停菜单冻结本波计时，不会在恢复时补发暂停期间的敌人。 -->
+  <!-- 穿场机的 x、z 为实际起点，入场机为目标站位。lifetime 包含入场耗时。
+       同 time 的 Spawn 同时成排出现。相邻排错开横坐标和时间，给玩家留出换线窗口。 -->
+  <!-- 前两组双排不插横冲，Lunatic 在 102 第 37 秒保留一次横竖夹击。第二排约错开半个机距。 -->
+  <Wave id="101" end="ClearAll">
+    <!-- 前段 0 至 10 秒。直线小队分成两翼，随后合成横排。 -->
+    <Spawn time="0" enemyId="12" x="-90" z="155"/>
+    <Spawn time="0" enemyId="12" x="0" z="155"/>
+    <Spawn time="0" enemyId="12" x="90" z="155"/>
+    <Spawn time="3" enemyId="12" x="-165" z="155" minDifficulty="Normal"/>
+    <Spawn time="3" enemyId="12" x="-55" z="155"/>
+    <Spawn time="3" enemyId="12" x="55" z="155"/>
+    <Spawn time="3" enemyId="12" x="165" z="155" minDifficulty="Normal"/>
+    <Spawn time="4" enemyId="20" minDifficulty="Lunatic"/>
+    <Spawn time="6" enemyId="14" x="-180" z="155"/>
+    <Spawn time="6" enemyId="14" x="180" z="155"/>
+    <Spawn time="7" enemyId="20"/>
+    <Spawn time="8" enemyId="12" x="-180" z="155" minDifficulty="Lunatic"/>
+    <Spawn time="8" enemyId="12" x="-90" z="155"/>
+    <Spawn time="8" enemyId="12" x="0" z="155" minDifficulty="Normal"/>
+    <Spawn time="8" enemyId="12" x="90" z="155"/>
+    <Spawn time="8" enemyId="12" x="180" z="155" minDifficulty="Lunatic"/>
+    <!-- 中段 11 至 25 秒。侧翼定点压制，交替通过斜降和曲线编队。 -->
+    <Spawn time="11" enemyId="17" x="-126" z="85" lifetime="11"/>
+    <Spawn time="12" enemyId="14" x="-192" z="155"/>
+    <Spawn time="12" enemyId="14" x="-96" z="155" minDifficulty="Normal"/>
+    <Spawn time="12" enemyId="14" x="96" z="155" minDifficulty="Normal"/>
+    <Spawn time="12" enemyId="14" x="192" z="155"/>
+    <Spawn time="13.4" enemyId="14" x="-145" z="155" minDifficulty="Lunatic"/>
+    <Spawn time="13.4" enemyId="14" x="145" z="155" minDifficulty="Lunatic"/>
+    <Spawn time="15" enemyId="21" rowSpacing="36" x="0" z="155" minDifficulty="Easy" maxDifficulty="Easy"/>
+    <Spawn time="15" enemyId="21" rowSpacing="36" x="0" z="155" minDifficulty="Normal" maxDifficulty="Normal"/>
+    <Spawn time="15" enemyId="21" rowSpacing="30" x="0" z="155" minDifficulty="Lunatic"/>
+    <Spawn time="16" enemyId="15" x="-165" z="155" minDifficulty="Normal"/>
+    <Spawn time="16" enemyId="15" x="-55" z="155"/>
+    <Spawn time="16" enemyId="15" x="55" z="155"/>
+    <Spawn time="16" enemyId="15" x="165" z="155" minDifficulty="Normal"/>
+    <Spawn time="16.4" enemyId="21" rowSpacing="30" x="14" z="155" minDifficulty="Lunatic"/>
+    <Spawn time="17" enemyId="21" rowSpacing="36" x="17" z="155" minDifficulty="Normal" maxDifficulty="Normal"/>
+    <Spawn time="19" enemyId="12" x="-200" z="155" minDifficulty="Lunatic"/>
+    <Spawn time="19" enemyId="12" x="-120" z="155"/>
+    <Spawn time="19" enemyId="12" x="-40" z="155" minDifficulty="Normal"/>
+    <Spawn time="19" enemyId="12" x="40" z="155" minDifficulty="Normal"/>
+    <Spawn time="19" enemyId="12" x="120" z="155"/>
+    <Spawn time="19" enemyId="12" x="200" z="155" minDifficulty="Lunatic"/>
+    <Spawn time="19" enemyId="20" minDifficulty="Lunatic"/>
+    <Spawn time="22" enemyId="11" x="110" z="88" lifetime="11" minDifficulty="Normal"/>
+    <Spawn time="23" enemyId="15" x="-150" z="155"/>
+    <Spawn time="23" enemyId="15" x="0" z="155" minDifficulty="Normal"/>
+    <Spawn time="23" enemyId="15" x="150" z="155"/>
+    <!-- 后段 26 至 40 秒。连续三排后短暂停顿，最后以宽横排收尾。 -->
+    <Spawn time="23" enemyId="20"/>
+    <Spawn time="26" enemyId="12" x="-200" z="155" minDifficulty="Normal"/>
+    <Spawn time="26" enemyId="12" x="-120" z="155"/>
+    <Spawn time="26" enemyId="12" x="-40" z="155" minDifficulty="Lunatic"/>
+    <Spawn time="26" enemyId="12" x="40" z="155" minDifficulty="Lunatic"/>
+    <Spawn time="26" enemyId="12" x="120" z="155"/>
+    <Spawn time="26" enemyId="12" x="200" z="155" minDifficulty="Normal"/>
+    <Spawn time="26" enemyId="20" minDifficulty="Lunatic"/>
+    <Spawn time="27.3" enemyId="14" x="-185" z="155" minDifficulty="Lunatic"/>
+    <Spawn time="27.3" enemyId="14" x="-95" z="155"/>
+    <Spawn time="27.3" enemyId="14" x="95" z="155"/>
+    <Spawn time="27.3" enemyId="14" x="185" z="155" minDifficulty="Lunatic"/>
+    <Spawn time="28.6" enemyId="15" x="-155" z="155" minDifficulty="Normal"/>
+    <Spawn time="28.6" enemyId="15" x="0" z="155"/>
+    <Spawn time="28.6" enemyId="15" x="155" z="155" minDifficulty="Normal"/>
+    <Spawn time="30" enemyId="21" rowSpacing="30" x="0" z="155" minDifficulty="Lunatic"/>
+    <Spawn time="30" enemyId="20" minDifficulty="Normal"/>
+    <Spawn time="33" enemyId="14" x="-175" z="155"/>
+    <Spawn time="33" enemyId="14" x="-75" z="155" minDifficulty="Normal"/>
+    <Spawn time="33" enemyId="14" x="75" z="155" minDifficulty="Normal"/>
+    <Spawn time="33" enemyId="14" x="175" z="155"/>
+    <Spawn time="35" enemyId="15" x="-186" z="155" minDifficulty="Lunatic"/>
+    <Spawn time="35" enemyId="15" x="-62" z="155"/>
+    <Spawn time="35" enemyId="15" x="62" z="155"/>
+    <Spawn time="35" enemyId="15" x="186" z="155" minDifficulty="Lunatic"/>
+    <Spawn time="35" enemyId="20"/>
+    <Spawn time="38" enemyId="12" x="-210" z="155" minDifficulty="Normal"/>
+    <Spawn time="38" enemyId="12" x="-140" z="155"/>
+    <Spawn time="38" enemyId="12" x="-70" z="155" minDifficulty="Lunatic"/>
+    <Spawn time="38" enemyId="12" x="0" z="155"/>
+    <Spawn time="38" enemyId="12" x="70" z="155" minDifficulty="Lunatic"/>
+    <Spawn time="38" enemyId="12" x="140" z="155"/>
+    <Spawn time="38" enemyId="12" x="210" z="155" minDifficulty="Normal"/>
+  </Wave>
+  <Wave id="102" end="ClearAll">
+    <!-- 前段。两排斜降后引入击毁弹环和两翼支援。 -->
+    <Spawn time="0" enemyId="14" x="-190" z="155" minDifficulty="Normal"/>
+    <Spawn time="0" enemyId="14" x="-90" z="155"/>
+    <Spawn time="0" enemyId="14" x="90" z="155"/>
+    <Spawn time="0" enemyId="14" x="190" z="155" minDifficulty="Normal"/>
+    <Spawn time="1.4" enemyId="14" x="-150" z="155" minDifficulty="Lunatic"/>
+    <Spawn time="1.4" enemyId="14" x="150" z="155" minDifficulty="Lunatic"/>
+    <Spawn time="3" enemyId="20" minDifficulty="Lunatic"/>
+    <Spawn time="4" enemyId="13" x="0" z="155"/>
+    <Spawn time="5" enemyId="12" x="-185" z="155"/>
+    <Spawn time="5" enemyId="12" x="-95" z="155" minDifficulty="Normal"/>
+    <Spawn time="5" enemyId="12" x="95" z="155" minDifficulty="Normal"/>
+    <Spawn time="5" enemyId="12" x="185" z="155"/>
+    <Spawn time="6" enemyId="20"/>
+    <Spawn time="8" enemyId="18" x="-130" z="72" lifetime="11"/>
+    <Spawn time="8" enemyId="11" x="120" z="88" lifetime="11" minDifficulty="Normal"/>
+    <Spawn time="10" enemyId="15" x="-165" z="155" minDifficulty="Lunatic"/>
+    <Spawn time="10" enemyId="15" x="-55" z="155"/>
+    <Spawn time="10" enemyId="15" x="55" z="155"/>
+    <Spawn time="10" enemyId="15" x="165" z="155" minDifficulty="Lunatic"/>
+    <Spawn time="11" enemyId="21" rowSpacing="36" x="0" z="155" minDifficulty="Normal" maxDifficulty="Normal"/>
+    <Spawn time="11" enemyId="21" rowSpacing="30" x="0" z="155" minDifficulty="Lunatic"/>
+    <Spawn time="12.5" enemyId="21" rowSpacing="30" x="14" z="155" minDifficulty="Lunatic"/>
+    <Spawn time="13" enemyId="21" rowSpacing="36" x="17" z="155" minDifficulty="Normal" maxDifficulty="Normal"/>
+    <Spawn time="13" enemyId="16" x="-195" z="155" minDifficulty="Normal"/>
+    <Spawn time="13" enemyId="16" x="-95" z="155"/>
+    <Spawn time="13" enemyId="16" x="95" z="155"/>
+    <Spawn time="13" enemyId="16" x="195" z="155" minDifficulty="Normal"/>
+    <!-- 中段。第一轮集中突破，结束后切换成巡逻与少量亡语机。 -->
+    <Spawn time="17" enemyId="20"/>
+    <Spawn time="18" enemyId="12" x="-207" z="155" minDifficulty="Lunatic"/>
+    <Spawn time="18" enemyId="12" x="-138" z="155"/>
+    <Spawn time="18" enemyId="12" x="-69" z="155" minDifficulty="Normal"/>
+    <Spawn time="18" enemyId="12" x="0" z="155"/>
+    <Spawn time="18" enemyId="12" x="69" z="155" minDifficulty="Normal"/>
+    <Spawn time="18" enemyId="12" x="138" z="155"/>
+    <Spawn time="18" enemyId="12" x="207" z="155" minDifficulty="Lunatic"/>
+    <Spawn time="18.95" enemyId="14" x="-204" z="155" minDifficulty="Normal"/>
+    <Spawn time="18.95" enemyId="14" x="-108" z="155"/>
+    <Spawn time="18.95" enemyId="14" x="108" z="155"/>
+    <Spawn time="18.95" enemyId="14" x="204" z="155" minDifficulty="Normal"/>
+    <Spawn time="19.9" enemyId="14" x="-164" z="155" minDifficulty="Normal"/>
+    <Spawn time="19.9" enemyId="14" x="-68" z="155" minDifficulty="Lunatic"/>
+    <Spawn time="19.9" enemyId="14" x="68" z="155" minDifficulty="Lunatic"/>
+    <Spawn time="19.9" enemyId="14" x="164" z="155" minDifficulty="Normal"/>
+    <Spawn time="21" enemyId="16" x="-205" z="155"/>
+    <Spawn time="21" enemyId="16" x="-115" z="155" minDifficulty="Lunatic"/>
+    <Spawn time="21" enemyId="16" x="115" z="155" minDifficulty="Lunatic"/>
+    <Spawn time="21" enemyId="16" x="205" z="155"/>
+    <Spawn time="21" enemyId="20" minDifficulty="Lunatic"/>
+    <Spawn time="22.2" enemyId="16" x="-165" z="155" minDifficulty="Lunatic"/>
+    <Spawn time="22.2" enemyId="16" x="-75" z="155" minDifficulty="Normal"/>
+    <Spawn time="22.2" enemyId="16" x="75" z="155" minDifficulty="Normal"/>
+    <Spawn time="22.2" enemyId="16" x="165" z="155" minDifficulty="Lunatic"/>
+    <Spawn time="24" enemyId="20" minDifficulty="Normal"/>
+    <Spawn time="28" enemyId="19" x="0" z="94" lifetime="13"/>
+    <Spawn time="29" enemyId="13" x="-150" z="155" minDifficulty="Normal"/>
+    <Spawn time="29" enemyId="13" x="150" z="155" minDifficulty="Normal"/>
+    <Spawn time="30" enemyId="20"/>
+    <Spawn time="32" enemyId="15" x="-170" z="155" minDifficulty="Normal"/>
+    <Spawn time="32" enemyId="15" x="-55" z="155"/>
+    <Spawn time="32" enemyId="15" x="55" z="155"/>
+    <Spawn time="32" enemyId="15" x="170" z="155" minDifficulty="Normal"/>
+    <Spawn time="33" enemyId="20" minDifficulty="Lunatic"/>
+    <Spawn time="35" enemyId="16" x="-192" z="155" minDifficulty="Lunatic"/>
+    <Spawn time="35" enemyId="16" x="-100" z="155"/>
+    <Spawn time="35" enemyId="16" x="100" z="155"/>
+    <Spawn time="35" enemyId="16" x="192" z="155" minDifficulty="Lunatic"/>
+    <Spawn time="36" enemyId="21" rowSpacing="36" x="0" z="155" minDifficulty="Easy" maxDifficulty="Easy"/>
+    <Spawn time="36" enemyId="21" rowSpacing="36" x="0" z="155" minDifficulty="Normal" maxDifficulty="Normal"/>
+    <Spawn time="36" enemyId="21" rowSpacing="30" x="0" z="155" minDifficulty="Lunatic"/>
+    <Spawn time="37" enemyId="20" minDifficulty="Lunatic"/>
+    <Spawn time="37.6" enemyId="21" rowSpacing="30" x="14" z="155" minDifficulty="Lunatic"/>
+    <Spawn time="38" enemyId="21" rowSpacing="36" x="17" z="155" minDifficulty="Normal" maxDifficulty="Normal"/>
+    <Spawn time="38" enemyId="12" x="-200" z="155" minDifficulty="Normal"/>
+    <Spawn time="38" enemyId="12" x="-120" z="155"/>
+    <Spawn time="38" enemyId="12" x="-40" z="155" minDifficulty="Lunatic"/>
+    <Spawn time="38" enemyId="12" x="40" z="155" minDifficulty="Lunatic"/>
+    <Spawn time="38" enemyId="12" x="120" z="155"/>
+    <Spawn time="38" enemyId="12" x="200" z="155" minDifficulty="Normal"/>
+    <!-- 后段。先由两翼纵向巡逻机压制，再用五排混编收尾。 -->
+    <Spawn time="41" enemyId="20" minDifficulty="Lunatic"/>
+    <Spawn time="42" enemyId="18" x="-142" z="72" lifetime="11" minDifficulty="Normal"/>
+    <Spawn time="42" enemyId="18" x="142" z="72" lifetime="11" minDifficulty="Normal"/>
+    <Spawn time="43" enemyId="14" x="-205" z="155"/>
+    <Spawn time="43" enemyId="14" x="-105" z="155" minDifficulty="Normal"/>
+    <Spawn time="43" enemyId="14" x="105" z="155" minDifficulty="Normal"/>
+    <Spawn time="43" enemyId="14" x="205" z="155"/>
+    <Spawn time="44" enemyId="20"/>
+    <Spawn time="45" enemyId="15" x="-156" z="155" minDifficulty="Normal"/>
+    <Spawn time="45" enemyId="15" x="0" z="155"/>
+    <Spawn time="45" enemyId="15" x="156" z="155" minDifficulty="Normal"/>
+    <Spawn time="47" enemyId="16" x="-190" z="155" minDifficulty="Lunatic"/>
+    <Spawn time="47" enemyId="16" x="-90" z="155"/>
+    <Spawn time="47" enemyId="16" x="90" z="155"/>
+    <Spawn time="47" enemyId="16" x="190" z="155" minDifficulty="Lunatic"/>
+    <Spawn time="48" enemyId="21" rowSpacing="30" x="0" z="155" minDifficulty="Lunatic"/>
+    <Spawn time="49" enemyId="20" minDifficulty="Normal"/>
+    <Spawn time="49.4" enemyId="21" rowSpacing="30" x="14" z="155" minDifficulty="Lunatic"/>
+    <Spawn time="52" enemyId="12" x="-207" z="155" minDifficulty="Lunatic"/>
+    <Spawn time="52" enemyId="12" x="-138" z="155"/>
+    <Spawn time="52" enemyId="12" x="-69" z="155" minDifficulty="Normal"/>
+    <Spawn time="52" enemyId="12" x="0" z="155"/>
+    <Spawn time="52" enemyId="12" x="69" z="155" minDifficulty="Normal"/>
+    <Spawn time="52" enemyId="12" x="138" z="155"/>
+    <Spawn time="52" enemyId="12" x="207" z="155" minDifficulty="Lunatic"/>
+    <Spawn time="52.95" enemyId="14" x="-204" z="155"/>
+    <Spawn time="52.95" enemyId="14" x="-108" z="155" minDifficulty="Normal"/>
+    <Spawn time="52.95" enemyId="14" x="108" z="155" minDifficulty="Normal"/>
+    <Spawn time="52.95" enemyId="14" x="204" z="155"/>
+    <Spawn time="53" enemyId="20"/>
+    <Spawn time="53.9" enemyId="14" x="-164" z="155" minDifficulty="Lunatic"/>
+    <Spawn time="53.9" enemyId="14" x="-68" z="155" minDifficulty="Normal"/>
+    <Spawn time="53.9" enemyId="14" x="68" z="155" minDifficulty="Normal"/>
+    <Spawn time="53.9" enemyId="14" x="164" z="155" minDifficulty="Lunatic"/>
+    <Spawn time="55" enemyId="16" x="-205" z="155" minDifficulty="Lunatic"/>
+    <Spawn time="55" enemyId="16" x="-115" z="155"/>
+    <Spawn time="55" enemyId="16" x="115" z="155"/>
+    <Spawn time="55" enemyId="16" x="205" z="155" minDifficulty="Lunatic"/>
+    <Spawn time="56" enemyId="20" minDifficulty="Lunatic"/>
+    <Spawn time="56.2" enemyId="16" x="-165" z="155" minDifficulty="Normal"/>
+    <Spawn time="56.2" enemyId="16" x="-75" z="155" minDifficulty="Lunatic"/>
+    <Spawn time="56.2" enemyId="16" x="75" z="155" minDifficulty="Lunatic"/>
+    <Spawn time="56.2" enemyId="16" x="165" z="155" minDifficulty="Normal"/>
+  </Wave>
+</WaveData>

@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- bulletInfoList 中每条 BulletInfo 的 id 为唯一弹种编号。routeType 取 1 直线、2 波浪、3 向左转弯、4 向右转弯、5 追踪。
+       damageMilli 为特殊模式每发基础伤害，正整数，默认 1000 即 1 HP，750 即 0.75 HP，再乘难度受弹倍率。训练场固定 1 HP。
+       vertSpeed 沿局部前方移动，horiSpeed 为波浪横移速度振幅，单位均为世界单位每游戏秒。
+       roundSpeed 对应波浪角频率（弧度每秒）、转弯速度（度每秒）或追踪插值系数（每秒），直线忽略。
+       assetPath 为弹体预制体，deadEffPath 为消除特效，路径相对 Resources 且省略扩展名。lifeTime 为含演出的存活游戏秒数。 -->
+<BulletData>
+	<bulletInfoList>
+		<!-- 原生存模式使用 ID 1 至 20。旧发射器按 ID 减一取列表元素，请保留这些记录的顺序。 -->
+		<BulletInfo id="1" routeType="1" vertSpeed="30" horiSpeed="0" roundSpeed="0" assetPath="Bullet/Enemybullet1" deadEffPath="Effect/BulletDeadeff1_P" lifeTime="8"/>
+		<BulletInfo id="2" routeType="1" vertSpeed="40" horiSpeed="0" roundSpeed="0" assetPath="Bullet/Enemybullet2" deadEffPath="Effect/BulletDeadeff2_OR" lifeTime="8"/>
+		<BulletInfo id="3" routeType="1" vertSpeed="50" horiSpeed="0" roundSpeed="0" assetPath="Bullet/Enemybullet3" deadEffPath="Effect/BulletDeadeff3_B" lifeTime="8"/>
+		<BulletInfo id="4" routeType="1" vertSpeed="60" horiSpeed="0" roundSpeed="0" assetPath="Bullet/Enemybullet4" deadEffPath="Effect/BulletDeadeff4_Y" lifeTime="8"/>
+		<BulletInfo id="5" routeType="2" vertSpeed="30" horiSpeed="70" roundSpeed="6" assetPath="Bullet/Enemybullet1" deadEffPath="Effect/BulletDeadeff1_P" lifeTime="8"/>
+		<BulletInfo id="6" routeType="2" vertSpeed="40" horiSpeed="70" roundSpeed="6" assetPath="Bullet/Enemybullet2" deadEffPath="Effect/BulletDeadeff2_OR" lifeTime="8"/>
+		<BulletInfo id="7" routeType="2" vertSpeed="50" horiSpeed="70" roundSpeed="6" assetPath="Bullet/Enemybullet3" deadEffPath="Effect/BulletDeadeff3_B" lifeTime="8"/>
+		<BulletInfo id="8" routeType="2" vertSpeed="60" horiSpeed="70" roundSpeed="6" assetPath="Bullet/Enemybullet4" deadEffPath="Effect/BulletDeadeff4_Y" lifeTime="8"/>
+		<BulletInfo id="9" routeType="3" vertSpeed="30" horiSpeed="0" roundSpeed="30" assetPath="Bullet/Enemybullet1" deadEffPath="Effect/BulletDeadeff1_P" lifeTime="8"/>
+		<BulletInfo id="10" routeType="3" vertSpeed="40" horiSpeed="0" roundSpeed="30" assetPath="Bullet/Enemybullet2" deadEffPath="Effect/BulletDeadeff2_OR" lifeTime="8"/>
+		<BulletInfo id="11" routeType="3" vertSpeed="50" horiSpeed="0" roundSpeed="30" assetPath="Bullet/Enemybullet3" deadEffPath="Effect/BulletDeadeff3_B" lifeTime="8"/>
+		<BulletInfo id="12" routeType="3" vertSpeed="60" horiSpeed="0" roundSpeed="30" assetPath="Bullet/Enemybullet4" deadEffPath="Effect/BulletDeadeff4_Y" lifeTime="8"/>
+		<BulletInfo id="13" routeType="4" vertSpeed="30" horiSpeed="0" roundSpeed="30" assetPath="Bullet/Enemybullet1" deadEffPath="Effect/BulletDeadeff1_P" lifeTime="8"/>
+		<BulletInfo id="14" routeType="4" vertSpeed="40" horiSpeed="0" roundSpeed="30" assetPath="Bullet/Enemybullet2" deadEffPath="Effect/BulletDeadeff2_OR" lifeTime="8"/>
+		<BulletInfo id="15" routeType="4" vertSpeed="50" horiSpeed="0" roundSpeed="30" assetPath="Bullet/Enemybullet3" deadEffPath="Effect/BulletDeadeff3_B" lifeTime="8"/>
+		<BulletInfo id="16" routeType="4" vertSpeed="60" horiSpeed="0" roundSpeed="30" assetPath="Bullet/Enemybullet4" deadEffPath="Effect/BulletDeadeff4_Y" lifeTime="8"/>
+		<BulletInfo id="17" routeType="5" vertSpeed="30" horiSpeed="0" roundSpeed="40" assetPath="Bullet/Enemybullet1" deadEffPath="Effect/BulletDeadeff1_P" lifeTime="8"/>
+		<BulletInfo id="18" routeType="5" vertSpeed="40" horiSpeed="0" roundSpeed="40" assetPath="Bullet/Enemybullet2" deadEffPath="Effect/BulletDeadeff2_OR" lifeTime="8"/>
+		<BulletInfo id="19" routeType="5" vertSpeed="50" horiSpeed="0" roundSpeed="40" assetPath="Bullet/Enemybullet3" deadEffPath="Effect/BulletDeadeff3_B" lifeTime="8"/>
+		<BulletInfo id="20" routeType="5" vertSpeed="60" horiSpeed="0" roundSpeed="40" assetPath="Bullet/Enemybullet4" deadEffPath="Effect/BulletDeadeff4_Y" lifeTime="8"/>
+		<!-- 隐藏模式的专用弹种从 ID 101 起追加，发射器按 ID 选取。可复用同一弹体和爆炸资源，分别配置轨迹、速度和寿命 -->
+		<BulletInfo id="101" routeType="1" vertSpeed="75" horiSpeed="0" roundSpeed="0" assetPath="Bullet/Enemybullet1" deadEffPath="Effect/BulletDeadeff1_P" lifeTime="15"/>
+		<!-- 102 用于驻留杂兵的慢速封路弹；上一条 101 用于下飞杂兵，弹速 75 高于机速 50 -->
+		<BulletInfo id="102" routeType="1" vertSpeed="25" horiSpeed="0" roundSpeed="0" assetPath="Bullet/Enemybullet1" deadEffPath="Effect/BulletDeadeff1_P" lifeTime="15"/>
+		<!-- Boss Sprite 弹释放后主要靠出屏清理，60 秒寿命包含编队演出时间，作为兜底。PatternData 的 Pool 按 ID 引用这些记录。
+		     预制体后缀为颜色代号，deadEffPath 指向同色特效。两种路径均相对 Resources，省略扩展名。 -->
+		<!-- Arrow箭头弹 配色依次为紫、红、橙、黄、绿、青、蓝。 -->
+		<BulletInfo id="103" routeType="1" vertSpeed="22" horiSpeed="0" roundSpeed="0" assetPath="Bullet/BossbulletA_P" deadEffPath="Effect/BulletDeadeff1_P" lifeTime="60"/>
+		<BulletInfo id="111" routeType="1" vertSpeed="22" horiSpeed="0" roundSpeed="0" assetPath="Bullet/BossbulletA_R" deadEffPath="Effect/BulletDeadeff7_R" lifeTime="60"/>
+		<BulletInfo id="112" routeType="1" vertSpeed="22" horiSpeed="0" roundSpeed="0" assetPath="Bullet/BossbulletA_OR" deadEffPath="Effect/BulletDeadeff2_OR" lifeTime="60"/>
+		<BulletInfo id="113" routeType="1" vertSpeed="22" horiSpeed="0" roundSpeed="0" assetPath="Bullet/BossbulletA_Y" deadEffPath="Effect/BulletDeadeff4_Y" lifeTime="60"/>
+		<BulletInfo id="114" routeType="1" vertSpeed="22" horiSpeed="0" roundSpeed="0" assetPath="Bullet/BossbulletA_G" deadEffPath="Effect/BulletDeadeff5_G" lifeTime="60"/>
+		<BulletInfo id="115" routeType="1" vertSpeed="22" horiSpeed="0" roundSpeed="0" assetPath="Bullet/BossbulletA_C" deadEffPath="Effect/BulletDeadeff6_C" lifeTime="60"/>
+		<BulletInfo id="116" routeType="1" vertSpeed="22" horiSpeed="0" roundSpeed="0" assetPath="Bullet/BossbulletA_B" deadEffPath="Effect/BulletDeadeff3_B" lifeTime="60"/>
+		<!-- Oval椭圆弹 配色依次为紫、红、橙、黄、绿、青、蓝。 -->
+		<BulletInfo id="104" routeType="1" vertSpeed="22" horiSpeed="0" roundSpeed="0" assetPath="Bullet/BossbulletO_P" deadEffPath="Effect/BulletDeadeff1_P" lifeTime="60"/>
+		<BulletInfo id="121" routeType="1" vertSpeed="22" horiSpeed="0" roundSpeed="0" assetPath="Bullet/BossbulletO_R" deadEffPath="Effect/BulletDeadeff7_R" lifeTime="60"/>
+		<BulletInfo id="122" routeType="1" vertSpeed="22" horiSpeed="0" roundSpeed="0" assetPath="Bullet/BossbulletO_OR" deadEffPath="Effect/BulletDeadeff2_OR" lifeTime="60"/>
+		<BulletInfo id="123" routeType="1" vertSpeed="22" horiSpeed="0" roundSpeed="0" assetPath="Bullet/BossbulletO_Y" deadEffPath="Effect/BulletDeadeff4_Y" lifeTime="60"/>
+		<BulletInfo id="124" routeType="1" vertSpeed="22" horiSpeed="0" roundSpeed="0" assetPath="Bullet/BossbulletO_G" deadEffPath="Effect/BulletDeadeff5_G" lifeTime="60"/>
+		<BulletInfo id="125" routeType="1" vertSpeed="22" horiSpeed="0" roundSpeed="0" assetPath="Bullet/BossbulletO_C" deadEffPath="Effect/BulletDeadeff6_C" lifeTime="60"/>
+		<BulletInfo id="126" routeType="1" vertSpeed="22" horiSpeed="0" roundSpeed="0" assetPath="Bullet/BossbulletO_B" deadEffPath="Effect/BulletDeadeff3_B" lifeTime="60"/>
+		<!-- C圆弹 105 紫，131 至 136 依次为红、橙、黄、绿、青、蓝。 -->
+		<BulletInfo id="105" routeType="1" vertSpeed="22" horiSpeed="0" roundSpeed="0" assetPath="Bullet/BossbulletC_P" deadEffPath="Effect/BulletDeadeff1_P" lifeTime="60"/>
+		<BulletInfo id="131" routeType="1" vertSpeed="22" horiSpeed="0" roundSpeed="0" assetPath="Bullet/BossbulletC_R" deadEffPath="Effect/BulletDeadeff7_R" lifeTime="60"/>
+		<BulletInfo id="132" routeType="1" vertSpeed="22" horiSpeed="0" roundSpeed="0" assetPath="Bullet/BossbulletC_OR" deadEffPath="Effect/BulletDeadeff2_OR" lifeTime="60"/>
+		<BulletInfo id="133" routeType="1" vertSpeed="22" horiSpeed="0" roundSpeed="0" assetPath="Bullet/BossbulletC_Y" deadEffPath="Effect/BulletDeadeff4_Y" lifeTime="60"/>
+		<BulletInfo id="134" routeType="1" vertSpeed="22" horiSpeed="0" roundSpeed="0" assetPath="Bullet/BossbulletC_G" deadEffPath="Effect/BulletDeadeff5_G" lifeTime="60"/>
+		<BulletInfo id="135" routeType="1" vertSpeed="22" horiSpeed="0" roundSpeed="0" assetPath="Bullet/BossbulletC_C" deadEffPath="Effect/BulletDeadeff6_C" lifeTime="60"/>
+		<BulletInfo id="136" routeType="1" vertSpeed="22" horiSpeed="0" roundSpeed="0" assetPath="Bullet/BossbulletC_B" deadEffPath="Effect/BulletDeadeff3_B" lifeTime="60"/>
+		<!-- 141 为全向点射，142 为 Lunatic 专属的白芯玫红星形追踪弹（Pursuit_Star），不加入随机弹池。基础弹道均为直线，锁定后转向由 Volley.turnRate 控制。
+		     vertSpeed 为世界单位/游戏秒，lifeTime 从出膛计时，含弹环展开，单位游戏秒。 -->
+		<BulletInfo id="141" routeType="1" vertSpeed="54" horiSpeed="0" roundSpeed="0" assetPath="Bullet/BossbulletO_Y" deadEffPath="Effect/BulletDeadeff4_Y" lifeTime="12"/>
+		<BulletInfo id="142" damageMilli="750" routeType="1" vertSpeed="40" horiSpeed="0" roundSpeed="0" assetPath="Bullet/Bossbullet_Star" deadEffPath="Effect/BulletDeadeff1_P" lifeTime="7"/>
+	</bulletInfoList>
+</BulletData>

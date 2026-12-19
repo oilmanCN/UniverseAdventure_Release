@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- fireInfoList 至少保留一个 FireInfo。id 是 TrainingPressureData.fireWeights 的引用编号，关闭压力曲线时等概率抽取。
+       type 取 1 为直射、2 为扇形散射。num 为每组正整数弹数。ids 填首尾两个弹种编号，以英文逗号分隔，两端均参与抽取。
+       cd 为组内间隔，散射填 0 时整组齐射。delay 为完成本组后至下一组的等待。
+       homingDelay 为散射齐射时追踪弹先直飞的时间，省略为 0。所有时间均为非负游戏秒。 -->
+<FireData>
+	<fireInfoList>
+		<FireInfo id="1" type="1" num="5" cd="2" ids="1,10" delay="8"/>
+		<FireInfo id="2" type="2" num="5" cd="0" ids="11,20" delay="10" homingDelay="2"/>
+		<FireInfo id="3" type="2" num="8" cd="1" ids="1,20" delay="5"/>
+		<FireInfo id="4" type="1" num="10" cd="1.5" ids="5,15" delay="10"/>
+	</fireInfoList>
+</FireData>

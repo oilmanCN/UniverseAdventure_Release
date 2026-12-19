@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- roleList 的 RoleInfo 按选机顺序排列，角色索引从 0 开始。五项均需填写。
+       hp 为初始生命点数，特殊模式再乘 playerHpRate 千分比得到生命上限。speed 是移动速度档位，训练场乘 25，特殊模式乘 PlayerWeaponData.speedFactor。
+       volume 是选机体积格数，特殊模式低速受弹半径为基准值乘 volume / 5，非正值用基准半径。撞机始终使用原机身。assetPath 填 Resources 内机体预制体路径，不带扩展名。
+       scale 是选机预览模型的等比缩放系数，填写正数，战斗使用原预制体尺寸。 -->
+<RoleData>
+	<roleList>
+		<RoleInfo hp="5" speed="5" volume="5" assetPath="Model/plane1" scale="15"/>
+		<RoleInfo hp="4" speed="6" volume="4" assetPath="Model/plane2" scale="15"/>
+		<RoleInfo hp="3" speed="7" volume="3" assetPath="Model/plane3" scale="15"/>
+		<RoleInfo hp="10" speed="3" volume="10" assetPath="Model/plane4" scale="5"/>
+		<RoleInfo hp="6" speed="4" volume="6" assetPath="Model/plane5" scale="10"/>
+	</roleList>
+</RoleData>

@@ -1,0 +1,54 @@
+<DifficultyData>
+  <!-- Level 每档一行，id 必填 Easy、Normal 或 Lunatic。普通倍率默认 1，下列三个正整数千分比默认 1000。
+       playerHpRate 每格生命容量，1500 即每格 1.5 HP。bulletDamageRate 乘敌弹 damageMilli 后除以 1000。
+       contactDamageRate 乘杂兵 contactDamage 后除以 1000 得实际 HP 伤害，母舰和僚机仍致命。三项均不影响训练场。
+       基准来自 EnemyData、PatternData、BossData。另在 WaveData 用 Spawn.minDifficulty 控制出场数量。
+       minionHp 杂兵生命。pace 同比调整杂兵移动、入场、曲线频率及 shotSpeed，保持弹速优势。
+       minionInterval 杂兵首发和冷却时间倍率，越大射速越慢，原本无冷却的技能仍无冷却。
+       density 所有敌方弹环和图案密度。瞄准弹保留中心弹，侧弹按对取整，花瓣和风车按整瓣换算，至少两瓣。
+       bossHp 母舰生命与阶段阈值同步缩放，取整后各阈值必须仍严格递减且为正。
+       bossSpeed 母舰和僚机移动速度。bossInterval 母舰到站等待、停留、途中出招间隔与僚机首发及冷却。
+       wingHp 僚机生命。respawn 僚机复活等待时间倍率，原值 0 仍禁用复活。所有生命取整后至少 1 点。 -->
+  <!-- Level 下可选 Minion 子节点，每种机型每档至多一条。enemyId 引用仅有一条 Timed 规则的杂兵编号。
+       hp 为最终生命点数（正整数），first 为首发等待（默认 0，非负游戏秒），interval 为后续开火间隔（正游戏秒）。
+       这三项不再乘倍率。机速、弹速仍乘 pace。21 为纵向封锁机，每排间距与出生时间见 WaveData。 -->
+  <!-- Level 下可选一个 Rescue，Boss 救援剧情结束时恢复半血并执行一次。省略时不清弹、保护 1 秒。
+       clearAll 默认 false，true 清除本场所有已发射敌弹，忽略 clearRadius。不会中断后续发射或影响手动消弹。
+       clearRadius 为以玩家中心计算的 XZ 平面半径（非负世界单位，含边界），默认 0 表示不清弹。
+       invincibleTime 为恢复操作后的无敌时长（非负游戏秒），默认 1，0 不追加保护，暂停不计时。 -->
+  <!-- 首轮与通关后的 Easy 共用同一套数值。提高低档压力时保留原有编队门槛。 -->
+  <Level id="Easy" minionHp="0.65" pace="0.80" minionInterval="1.60" density="0.55"
+         playerHpRate="1500" bulletDamageRate="1000" contactDamageRate="1000"
+         bossHp="0.70" bossSpeed="0.84" bossInterval="1.45" wingHp="0.60" respawn="1.78">
+    <Rescue clearAll="true" clearRadius="0" invincibleTime="0.5"/>
+    <Minion enemyId="21" hp="3" first="0.8" interval="1.68"/>
+  </Level>
+  <Level id="Normal" minionHp="0.91" pace="0.94" minionInterval="1.18" density="0.89"
+         playerHpRate="1500" bulletDamageRate="1000" contactDamageRate="1000"
+         bossHp="0.91" bossSpeed="0.94" bossInterval="1.15" wingHp="0.90" respawn="1.32">
+    <Rescue clearAll="false" clearRadius="100" invincibleTime="1"/>
+    <Minion enemyId="21" hp="3" first="1.4" interval="2.4"/>
+  </Level>
+  <!-- Level 下可选 Contact：enemyId 引用 EnemyData 的杂兵编号，每档每种最多一条。
+       rate 和 damageMilli 二选一，均填正整数。rate 为千分比，替代本档 contactDamageRate。
+       damageMilli 直接指定最终伤害，500 即 0.5 HP，不再乘倍率。省略整个节点时沿用本档倍率。
+       仅最高档横冲 2 × 750 / 1000 = 1.5 HP，竖冲 1 × 750 / 1000 = 0.75 HP。 -->
+  <!-- 最高档保留九排竖向封锁与原有图案颗数，单独放慢封锁机首发和后续射击。 -->
+  <Level id="Lunatic" minionHp="1.03" pace="1.02" minionInterval="1.02"
+         playerHpRate="1500" bulletDamageRate="1000" contactDamageRate="1000"
+         bossHp="1.03" bossSpeed="1.02" bossInterval="0.98" wingHp="1.03" respawn="0.98">
+    <Rescue clearAll="false" clearRadius="200" invincibleTime="2"/>
+    <Contact enemyId="11" damageMilli="500"/>
+    <Contact enemyId="12" damageMilli="500"/>
+    <Contact enemyId="13" damageMilli="500"/>
+    <Contact enemyId="14" damageMilli="500"/>
+    <Contact enemyId="15" damageMilli="500"/>
+    <Contact enemyId="16" damageMilli="500"/>
+    <Contact enemyId="17" damageMilli="500"/>
+    <Contact enemyId="18" damageMilli="500"/>
+    <Contact enemyId="19" damageMilli="500"/>
+    <Contact enemyId="20" rate="750"/>
+    <Contact enemyId="21" rate="750"/>
+    <Minion enemyId="21" hp="4" first="1" interval="1.65"/>
+  </Level>
+</DifficultyData>

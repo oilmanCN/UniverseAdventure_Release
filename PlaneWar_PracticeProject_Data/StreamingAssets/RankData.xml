@@ -1,0 +1,27 @@
+<RankData>
+  <!-- 首次读取训练榜且本地没有 RankData.xml 时使用。已有存档优先，特殊榜独立。
+       rankDataList 按生存时间从长到短排列，最多 20 行。RankInfo 的 id 为唯一提交序号，
+       name 是显示呼号，score 是得分（只展示），time 是生存秒数。同秒时较小 id 优先。 -->
+  <rankDataList>
+    <RankInfo id="1" name="ZUN" score="9" time="180"/>
+    <RankInfo id="2" name="ORACLE" score="0" time="137"/>
+    <RankInfo id="3" name="HAL9000" score="1" time="120"/>
+    <RankInfo id="4" name="42" score="42" time="104"/>
+    <RankInfo id="5" name="ERINN" score="3" time="96"/>
+    <RankInfo id="6" name="APOLLO13" score="13" time="88"/>
+    <RankInfo id="7" name="SAKUYA" score="0" time="76"/>
+    <RankInfo id="8" name="NO_ODDS" score="2" time="69"/>
+    <RankInfo id="9" name="AFK" score="0" time="62"/>
+    <RankInfo id="10" name="TEATIME" score="1" time="55"/>
+    <RankInfo id="11" name="ECLIPSE" score="5" time="48"/>
+    <RankInfo id="12" name="FROZEN" score="0" time="42"/>
+    <RankInfo id="13" name="BADAPPLE" score="4" time="39"/>
+    <RankInfo id="14" name="RANK1" score="0" time="36"/>
+    <RankInfo id="15" name="NOHIT" score="2" time="31"/>
+    <RankInfo id="16" name="BEER" score="1" time="26"/>
+    <RankInfo id="17" name="SHIFT" score="0" time="21"/>
+    <RankInfo id="18" name="FISH" score="2" time="16"/>
+    <RankInfo id="19" name="TOWEL" score="0" time="10"/>
+    <RankInfo id="20" name="PANIC" score="0" time="3"/>
+  </rankDataList>
+</RankData>

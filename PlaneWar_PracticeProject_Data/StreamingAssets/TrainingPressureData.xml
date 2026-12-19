@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- TrainingPressureData 仅用于 GameScene。enabled 默认 true，false 直接使用教程原始抽取。
+     Stage 按 start 严格递增，首段必须从 0 开始，末段持续到本局结束。
+     name 是 GM 中的阶段名。start 为包含起点的生存游戏秒数，暂停不计时。
+     fireWeights 按 FireData 中方案 id:权重 配对，逗号分隔。权重为正整数，没列出的方案不参与本阶段。
+     cd、delay 分别乘组内秒数、上一组结束后等待秒数，均为正数。原 cd=0 的整组齐射仍然同时发射。
+     count 乘组内弹数，四舍五入，散射至少 2 颗。speed 只乘前进速度，转向、横移和寿命保持原值。
+     homingWeight 为每个追踪弹种的非负整数权重，0 禁用追踪弹。normalWeight 为每个非追踪弹种的正整数权重。
+     两者默认都是 1，仅在方案 ids 范围内比较。禁用追踪弹后，每个参与抽取的方案必须至少保留一种非追踪弹。
+     所有倍率默认 1。每次装填只抽一次方案和弹种，整组沿用同一档参数，不改飞行中的弹。 -->
+<TrainingPressureData enabled="true">
+  <Stage name="适应" start="0"   fireWeights="1:1,2:1,3:1,4:1" speed="0.70" count="0.60" cd="1.40" delay="1.50" homingWeight="0"/>
+  <Stage name="热身" start="30"  fireWeights="1:1,2:1,3:1,4:1" speed="0.80" count="0.75" cd="1.25" delay="1.30" homingWeight="1" normalWeight="3"/>
+  <Stage name="加压" start="55"  fireWeights="1:1,2:1,3:1,4:1" speed="0.90" count="0.90" cd="1.10" delay="1.15" homingWeight="2" normalWeight="3"/>
+  <Stage name="强化" start="80"  fireWeights="1:1,2:1,3:1,4:1" speed="1.00" count="1.00" cd="1.00" delay="1.00"/>
+  <Stage name="高压" start="110" fireWeights="1:3,2:5,3:7,4:5" speed="1.05" count="1.10" cd="0.95" delay="0.90" homingWeight="5" normalWeight="4"/>
+  <Stage name="极限" start="165" fireWeights="1:3,2:5,3:7,4:5" speed="1.10" count="1.20" cd="0.85" delay="0.80" homingWeight="3" normalWeight="2"/>
+  <Stage name="永续" start="220" fireWeights="1:2,2:5,3:8,4:5" speed="1.15" count="1.30" cd="0.75" delay="0.70" homingWeight="2"/>
+</TrainingPressureData>
