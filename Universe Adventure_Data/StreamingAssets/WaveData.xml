@@ -5,12 +5,13 @@
        maxDifficulty 为最高出场难度，默认 Lunatic，上下限均包含本档。21 号的同一排按难度互斥，血量与开火节奏见 DifficultyData。
        注释中的排数指完整编队。各档均须保留至少一架，KillCount 目标不可超过最低档可击毁数量。
        Spawn.time 从本波开始计游戏秒，按升序填写，相同时间同时出现；enemyId 引用 EnemyData 的杂兵 Shooter.id。
-       x、z 是世界坐标，右上为正，Y 固定为 0。lifetime 可选，正数为强制撤退的游戏秒数，默认 0 不强撤。
+       x、z 是世界坐标，右上为正，Y 固定为 0。lifetime 单位为游戏秒，-1 表示无限驻留，省略或 0 也不计时。仅穿场机可按正数定时撤退。
        rowSpacing 默认 0 表示单架；正数（至少 1）为横排最大间距，单位为世界单位，按相机可视宽度均分。
        横排的 x 表示整排水平偏移，z 是入场高度。SideRush 单独生成，不填 x、z，自动锁定玩家横线，贴底时抬至血条上方，贴顶时保留半个机位。
-       驻留和巡航单位不主动飞出，建议配置 lifetime。离场、撤退和撞机都不算击毁。
+       Stationary、Patrol、Vertical、Waypoints 固定无限驻留，即使误填正数也不撤退。
+       ClearAll 等待这些单位被击破或撞毁。穿场机仍会飞离，离场、撤退和撞机都不算击毁。
        消弹说明和暂停菜单冻结本波计时，不会在恢复时补发暂停期间的敌人。 -->
-  <!-- 穿场机的 x、z 为实际起点，入场机为目标站位。lifetime 包含入场耗时。
+  <!-- 穿场机的 x、z 为实际起点，入场机为目标站位。无限驻留从入场开始生效，入场时也能击破。
        同 time 的 Spawn 同时成排出现。相邻排错开横坐标和时间，给玩家留出换线窗口。 -->
   <!-- 前两组双排不插横冲，Lunatic 在 102 第 37 秒保留一次横竖夹击。第二排约错开半个机距。 -->
   <Wave id="101" end="ClearAll">
@@ -32,7 +33,7 @@
     <Spawn time="8" enemyId="12" x="90" z="155"/>
     <Spawn time="8" enemyId="12" x="180" z="155" minDifficulty="Lunatic"/>
     <!-- 中段 11 至 25 秒。侧翼定点压制，交替通过斜降和曲线编队。 -->
-    <Spawn time="11" enemyId="17" x="-126" z="85" lifetime="11"/>
+    <Spawn time="11" enemyId="17" x="-126" z="85" lifetime="-1"/>
     <Spawn time="12" enemyId="14" x="-192" z="155"/>
     <Spawn time="12" enemyId="14" x="-96" z="155" minDifficulty="Normal"/>
     <Spawn time="12" enemyId="14" x="96" z="155" minDifficulty="Normal"/>
@@ -55,7 +56,7 @@
     <Spawn time="19" enemyId="12" x="120" z="155"/>
     <Spawn time="19" enemyId="12" x="200" z="155" minDifficulty="Lunatic"/>
     <Spawn time="19" enemyId="20" minDifficulty="Lunatic"/>
-    <Spawn time="22" enemyId="11" x="110" z="88" lifetime="11" minDifficulty="Normal"/>
+    <Spawn time="22" enemyId="11" x="110" z="88" lifetime="-1" minDifficulty="Normal"/>
     <Spawn time="23" enemyId="15" x="-150" z="155"/>
     <Spawn time="23" enemyId="15" x="0" z="155" minDifficulty="Normal"/>
     <Spawn time="23" enemyId="15" x="150" z="155"/>
@@ -109,8 +110,8 @@
     <Spawn time="5" enemyId="12" x="95" z="155" minDifficulty="Normal"/>
     <Spawn time="5" enemyId="12" x="185" z="155"/>
     <Spawn time="6" enemyId="20"/>
-    <Spawn time="8" enemyId="18" x="-130" z="72" lifetime="11"/>
-    <Spawn time="8" enemyId="11" x="120" z="88" lifetime="11" minDifficulty="Normal"/>
+    <Spawn time="8" enemyId="18" x="-130" z="72" lifetime="-1"/>
+    <Spawn time="8" enemyId="11" x="120" z="88" lifetime="-1" minDifficulty="Normal"/>
     <Spawn time="10" enemyId="15" x="-165" z="155" minDifficulty="Lunatic"/>
     <Spawn time="10" enemyId="15" x="-55" z="155"/>
     <Spawn time="10" enemyId="15" x="55" z="155"/>
@@ -150,7 +151,7 @@
     <Spawn time="22.2" enemyId="16" x="75" z="155" minDifficulty="Normal"/>
     <Spawn time="22.2" enemyId="16" x="165" z="155" minDifficulty="Lunatic"/>
     <Spawn time="24" enemyId="20" minDifficulty="Normal"/>
-    <Spawn time="28" enemyId="19" x="0" z="94" lifetime="13"/>
+    <Spawn time="28" enemyId="19" x="0" z="94" lifetime="-1"/>
     <Spawn time="29" enemyId="13" x="-150" z="155" minDifficulty="Normal"/>
     <Spawn time="29" enemyId="13" x="150" z="155" minDifficulty="Normal"/>
     <Spawn time="30" enemyId="20"/>
@@ -177,8 +178,8 @@
     <Spawn time="38" enemyId="12" x="200" z="155" minDifficulty="Normal"/>
     <!-- 后段。先由两翼纵向巡逻机压制，再用五排混编收尾。 -->
     <Spawn time="41" enemyId="20" minDifficulty="Lunatic"/>
-    <Spawn time="42" enemyId="18" x="-142" z="72" lifetime="11" minDifficulty="Normal"/>
-    <Spawn time="42" enemyId="18" x="142" z="72" lifetime="11" minDifficulty="Normal"/>
+    <Spawn time="42" enemyId="18" x="-142" z="72" lifetime="-1" minDifficulty="Normal"/>
+    <Spawn time="42" enemyId="18" x="142" z="72" lifetime="-1" minDifficulty="Normal"/>
     <Spawn time="43" enemyId="14" x="-205" z="155"/>
     <Spawn time="43" enemyId="14" x="-105" z="155" minDifficulty="Normal"/>
     <Spawn time="43" enemyId="14" x="105" z="155" minDifficulty="Normal"/>

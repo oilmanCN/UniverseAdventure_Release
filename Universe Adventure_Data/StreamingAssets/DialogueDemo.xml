@@ -940,7 +940,7 @@
     <Narration id="r0009">
       <Main lang="CH">门被推开一条缝。一个戴着白色荷叶边睡帽、背后张着两扇挂满七彩结晶的奇怪翅膀的金发少女探出头来。</Main>
     </Narration>
-    <Show actor="flandre" slot="1" portrait="UI_item/TouhouChara/Flandre_13_Suspicious" duration="1" offsetY="-10"/>
+    <Show actor="flandre" slot="1" portrait="UI_item/TouhouChara/Flandre_13_Suspicious" duration="1" offsetY="-60"/>
     <Line id="r0010" actor="flandre" displayName="???">
       <Main lang="JP">ねえ、そっちから開けたの？ さっきまで向こうは地下の廊下だったのに。</Main>
       <Sub lang="CH" label="舰载译文">喂，是你从那边开的门？刚才门外明明还是地下室的走廊。</Sub>
@@ -970,7 +970,7 @@
       <Main lang="CH">我没有打开门，我打开的是导航，而且我刚刚才来到这里。我倒是想问问你，这里为什么凭空出现一道门？</Main>
       <Sub lang="JP" label="系统发出">俺は扉を開けていない。開いたのは航法画面だ。それに、ここに着いたばかりなんだ。むしろこっちが聞きたい。どうしてここに突然扉が現れたんだ？</Sub>
     </Line>
-    <Show actor="flandre" slot="1" portrait="UI_item/TouhouChara/Flandre_01_Neutral" offsetY="-10"/>
+    <Show actor="flandre" slot="1" portrait="UI_item/TouhouChara/Flandre_01_Neutral" offsetY="-60"/>
     <Line id="r0018" actor="flandre" displayName="???">
       <Main lang="JP">私にも分からないわ。ここは私の家なの。ちゃんと部屋にいたのに、扉を開けたらあなたがいたのよ。</Main>
       <Sub lang="CH" label="舰载译文">我也不清楚，这里本来是我家，我待的好好的，一开门就见到你了。</Sub>
@@ -979,16 +979,16 @@
       <Main lang="CH">孩子，你叫什么名字？我的名字是ORAKLE。</Main>
       <Sub lang="JP" label="系统发出">お嬢ちゃん、名前は？ 俺はORAKLEだ。</Sub>
     </Line>
-    <Show actor="flandre" slot="1" portrait="UI_item/TouhouChara/Flandre_15_Smug" offsetY="-10"/>
+    <Show actor="flandre" slot="1" portrait="UI_item/TouhouChara/Flandre_15_Smug" offsetY="-60"/>
     <Line id="r0020" actor="flandre" displayName="???">
       <Main lang="JP">フランドール・スカーレット。長かったらフランでいいわ。</Main>
       <Sub lang="CH" label="舰载译文">芙兰朵露·斯卡蕾特。嫌长的话，叫芙兰就行。</Sub>
     </Line>
-    <Show actor="flandre" slot="1" portrait="UI_item/TouhouChara/Flandre_03_Smile" offsetY="-10"/>
+    <Show actor="flandre" slot="1" portrait="UI_item/TouhouChara/Flandre_03_Smile" offsetY="-60"/>
     <Narration id="r0021">
       <Main lang="CH">少女盯着眼前的大铁块，似乎来了点兴致。几只小蝙蝠忽闪着飞出，啪嗒贴在战机的装甲玻璃上，其中一只还冲飞行员挥了挥翅膀</Main>
     </Narration>
-    <Show actor="flandre" slot="1" portrait="UI_item/TouhouChara/Flandre_02_Speaking" offsetY="-10"/>
+    <Show actor="flandre" slot="1" portrait="UI_item/TouhouChara/Flandre_02_Speaking" offsetY="-60"/>
     <Line id="r0022" actor="flandre" displayName="芙兰朵露">
       <Main lang="JP">その鉄の鳥、中は暗い？ コウモリになって隙間から入ってもいい？ ……あ、でも主に招かれなきゃ入れないんだっけ？</Main>
       <Sub lang="CH" label="舰载译文">你那只铁鸟里面暗不暗？我变成蝙蝠从缝里进去看看，可以吗？……啊，不过是不是得主人邀请才能进呀？</Sub>
@@ -1003,7 +1003,7 @@
       <Main lang="CH">别进来。我不邀请你。外面那个也别碰。</Main>
       <Sub lang="JP" label="系统发出">入るな。招待はしない。外の扉にも触らないでくれ。</Sub>
     </Line>
-    <Show actor="flandre" slot="1" portrait="UI_item/TouhouChara/Flandre_14_Resigned" offsetY="-10"/>
+    <Show actor="flandre" slot="1" portrait="UI_item/TouhouChara/Flandre_14_Resigned" offsetY="-60"/>
     <Line id="r0026" actor="flandre" displayName="芙兰朵露">
       <Main lang="JP">けちー。じゃあ、ちょっとばらしてみてもいい？ あとで元に戻すから。たぶん。</Main>
       <Sub lang="CH" label="舰载译文">小气鬼——那我拆开看看总行吧？过会儿会装回去的。大概。</Sub>
@@ -1015,7 +1015,7 @@
     <Narration id="r0028">
       <Main lang="CH">飞行员随手确认了飞船舱门状态，已全部锁紧</Main>
     </Narration>
-    <Show actor="flandre" slot="1" portrait="UI_item/TouhouChara/Flandre_10_Worried" offsetY="-10"/>
+    <Show actor="flandre" slot="1" portrait="UI_item/TouhouChara/Flandre_10_Worried" offsetY="-60"/>
     <Line id="r0029" actor="flandre" displayName="芙兰朵露">
       <Main lang="JP">ねえ、あなたのいる外の世界って、どんなところ？ 雨は降る？ お姉様、雨の日は外に出ちゃダメって言うのよ。流れる水は苦手だから。</Main>
       <Sub lang="CH" label="舰载译文">喂，你所处的外面的世界，是什么地方？会下雨吗？姐姐大人总说下雨天不许出门，因为讨厌流动的水嘛。</Sub>
@@ -1024,7 +1024,7 @@
       <Main lang="CH">这里只有真空，不下雨。也没有流水。</Main>
       <Sub lang="JP" label="系统发出">ここは真空だ。雨は降らないし、流れる水もない。</Sub>
     </Line>
-    <Show actor="flandre" slot="1" portrait="UI_item/TouhouChara/Flandre_03_Smile" offsetY="-10"/>
+    <Show actor="flandre" slot="1" portrait="UI_item/TouhouChara/Flandre_03_Smile" offsetY="-60"/>
     <Line id="r0031" actor="flandre" displayName="芙兰朵露">
       <Main lang="JP">本当？！ じゃあ、今日だけは晴れね！ 四百九十五年ぶりの晴れだわ。ずっと地下室で遊んでた甲斐があった！</Main>
       <Sub lang="CH" label="舰载译文">真的？！那今天总算放晴了！简直是等了四百九十五年才放晴呢。一直在地下室里玩果然没白等！</Sub>
@@ -1079,12 +1079,12 @@
       <Main lang="CH">对了，那三架机器怎么全停在你后面不动了？刚刚我还被他们的人追着。</Main>
       <Sub lang="JP" label="系统发出">ところで、あの三機の機械はどうしてそっちに並んで動かないんだ？ さっきまで俺を追ってたのに。</Sub>
     </Line>
-    <Show actor="flandre" slot="1" portrait="UI_item/TouhouChara/Flandre_05_EyesClosed" offsetY="-10"/>
+    <Show actor="flandre" slot="1" portrait="UI_item/TouhouChara/Flandre_05_EyesClosed" offsetY="-60"/>
     <Line id="r0047" actor="flandre" displayName="芙兰朵露">
       <Main lang="JP">だって、うるさかったんだもの。扉の向こうがおかしいなって思った時、あの子たちがごうごう飛んできたの。先頭の子のお目目を「きゅっ」として、ドカーンってしたら、後ろの子たちは大人しくなったわ。</Main>
       <Sub lang="CH" label="舰载译文">因为它们太吵了嘛。我发现门后面不对劲的时候，这几架就轰隆隆地飞过来。我把领头那架的“眼睛”轻轻一捏，然后“嘭”了一下，剩下的就变得乖乖的了。</Sub>
     </Line>
-    <Show actor="flandre" slot="1" portrait="UI_item/TouhouChara/Flandre_15_Smug" offsetY="-10"/>
+    <Show actor="flandre" slot="1" portrait="UI_item/TouhouChara/Flandre_15_Smug" offsetY="-60"/>
     <Narration id="r0048">
       <Main lang="CH">说罢，她抬起右手，对着真空虚虚一握。一架废机残骸像易拉罐一样悄无声息地瘪成了废铁</Main>
     </Narration>
@@ -1094,7 +1094,7 @@
     <Line id="r0050" actor="system" displayName="舰载系统">
       <Main lang="CH">已经锁了，但本机不保证锁门有效，看起来她的力场比我们的消弹力场还强。</Main>
     </Line>
-    <Show actor="flandre" slot="1" portrait="UI_item/TouhouChara/Flandre_04_Laugh" offsetY="-10"/>
+    <Show actor="flandre" slot="1" portrait="UI_item/TouhouChara/Flandre_04_Laugh" offsetY="-60"/>
     <Line id="r0051" actor="flandre" displayName="芙兰朵露">
       <Main lang="JP">おい、ずいぶん楽しそうなことしてんじゃねえか。さっき遠くで、あいつらと遊んでたろ。三機がかりでも当たらないんだってな。……じゃあ、私が四機目になってやるよ。</Main>
       <Sub lang="CH" label="舰载译文">刚刚我好像看到你在远处和他们玩的很开心嘛。他们都打不中你，就算3架一起上都不行，要不我来凑个4架试试吧。</Sub>
@@ -1197,18 +1197,18 @@
     <Stamp>EP8.技高一筹</Stamp>
     <WaitClick id="r0000"/>
     <ClearStamp/>
-    <Show actor="flandre" slot="1" portrait="UI_item/TouhouChara/Flandre_10_Worried" duration="1" offsetY="-10"/>
+    <Show actor="flandre" slot="1" portrait="UI_item/TouhouChara/Flandre_10_Worried" duration="1" offsetY="-60"/>
     <Narration id="r0001">
       <Main lang="CH">战机全数爆炸。停火后，芙兰蹲在门槛边，好奇的查看着一片飘回来的战机漆片</Main>
     </Narration>
-    <Show actor="flandre" slot="2" portrait="UI_item/TouhouChara/Flandre_03_Smile" offsetY="-10"/>
+    <Show actor="flandre" slot="2" portrait="UI_item/TouhouChara/Flandre_03_Smile" offsetY="-60"/>
     <Line id="r0002" actor="flandre" displayName="芙兰朵露">
       <Main lang="JP">なあんだ、この鉄の塊、そんなに硬くないのね。……でも、さっきのよけ方、ちょっとかっこよかったわ。</Main>
       <Sub lang="CH" label="舰载译文">看来这些铁皮疙瘩也就这样嘛，感觉也不怎么硬啊。你刚才的躲避动作倒是挺帅的。</Sub>
     </Line>
     <!-- 咲夜入场：先将独演的芙兰移到右侧，再在左侧显示咲夜。 -->
-    <Show actor="flandre" slot="2" portrait="UI_item/TouhouChara/Flandre_10_Worried" offsetY="-10"/>
-    <Show actor="sakuya" slot="0" portrait="UI_item/TouhouChara/Sakuya_06_Serious" duration="1" offsetY="-10"/>
+    <Show actor="flandre" slot="2" portrait="UI_item/TouhouChara/Flandre_10_Worried" offsetY="-60"/>
+    <Show actor="sakuya" slot="0" portrait="UI_item/TouhouChara/Sakuya_06_Serious" duration="1" offsetY="-60"/>
     <Narration id="r0003">
       <Main lang="CH">一道银发蓝裙，穿着女仆装的身影悄无声息地落在门框边，手里拿着银质小刀和一叠整整齐齐的单据，对着战机微微鞠躬。</Main>
     </Narration>
@@ -1222,17 +1222,17 @@
     <Line id="r0006" actor="system" displayName="舰载系统">
       <Main lang="CH">根据旧史资料，这种情况要么是特殊部队，要么是间谍伪装的。</Main>
     </Line>
-    <Show actor="sakuya" slot="0" portrait="UI_item/TouhouChara/Sakuya_07_Angry" offsetY="-10"/>
+    <Show actor="sakuya" slot="0" portrait="UI_item/TouhouChara/Sakuya_07_Angry" offsetY="-60"/>
     <Line id="r0007" actor="sakuya" displayName="咲夜">
       <Main lang="JP">妹様、勝手にお部屋を抜け出して、こんな所までお出かけとは、どういうおつもりですか。それに、どうしてまたこちらのお客様を攻撃なさったのですか？</Main>
       <Sub lang="CH" label="舰载译文">二小姐您擅自溜出房间，跑到这种地方来，究竟打算做什么？还有为什么又要无缘无故攻击这位客人？</Sub>
     </Line>
-    <Show actor="flandre" slot="2" portrait="UI_item/TouhouChara/Flandre_17_CaughtPlaying" offsetY="-10"/>
+    <Show actor="flandre" slot="2" portrait="UI_item/TouhouChara/Flandre_17_CaughtPlaying" offsetY="-60"/>
     <Line id="r0008" actor="flandre" displayName="芙兰朵露">
       <Main lang="JP">えー、だって、扉の先が地下室じゃなかったんだもん。お姉様のお部屋まで真っ暗になりそうだったし、ちょっと気になって、外をのぞいてみただけよ。</Main>
       <Sub lang="CH" label="舰载译文">诶~，我只是看到门外连着的不是地下室，而且连姐姐大人的房间都快变得黑漆漆的，我就好奇往外看了一眼。</Sub>
     </Line>
-    <Show actor="flandre" slot="2" portrait="UI_item/TouhouChara/Flandre_02_Speaking" offsetY="-10"/>
+    <Show actor="flandre" slot="2" portrait="UI_item/TouhouChara/Flandre_02_Speaking" offsetY="-60"/>
     <Line id="r0009" actor="flandre" displayName="芙兰朵露">
       <Main lang="JP">そしたら、こんな鉄の板がいっぱい外を飛んでて、特にうるさい子たちがいたから、静かにしてもらったの。そこへこの人が来て、この鉄の箱がなんだか面白そうだったから、ちょっと遊んであげただけよ。</Main>
       <Sub lang="CH" label="舰载译文">结果我就看到一大堆这样的铁皮在外面飞，其中的一些还特别吵，我就让它们安静了。直到刚刚这个家伙过来，我看他这个铁皮箱子挺有意思，就陪他玩了一下而已嘛。</Sub>
@@ -1240,22 +1240,22 @@
     <Narration id="r0010">
       <Main lang="CH">自称咲夜的女仆无奈的叹了口气</Main>
     </Narration>
-    <Show actor="sakuya" slot="0" portrait="UI_item/TouhouChara/Sakuya_14_Resigned" offsetY="-10"/>
+    <Show actor="sakuya" slot="0" portrait="UI_item/TouhouChara/Sakuya_14_Resigned" offsetY="-60"/>
     <Line id="r0011" actor="sakuya" displayName="咲夜">
       <Main lang="JP">はあ……また後片付けが増えてしまいました。壊されたものは、数も大きさも、なかなかのものですね。罰として、後ほど妹様にもお片付けを手伝っていただきます。</Main>
       <Sub lang="CH" label="舰载译文">唉，这下又要收拾烂摊子了。这弄坏的东西可不少，也不小啊。作为惩罚，请二小姐等会也来帮忙清理一下吧。</Sub>
     </Line>
-    <Show actor="flandre" slot="2" portrait="UI_item/TouhouChara/Flandre_15_Smug" offsetY="-10"/>
+    <Show actor="flandre" slot="2" portrait="UI_item/TouhouChara/Flandre_15_Smug" offsetY="-60"/>
     <Line id="r0012" actor="flandre" displayName="芙兰朵露">
       <Main lang="JP">えー、握り潰すのは得意だけど、お片付けは苦手なのに。</Main>
       <Sub lang="CH" label="舰载译文">诶~捏碎我最拿手，但收拾我可不会啊。</Sub>
     </Line>
-    <Show actor="sakuya" slot="0" portrait="UI_item/TouhouChara/Sakuya_06_Serious" offsetY="-10"/>
+    <Show actor="sakuya" slot="0" portrait="UI_item/TouhouChara/Sakuya_06_Serious" offsetY="-60"/>
     <Line id="r0013" actor="sakuya" displayName="咲夜">
       <Main lang="JP">では、お客様にきちんとお詫びなさいませ。できなければ、後ほどお嬢様に言いつけます。それに、今日のおやつも抜きです。</Main>
       <Sub lang="CH" label="舰载译文">那么，请好好向客人道歉。做不到的话，我等会就去向大小姐告状，并且今天的点心也没有了。</Sub>
     </Line>
-    <Show actor="flandre" slot="2" portrait="UI_item/TouhouChara/Flandre_09_Sad" offsetY="-10"/>
+    <Show actor="flandre" slot="2" portrait="UI_item/TouhouChara/Flandre_09_Sad" offsetY="-60"/>
     <Line id="r0014" actor="flandre" displayName="芙兰朵露">
       <Main lang="JP">うー……ごめんなさい。咲夜が怒ると、お姉様より怖いんだもん。</Main>
       <Sub lang="CH" label="舰载译文">唔，对不起……咲夜一生气，比姐姐大人还可怕嘛。</Sub>
@@ -1274,7 +1274,7 @@
       <Main lang="CH">话说，刚才救了我的，是小姐您嘛？</Main>
       <Sub lang="JP" label="系统发出">ところで、さっき俺を助けてくれたのは、お嬢さんか？</Sub>
     </Line>
-    <Show actor="sakuya" slot="0" portrait="UI_item/TouhouChara/Sakuya_03_Smile" offsetY="-10" rescuedOnly="true"/>
+    <Show actor="sakuya" slot="0" portrait="UI_item/TouhouChara/Sakuya_03_Smile" offsetY="-60" rescuedOnly="true"/>
     <Line id="r0019" rescuedOnly="true" actor="sakuya" displayName="咲夜">
       <Main lang="JP">ええ。私は時間と縁が深うございまして、先ほど、お客様のお時間を一秒だけお借りして、安全な場所へずらしました。ご安心を。その一秒は、お返しいただかなくて結構です。</Main>
       <Sub lang="CH" label="舰载译文">是的，我与时间的关系比较紧密，您可以理解为刚刚我借用了您一秒钟，把您挪到了安全的地方。请放心，这一秒不需要您还。</Sub>
@@ -1298,12 +1298,12 @@
       <Main lang="CH">我在折跃到这片区域的时候正好多花了一秒，也是你借的？</Main>
       <Sub lang="JP" label="系统发出">ここへ跳躍してきた時、ちょうど一秒余計にかかったんだが、それもあなたが借りたのか？</Sub>
     </Line>
-    <Show actor="sakuya" slot="0" portrait="UI_item/TouhouChara/Sakuya_01_Neutral" offsetY="-10" rescuedOnly="true"/>
+    <Show actor="sakuya" slot="0" portrait="UI_item/TouhouChara/Sakuya_01_Neutral" offsetY="-60" rescuedOnly="true"/>
     <Line id="r0026" rescuedOnly="true" actor="sakuya" displayName="咲夜">
       <Main lang="JP">いいえ。私が来た時には、もう扉が宇宙に開いておりました。……誰がそんな器用な真似を。</Main>
       <Sub lang="CH" label="舰载译文">并不是，我赶到的时候，门就已经开在太空里了。会是谁做出这么巧妙的事呢……</Sub>
     </Line>
-    <Show actor="sakuya" slot="0" portrait="UI_item/TouhouChara/Sakuya_10_Worried" offsetY="-10" rescuedOnly="true"/>
+    <Show actor="sakuya" slot="0" portrait="UI_item/TouhouChara/Sakuya_10_Worried" offsetY="-60" rescuedOnly="true"/>
     <Line id="r0027" rescuedOnly="true" actor="sakuya" displayName="咲夜">
       <Main lang="JP">ただ、この館の廊下は、私が空間を広げて繋いでおりました。それがこのように宇宙へ開くなんて、私の知らない継ぎ目ができております。</Main>
       <Sub lang="CH" label="舰载译文">不过，这座馆的走廊是我把空间拓宽后连接起来的。如今竟然开向了宇宙，说明出现了我所不知道的接缝。</Sub>
@@ -1317,7 +1317,7 @@
       <Main lang="CH">以及为什么刚刚那位能放蝙蝠的小姐上来没说几句就要开打，而你们却愿意好好跟我说话呢？</Main>
       <Sub lang="JP" label="系统发出">それと、さっきのコウモリを飛ばしていたお嬢さんは、いきなり戦おうとしたのに、あなた方はどうして話を聞いてくれるんだ？</Sub>
     </Line>
-    <Show actor="sakuya" slot="0" portrait="UI_item/TouhouChara/Sakuya_14_Resigned" offsetY="-10"/>
+    <Show actor="sakuya" slot="0" portrait="UI_item/TouhouChara/Sakuya_14_Resigned" offsetY="-60"/>
     <Line id="r0030" actor="sakuya" displayName="咲夜">
       <Main lang="JP">それは、説明すると長くなりますが……この辺りでは、時折、空気の流れが妙に変わることがございます。私どもはそれを「異変」と呼んでおります。お客様も、その影響を受けた一人のようですね。</Main>
       <Sub lang="CH" label="舰载译文">关于这个，说来话长。这里可以感知到一种不同寻常的变化，我们称之为“异变”。客人您看来也是被影响的一环呢。</Sub>
@@ -1336,12 +1336,12 @@
     <Line id="r0034" actor="pilot" displayName="飞行员">
       <Main lang="CH">虽然现在我们不这么叫了，但是我觉得不是说的这个意思……</Main>
     </Line>
-    <Show actor="sakuya" slot="0" portrait="UI_item/TouhouChara/Sakuya_03_Smile" offsetY="-10"/>
+    <Show actor="sakuya" slot="0" portrait="UI_item/TouhouChara/Sakuya_03_Smile" offsetY="-60"/>
     <Line id="r0035" actor="sakuya" displayName="咲夜">
       <Main lang="JP">それに、あなたは扉の前でずっと避けるばかりで、お屋敷に砲口を向けようとはなさいませんでした。本当に攻め入るつもりなら、あのような飛び方はいたしませんわ。</Main>
       <Sub lang="CH" label="舰载译文">况且，您在门前一直只顾着闪避，炮口从未对准过宅邸大门，真正想入侵的人可不会那样飞。</Sub>
     </Line>
-    <Show actor="sakuya" slot="0" portrait="UI_item/TouhouChara/Sakuya_15_Smug" offsetY="-10"/>
+    <Show actor="sakuya" slot="0" portrait="UI_item/TouhouChara/Sakuya_15_Smug" offsetY="-60"/>
     <Line id="r0036" actor="sakuya" displayName="咲夜">
       <Main lang="JP">もっとも、本当にお屋敷へ攻め入るおつもりでしたら、私一人でもお止めいたしましたが。</Main>
       <Sub lang="CH" label="舰载译文">就算您真的想入侵这里，我一个人也可以挡住您。</Sub>
@@ -1349,7 +1349,7 @@
     <Line id="r0037" actor="pilot" displayName="飞行员">
       <Main lang="CH">(竟然如此冷静的说出这种话，好强大的气场口牙！)</Main>
     </Line>
-    <Show actor="sakuya" slot="0" portrait="UI_item/TouhouChara/Sakuya_14_Resigned" offsetY="-10"/>
+    <Show actor="sakuya" slot="0" portrait="UI_item/TouhouChara/Sakuya_14_Resigned" offsetY="-60"/>
     <Line id="r0038" actor="sakuya" displayName="咲夜">
       <Main lang="JP">この方……妹様のことは、ただ遊びが好きで、少し分別がないだけとお考えくださいませ。どうか、あまりお責めにならないでください。</Main>
       <Sub lang="CH" label="舰载译文">至于这位小姐，您就当她比较贪玩并且不懂事就好了，也请不要太过怪罪于她。</Sub>
@@ -1357,7 +1357,7 @@
     <Line id="r0039" actor="pilot" displayName="飞行员">
       <Main lang="CH">(恐怕我也没资格怪罪有着这样恐怖能力的小姐吧……)</Main>
     </Line>
-    <Show actor="sakuya" slot="0" portrait="UI_item/TouhouChara/Sakuya_17_Receipt" offsetY="-10"/>
+    <Show actor="sakuya" slot="0" portrait="UI_item/TouhouChara/Sakuya_17_Receipt" offsetY="-60"/>
     <Line id="r0040" actor="sakuya" displayName="咲夜">
       <Main lang="JP">さて、困りました。これが異変の仕業だとは分かりましたが、宇宙へ繋がってしまった蝶番と、消えた廊下の修繕見積書は、どなたに請求すればよろしいのでしょう……</Main>
       <Sub lang="CH" label="舰载译文">嗯，这下难办了……虽然大概明白了这就是异变造成的，但是把大门连到宇宙来的门轴，以及消失走廊的修缮报价单，该找谁报销呢……</Sub>
@@ -1468,7 +1468,7 @@
       <Main lang="CH">我发誓，绝不是故意入侵你们的地盘，我也不知道这扇莫名其妙飘在真空中的门会连接到你们这。</Main>
       <Sub lang="JP" label="系统发出">誓って、あなた方の領地に侵入するつもりはなかった。真空に浮かんでいたこの奇妙な扉が、ここに繋がっているとは知らなかったんだ。</Sub>
     </Line>
-    <Show actor="flandre" slot="1" portrait="UI_item/TouhouChara/Flandre_03_Smile" offsetY="-10"/>
+    <Show actor="flandre" slot="1" portrait="UI_item/TouhouChara/Flandre_03_Smile" offsetY="-60"/>
     <Line id="r0069" actor="flandre" displayName="芙兰朵露">
       <Main lang="JP">ここは紅魔館。私とお姉様は、もともとここに住んでるの。種族は吸血鬼。それに、あなたの言う「友軍」なんて、見たことないわ。</Main>
       <Sub lang="CH" label="舰载译文">这里是红魔馆，我和姐姐本来就住在这。种族是吸血鬼，而且我也没见过你的什么“友军”哦。</Sub>
@@ -1484,7 +1484,7 @@
       <Main lang="JP">医の道に携はる身として、証し申す。かの者、まことに吸血鬼なり。</Main>
       <Sub lang="CH" label="舰载译文">作为医者，我可以证明她就是吸血鬼。</Sub>
     </Line>
-    <Show actor="sakuya" slot="1" portrait="UI_item/TouhouChara/Sakuya_06_Serious" duration="0.5" offsetY="-10"/>
+    <Show actor="sakuya" slot="1" portrait="UI_item/TouhouChara/Sakuya_06_Serious" duration="0.5" offsetY="-60"/>
     <Line id="r0073" actor="sakuya" displayName="咲夜">
       <Main lang="JP">私は人間です。紅魔館でメイドを務め、お嬢様方にお仕えしております。</Main>
       <Sub lang="CH" label="舰载译文">我是人类，在红魔馆做女仆的工作，侍奉两位大小姐。</Sub>
@@ -1496,7 +1496,7 @@
       <Main lang="CH">你也是人类？我们联盟的人类在星海里进化了这么多年，也没点出这种强力的技能树。</Main>
       <Sub lang="JP" label="系统发出">君も人間なのか？ 俺たちの人類は星の海で何年も進化してきたのに、そんな強力な技能は身につかなかったぞ。</Sub>
     </Line>
-    <Show actor="sakuya" slot="1" portrait="UI_item/TouhouChara/Sakuya_03_Smile" offsetY="-10"/>
+    <Show actor="sakuya" slot="1" portrait="UI_item/TouhouChara/Sakuya_03_Smile" offsetY="-60"/>
     <Line id="r0076" actor="sakuya" displayName="咲夜">
       <Main lang="JP">ええ、人間ですわ。私の知る人間には、普通の村人もいれば、よく空を飛ぶ者もおります。鉄の箱で星の海を渡る人間は、さすがに初めて拝見しました。</Main>
       <Sub lang="CH" label="舰载译文">是的，我是人类。不过在我所知的人类里，有正常的村民，也有经常在天上飞的。倒是像您这样乘着铁盒子在星海里飞行的人类不多见。</Sub>
@@ -1514,7 +1514,7 @@
       <Main lang="CH">顺便问下，给吸血鬼打工的人类，待遇怎么样？</Main>
       <Sub lang="JP" label="系统发出">ついでに聞くが、吸血鬼に仕える人間の待遇はどうなんだ？</Sub>
     </Line>
-    <Show actor="sakuya" slot="1" portrait="UI_item/TouhouChara/Sakuya_05_EyesClosed" offsetY="-10"/>
+    <Show actor="sakuya" slot="1" portrait="UI_item/TouhouChara/Sakuya_05_EyesClosed" offsetY="-60"/>
     <Line id="r0081" actor="sakuya" displayName="咲夜">
       <Main lang="JP">給金も休暇もなく、私的な時間もほとんどございません。ですが、衣食住は賄っていただけますし、私は快適に過ごしております。</Main>
       <Sub lang="CH" label="舰载译文">没有工资，没有休假，几乎没有私人时间。但是包吃包住，我觉得过得很惬意。</Sub>
@@ -1593,12 +1593,12 @@
     <Narration id="r0099">
       <Main lang="CH">一段时间后……</Main>
     </Narration>
-    <Show actor="sakuya" slot="1" portrait="UI_item/TouhouChara/Sakuya_06_Serious" duration="1" offsetY="-10"/>
+    <Show actor="sakuya" slot="1" portrait="UI_item/TouhouChara/Sakuya_06_Serious" duration="1" offsetY="-60"/>
     <Line id="r0100" actor="sakuya" displayName="咲夜">
       <Main lang="JP">解析が終わりました。この波形は、異変の継ぎ目と同じ位相を持っております。お客様の機体にも、跳躍前に同じ波形の記録が残っているはずです。</Main>
       <Sub lang="CH" label="舰载译文">解析完成了。这段波形与异变的接缝有着相同的相位，您的机体在折跃前，应当也留下过同样的波形记录。</Sub>
     </Line>
-    <Show actor="sakuya" slot="1" portrait="UI_item/TouhouChara/Sakuya_02_Speaking" offsetY="-10"/>
+    <Show actor="sakuya" slot="1" portrait="UI_item/TouhouChara/Sakuya_02_Speaking" offsetY="-60"/>
     <Line id="r0101" actor="sakuya" displayName="咲夜">
       <Main lang="JP">接縫の出口は割り出せました。お客様、再調整をお試しくださいませ。</Main>
       <Sub lang="CH" label="舰载译文">接缝的出口已经算出来了。客人您试试重新校准一下。</Sub>
@@ -1637,7 +1637,7 @@
       <Main lang="JP">あな、事のつつがなく済みたるぞ。この次は、表の門よりおはせよ。かの子の許とは異なり、わが家は昼にも茶を差し上げられるぞ。愛らしき兎どもも見せまゐらせむ。</Main>
       <Sub lang="CH" label="舰载译文">哎呀，看来事情顺利解决了呢。下次记得走正门来访吧。和那孩子那儿不一样，我们家大白天也能请你喝杯茶哦，还能看看我养的可爱兔子们。</Sub>
     </Line>
-    <!--Show actor="sakuya" slot="1" portrait="UI_item/TouhouChara/Sakuya_03_Smile" offsetY="-10"/ -->
+    <!--Show actor="sakuya" slot="1" portrait="UI_item/TouhouChara/Sakuya_03_Smile" offsetY="-60"/ -->
     <Line id="r0112" actor="sakuya" displayName="咲夜">
       <Main lang="JP">私どもも、普通の人間のご来訪は歓迎いたしますわ。お隣の神社もご覧になるとよろしいでしょう。そのときは……</Main>
       <Sub lang="CH" label="舰载译文">我们也欢迎正常的人类到访，您还可以看看隔壁的神社，到时候从……</Sub>

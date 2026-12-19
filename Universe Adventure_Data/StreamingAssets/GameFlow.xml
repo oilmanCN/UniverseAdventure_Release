@@ -1,4 +1,4 @@
-<GameFlowData start="Opening">
+<GameFlowData start="FirstSetup">
   <!-- start 是无进度时的入口。Step.id 是唯一存档键，改名需要迁移旧进度。
        action 默认 Story，scene 填 DialogueDemo 的 Scene.id。view 为剧情底下的界面，
        Menu 主菜单（默认）、Hangar 选机、Rank 训练榜、None 只保留背景。
@@ -6,6 +6,9 @@
        Story 配置 back 时读档回到 back，避免从折跃途中直接开战。
        aircraft 指定机库展示机号（1 至 5），省略沿用当前机体。NextAircraft 只放行右箭头。
        hint 是菜单操作提示，不写进对白或已读记录。 -->
+  <!-- InitialSettings 复用设置面板。新档先停在 FirstSetup，点击 × 才保存并进入 next 指定的开场。
+       已有 currentNode 的玩家按原进度恢复。该节点不填 scene、view、hint 或 back。 -->
+  <Step id="FirstSetup" action="InitialSettings" next="Opening"/>
   <Step id="Opening" scene="OpeningBriefing" view="None" next="TrainButton"/>
   <!-- Start 只放行主菜单开始，Rank 只放行训练榜。Training 进入旧场景，
        确认结算才走 next，主动退出仍停在 Training。 -->
