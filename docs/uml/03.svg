@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1204" height="862" viewBox="0 0 1204 862" font-family="Segoe UI, Microsoft YaHei, PingFang SC, sans-serif"><title>03 本地记录与两套榜单</title>
+<rect x="0" y="0" width="1204" height="862" rx="0" fill="#f1f5fa" stroke="none"/>
+<rect x="0" y="0" width="1204" height="106" rx="0" fill="#112339" stroke="none"/>
+<text x="28" y="30" fill="#80d8c8" font-size="14" font-weight="600">UNIVERSE ADVENTURE     /     UML     +     03   OF   16</text>
+<text x="28" y="77" fill="white" font-size="30" font-weight="700">本地记录与两套榜单</text>
+<rect x="834" y="30" width="106" height="40" rx="6" fill="#285795" stroke="none"/>
+<text x="850" y="56" fill="white" font-size="17" font-weight="600">教程基础</text>
+<rect x="949" y="30" width="106" height="40" rx="6" fill="#a14a13" stroke="none"/>
+<text x="965" y="56" fill="white" font-size="17" font-weight="600">教程扩展</text>
+<rect x="1064" y="30" width="106" height="40" rx="6" fill="#00675c" stroke="none"/>
+<text x="1080" y="56" fill="white" font-size="17" font-weight="600">项目新增</text>
+<text x="29" y="137" fill="#334762" font-size="17" font-weight="400">训练榜比较生存时间。特殊榜先按难度筛选，再选择时间或得分排序。</text>
+<path d="M289 306 H302 V203 H330" fill="none" stroke="#516680" stroke-width="1.7" />
+<path d="M278 306 l11 -6 v12 Z" fill="white" stroke="#516680" stroke-width="1.6"/>
+<path d="M576 203 H600 V203 H628" fill="none" stroke="#516680" stroke-width="1.7" stroke-dasharray="5 4"/>
+<path d="M619 198l8 5 -8 5" fill="none" stroke="#516680" stroke-width="2"/>
+<path d="M874 203 H898 V203 H926" fill="none" stroke="#516680" stroke-width="1.7" stroke-dasharray="5 4"/>
+<path d="M917 198l8 5 -8 5" fill="none" stroke="#516680" stroke-width="2"/>
+<path d="M289 306 H302 V357 H330" fill="none" stroke="#516680" stroke-width="1.7" />
+<path d="M278 306 l11 -6 v12 Z" fill="white" stroke="#516680" stroke-width="1.6"/>
+<path d="M576 357 H600 V306 H628" fill="none" stroke="#516680" stroke-width="1.7" stroke-dasharray="5 4"/>
+<path d="M619 301l8 5 -8 5" fill="none" stroke="#516680" stroke-width="2"/>
+<path d="M576 357 H600 V409 H628" fill="none" stroke="#516680" stroke-width="1.7" stroke-dasharray="5 4"/>
+<path d="M619 404l8 5 -8 5" fill="none" stroke="#516680" stroke-width="2"/>
+<path d="M278 596 H302 V545 H330" fill="none" stroke="#516680" stroke-width="1.7" stroke-dasharray="5 4"/>
+<path d="M321 540l8 5 -8 5" fill="none" stroke="#516680" stroke-width="2"/>
+<path d="M576 545 H600 V545 H628" fill="none" stroke="#516680" stroke-width="1.7" stroke-dasharray="5 4"/>
+<path d="M619 540l8 5 -8 5" fill="none" stroke="#516680" stroke-width="2"/>
+<path d="M278 596 H302 V648 H330" fill="none" stroke="#516680" stroke-width="1.7" stroke-dasharray="5 4"/>
+<path d="M321 643l8 5 -8 5" fill="none" stroke="#516680" stroke-width="2"/>
+<path d="M576 648 H600 V648 H628" fill="none" stroke="#516680" stroke-width="1.7" stroke-dasharray="5 4"/>
+<path d="M619 643l8 5 -8 5" fill="none" stroke="#516680" stroke-width="2"/>
+<path d="M289 784 H302 V784 H330" fill="none" stroke="#516680" stroke-width="1.7" />
+<path d="M278 784 l11 -6 v12 Z" fill="white" stroke="#516680" stroke-width="1.6"/>
+<rect x="32" y="264" width="246" height="84" rx="7" fill="#ffffff" stroke="#c6d3e0"/>
+<rect x="32" y="264" width="246" height="28" rx="7" fill="#285795" stroke="none"/>
+<rect x="32" y="282" width="246" height="10" rx="0" fill="#285795" stroke="none"/>
+<text x="44" y="284" fill="white" font-size="14" font-weight="600">基础  /  class</text>
+<text x="44" y="315" fill="#10283f" font-size="17" font-weight="700">BasePanel</text>
+<text x="44" y="337" fill="#36516a" font-size="15" font-weight="400">面板生命周期</text>
+<rect x="330" y="161" width="246" height="84" rx="7" fill="#ffffff" stroke="#c6d3e0"/>
+<rect x="330" y="161" width="246" height="28" rx="7" fill="#a14a13" stroke="none"/>
+<rect x="330" y="179" width="246" height="10" rx="0" fill="#a14a13" stroke="none"/>
+<text x="342" y="181" fill="white" font-size="14" font-weight="600">扩展  /  class</text>
+<text x="342" y="212" fill="#10283f" font-size="17" font-weight="700">RankPanel</text>
+<text x="342" y="234" fill="#36516a" font-size="15" font-weight="400">训练排行与滚动复用</text>
+<rect x="628" y="161" width="246" height="84" rx="7" fill="#ffffff" stroke="#c6d3e0"/>
+<rect x="628" y="161" width="246" height="28" rx="7" fill="#00675c" stroke="none"/>
+<rect x="628" y="179" width="246" height="10" rx="0" fill="#00675c" stroke="none"/>
+<text x="640" y="181" fill="white" font-size="14" font-weight="600">新增  /  class</text>
+<text x="640" y="212" fill="#10283f" font-size="17" font-weight="700">RankScrollList</text>
+<text x="640" y="234" fill="#36516a" font-size="15" font-weight="400">复用可见榜单行</text>
+<rect x="926" y="161" width="246" height="84" rx="7" fill="#ffffff" stroke="#c6d3e0"/>
+<rect x="926" y="161" width="246" height="28" rx="7" fill="#a14a13" stroke="none"/>
+<rect x="926" y="179" width="246" height="10" rx="0" fill="#a14a13" stroke="none"/>
+<text x="938" y="181" fill="white" font-size="14" font-weight="600">扩展  /  class</text>
+<text x="938" y="212" fill="#10283f" font-size="17" font-weight="700">RankItem</text>
+<text x="938" y="234" fill="#36516a" font-size="15" font-weight="400">两套榜单共用条目</text>
+<rect x="330" y="315" width="246" height="84" rx="7" fill="#ffffff" stroke="#c6d3e0"/>
+<rect x="330" y="315" width="246" height="28" rx="7" fill="#00675c" stroke="none"/>
+<rect x="330" y="333" width="246" height="10" rx="0" fill="#00675c" stroke="none"/>
+<text x="342" y="335" fill="white" font-size="14" font-weight="600">新增  /  class</text>
+<text x="342" y="366" fill="#10283f" font-size="17" font-weight="700">SpecialRankPanel</text>
+<text x="342" y="388" fill="#36516a" font-size="15" font-weight="400">难度与排序选择</text>
+<rect x="628" y="264" width="246" height="84" rx="7" fill="#ffffff" stroke="#c6d3e0"/>
+<rect x="628" y="264" width="246" height="28" rx="7" fill="#00675c" stroke="none"/>
+<rect x="628" y="282" width="246" height="10" rx="0" fill="#00675c" stroke="none"/>
+<text x="640" y="284" fill="white" font-size="14" font-weight="600">新增  /  enum</text>
+<text x="640" y="315" fill="#10283f" font-size="17" font-weight="700">SpecialRankOrder</text>
+<text x="640" y="337" fill="#36516a" font-size="15" font-weight="400">时间或得分</text>
+<rect x="628" y="367" width="246" height="84" rx="7" fill="#ffffff" stroke="#c6d3e0"/>
+<rect x="628" y="367" width="246" height="28" rx="7" fill="#00675c" stroke="none"/>
+<rect x="628" y="385" width="246" height="10" rx="0" fill="#00675c" stroke="none"/>
+<text x="640" y="387" fill="white" font-size="14" font-weight="600">新增  /  class</text>
+<text x="640" y="418" fill="#10283f" font-size="17" font-weight="700">RankScrollList</text>
+<text x="640" y="440" fill="#36516a" font-size="15" font-weight="400">复用可见榜单行</text>
+<rect x="32" y="554" width="246" height="84" rx="7" fill="#ffffff" stroke="#c6d3e0"/>
+<rect x="32" y="554" width="246" height="28" rx="7" fill="#a14a13" stroke="none"/>
+<rect x="32" y="572" width="246" height="10" rx="0" fill="#a14a13" stroke="none"/>
+<text x="44" y="574" fill="white" font-size="14" font-weight="600">扩展  /  class</text>
+<text x="44" y="605" fill="#10283f" font-size="17" font-weight="700">GameDataMgr</text>
+<text x="44" y="627" fill="#36516a" font-size="15" font-weight="400">引导进度与分榜排序</text>
+<rect x="330" y="503" width="246" height="84" rx="7" fill="#ffffff" stroke="#c6d3e0"/>
+<rect x="330" y="503" width="246" height="28" rx="7" fill="#00675c" stroke="none"/>
+<rect x="330" y="521" width="246" height="10" rx="0" fill="#00675c" stroke="none"/>
+<text x="342" y="523" fill="white" font-size="14" font-weight="600">新增  /  class</text>
+<text x="342" y="554" fill="#10283f" font-size="17" font-weight="700">SpecialRecords</text>
+<text x="342" y="576" fill="#36516a" font-size="15" font-weight="400">特殊模式成绩</text>
+<rect x="628" y="503" width="246" height="84" rx="7" fill="#ffffff" stroke="#c6d3e0"/>
+<rect x="628" y="503" width="246" height="28" rx="7" fill="#a14a13" stroke="none"/>
+<rect x="628" y="521" width="246" height="10" rx="0" fill="#a14a13" stroke="none"/>
+<text x="640" y="523" fill="white" font-size="14" font-weight="600">扩展  /  class</text>
+<text x="640" y="554" fill="#10283f" font-size="17" font-weight="700">RankInfo</text>
+<text x="640" y="576" fill="#36516a" font-size="15" font-weight="400">共享成绩记录</text>
+<rect x="330" y="606" width="246" height="84" rx="7" fill="#ffffff" stroke="#c6d3e0"/>
+<rect x="330" y="606" width="246" height="28" rx="7" fill="#285795" stroke="none"/>
+<rect x="330" y="624" width="246" height="10" rx="0" fill="#285795" stroke="none"/>
+<text x="342" y="626" fill="white" font-size="14" font-weight="600">基础  /  class</text>
+<text x="342" y="657" fill="#10283f" font-size="17" font-weight="700">RankData</text>
+<text x="342" y="679" fill="#36516a" font-size="15" font-weight="400">训练榜记录</text>
+<rect x="628" y="606" width="246" height="84" rx="7" fill="#ffffff" stroke="#c6d3e0"/>
+<rect x="628" y="606" width="246" height="28" rx="7" fill="#a14a13" stroke="none"/>
+<rect x="628" y="624" width="246" height="10" rx="0" fill="#a14a13" stroke="none"/>
+<text x="640" y="626" fill="white" font-size="14" font-weight="600">扩展  /  class</text>
+<text x="640" y="657" fill="#10283f" font-size="17" font-weight="700">RankInfo</text>
+<text x="640" y="679" fill="#36516a" font-size="15" font-weight="400">共享成绩记录</text>
+<rect x="32" y="742" width="246" height="84" rx="7" fill="#ffffff" stroke="#c6d3e0"/>
+<rect x="32" y="742" width="246" height="28" rx="7" fill="#a14a13" stroke="none"/>
+<rect x="32" y="760" width="246" height="10" rx="0" fill="#a14a13" stroke="none"/>
+<text x="44" y="762" fill="white" font-size="14" font-weight="600">扩展  /  class</text>
+<text x="44" y="793" fill="#10283f" font-size="17" font-weight="700">RankItem</text>
+<text x="44" y="815" fill="#36516a" font-size="15" font-weight="400">两套榜单共用条目</text>
+<rect x="330" y="742" width="246" height="84" rx="7" fill="#ffffff" stroke="#c6d3e0"/>
+<rect x="330" y="742" width="246" height="28" rx="7" fill="#00675c" stroke="none"/>
+<rect x="330" y="760" width="246" height="10" rx="0" fill="#00675c" stroke="none"/>
+<text x="342" y="762" fill="white" font-size="14" font-weight="600">新增  /  class</text>
+<text x="342" y="793" fill="#10283f" font-size="17" font-weight="700">SpecialRankItem</text>
+<text x="342" y="815" fill="#36516a" font-size="15" font-weight="400">特殊榜行</text>
+</svg>

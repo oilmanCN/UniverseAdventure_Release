@@ -1,0 +1,137 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1204" height="932" viewBox="0 0 1204 932" font-family="Segoe UI, Microsoft YaHei, PingFang SC, sans-serif"><title>04 对话播放与通讯记录</title>
+<rect x="0" y="0" width="1204" height="932" rx="0" fill="#f1f5fa" stroke="none"/>
+<rect x="0" y="0" width="1204" height="106" rx="0" fill="#112339" stroke="none"/>
+<text x="28" y="30" fill="#80d8c8" font-size="14" font-weight="600">UNIVERSE ADVENTURE     /     UML     +     04   OF   16</text>
+<text x="28" y="77" fill="white" font-size="30" font-weight="700">对话播放与通讯记录</text>
+<rect x="834" y="30" width="106" height="40" rx="6" fill="#285795" stroke="none"/>
+<text x="850" y="56" fill="white" font-size="17" font-weight="600">教程基础</text>
+<rect x="949" y="30" width="106" height="40" rx="6" fill="#a14a13" stroke="none"/>
+<text x="965" y="56" fill="white" font-size="17" font-weight="600">教程扩展</text>
+<rect x="1064" y="30" width="106" height="40" rx="6" fill="#00675c" stroke="none"/>
+<text x="1080" y="56" fill="white" font-size="17" font-weight="600">项目新增</text>
+<text x="29" y="137" fill="#334762" font-size="17" font-weight="400">演出计划决定可读范围。单局回看与跨局已读进度分开保存。</text>
+<path d="M278 306 H302 V203 H330" fill="none" stroke="#516680" stroke-width="1.7" stroke-dasharray="5 4"/>
+<path d="M321 198l8 5 -8 5" fill="none" stroke="#516680" stroke-width="2"/>
+<path d="M576 203 H600 V203 H628" fill="none" stroke="#516680" stroke-width="1.7" />
+<circle cx="584" cy="203" r="6" fill="#f1f5fa" stroke="#516680" stroke-width="1.5"/><path d="M579 203h10 M584 198v10" stroke="#516680" stroke-width="1.5"/>
+<path d="M278 306 H302 V306 H330" fill="none" stroke="#516680" stroke-width="1.7" stroke-dasharray="5 4"/>
+<path d="M321 301l8 5 -8 5" fill="none" stroke="#516680" stroke-width="2"/>
+<path d="M576 306 H600 V306 H628" fill="none" stroke="#516680" stroke-width="1.7" stroke-dasharray="5 4"/>
+<path d="M619 301l8 5 -8 5" fill="none" stroke="#516680" stroke-width="2"/>
+<path d="M874 306 H898 V306 H926" fill="none" stroke="#516680" stroke-width="1.7" stroke-dasharray="5 4"/>
+<path d="M917 301l8 5 -8 5" fill="none" stroke="#516680" stroke-width="2"/>
+<path d="M278 306 H302 V409 H330" fill="none" stroke="#516680" stroke-width="1.7" stroke-dasharray="5 4"/>
+<path d="M321 404l8 5 -8 5" fill="none" stroke="#516680" stroke-width="2"/>
+<path d="M576 409 H600 V409 H628" fill="none" stroke="#516680" stroke-width="1.7" stroke-dasharray="5 4"/>
+<path d="M619 404l8 5 -8 5" fill="none" stroke="#516680" stroke-width="2"/>
+<path d="M874 409 H898 V409 H926" fill="none" stroke="#516680" stroke-width="1.7" stroke-dasharray="5 4"/>
+<path d="M917 404l8 5 -8 5" fill="none" stroke="#516680" stroke-width="2"/>
+<path d="M289 699 H302 V545 H330" fill="none" stroke="#516680" stroke-width="1.7" />
+<path d="M278 699 l11 -6 v12 Z" fill="white" stroke="#516680" stroke-width="1.6"/>
+<path d="M289 699 H302 V648 H330" fill="none" stroke="#516680" stroke-width="1.7" />
+<path d="M278 699 l11 -6 v12 Z" fill="white" stroke="#516680" stroke-width="1.6"/>
+<path d="M289 699 H302 V802 H330" fill="none" stroke="#516680" stroke-width="1.7" />
+<path d="M278 699 l11 -6 v12 Z" fill="white" stroke="#516680" stroke-width="1.6"/>
+<path d="M576 802 H600 V751 H628" fill="none" stroke="#516680" stroke-width="1.7" stroke-dasharray="5 4"/>
+<path d="M619 746l8 5 -8 5" fill="none" stroke="#516680" stroke-width="2"/>
+<path d="M576 802 H600 V854 H628" fill="none" stroke="#516680" stroke-width="1.7" stroke-dasharray="5 4"/>
+<path d="M619 849l8 5 -8 5" fill="none" stroke="#516680" stroke-width="2"/>
+<path d="M874 854 H898 V854 H926" fill="none" stroke="#516680" stroke-width="1.7" stroke-dasharray="5 4"/>
+<path d="M917 849l8 5 -8 5" fill="none" stroke="#516680" stroke-width="2"/>
+<rect x="32" y="264" width="246" height="84" rx="7" fill="#ffffff" stroke="#c6d3e0"/>
+<rect x="32" y="264" width="246" height="28" rx="7" fill="#00675c" stroke="none"/>
+<rect x="32" y="282" width="246" height="10" rx="0" fill="#00675c" stroke="none"/>
+<text x="44" y="284" fill="white" font-size="14" font-weight="600">新增  /  class</text>
+<text x="44" y="315" fill="#10283f" font-size="15" font-weight="700">DialogueSequencePlayer</text>
+<text x="44" y="337" fill="#36516a" font-size="15" font-weight="400">调度演出与阅读</text>
+<rect x="330" y="161" width="246" height="84" rx="7" fill="#ffffff" stroke="#c6d3e0"/>
+<rect x="330" y="161" width="246" height="28" rx="7" fill="#00675c" stroke="none"/>
+<rect x="330" y="179" width="246" height="10" rx="0" fill="#00675c" stroke="none"/>
+<text x="342" y="181" fill="white" font-size="14" font-weight="600">新增  /  class</text>
+<text x="342" y="212" fill="#10283f" font-size="17" font-weight="700">DialogueStage</text>
+<text x="342" y="234" fill="#36516a" font-size="15" font-weight="400">管理立绘与出入场</text>
+<rect x="628" y="161" width="246" height="84" rx="7" fill="#ffffff" stroke="#c6d3e0"/>
+<rect x="628" y="161" width="246" height="28" rx="7" fill="#00675c" stroke="none"/>
+<rect x="628" y="179" width="246" height="10" rx="0" fill="#00675c" stroke="none"/>
+<text x="640" y="181" fill="white" font-size="14" font-weight="600">新增  /  struct</text>
+<text x="640" y="212" fill="#10283f" font-size="17" font-weight="700">PortraitStyle</text>
+<text x="640" y="234" fill="#36516a" font-size="15" font-weight="400">立绘显示参数</text>
+<rect x="330" y="264" width="246" height="84" rx="7" fill="#ffffff" stroke="#c6d3e0"/>
+<rect x="330" y="264" width="246" height="28" rx="7" fill="#00675c" stroke="none"/>
+<rect x="330" y="282" width="246" height="10" rx="0" fill="#00675c" stroke="none"/>
+<text x="342" y="284" fill="white" font-size="14" font-weight="600">新增  /  class</text>
+<text x="342" y="315" fill="#10283f" font-size="17" font-weight="700">DialoguePlan</text>
+<text x="342" y="337" fill="#36516a" font-size="15" font-weight="400">本段演出计划</text>
+<rect x="628" y="264" width="246" height="84" rx="7" fill="#ffffff" stroke="#c6d3e0"/>
+<rect x="628" y="264" width="246" height="28" rx="7" fill="#00675c" stroke="none"/>
+<rect x="628" y="282" width="246" height="10" rx="0" fill="#00675c" stroke="none"/>
+<text x="640" y="284" fill="white" font-size="14" font-weight="600">新增  /  class</text>
+<text x="640" y="315" fill="#10283f" font-size="17" font-weight="700">DialogueJournal</text>
+<text x="640" y="337" fill="#36516a" font-size="15" font-weight="400">维护通讯与已读记录</text>
+<rect x="926" y="264" width="246" height="84" rx="7" fill="#ffffff" stroke="#c6d3e0"/>
+<rect x="926" y="264" width="246" height="28" rx="7" fill="#00675c" stroke="none"/>
+<rect x="926" y="282" width="246" height="10" rx="0" fill="#00675c" stroke="none"/>
+<text x="938" y="284" fill="white" font-size="14" font-weight="600">新增  /  class</text>
+<text x="938" y="315" fill="#10283f" font-size="17" font-weight="700">DialogueProgress</text>
+<text x="938" y="337" fill="#36516a" font-size="15" font-weight="400">长期已读进度</text>
+<rect x="330" y="367" width="246" height="84" rx="7" fill="#ffffff" stroke="#c6d3e0"/>
+<rect x="330" y="367" width="246" height="28" rx="7" fill="#00675c" stroke="none"/>
+<rect x="330" y="385" width="246" height="10" rx="0" fill="#00675c" stroke="none"/>
+<text x="342" y="387" fill="white" font-size="14" font-weight="600">新增  /  class</text>
+<text x="342" y="418" fill="#10283f" font-size="17" font-weight="700">DialoguePanel</text>
+<text x="342" y="440" fill="#36516a" font-size="15" font-weight="400">正文与译文显示</text>
+<rect x="628" y="367" width="246" height="84" rx="7" fill="#ffffff" stroke="#c6d3e0"/>
+<rect x="628" y="367" width="246" height="28" rx="7" fill="#00675c" stroke="none"/>
+<rect x="628" y="385" width="246" height="10" rx="0" fill="#00675c" stroke="none"/>
+<text x="640" y="387" fill="white" font-size="14" font-weight="600">新增  /  class</text>
+<text x="640" y="418" fill="#10283f" font-size="17" font-weight="700">DialogueTools</text>
+<text x="640" y="440" fill="#36516a" font-size="15" font-weight="400">回看和快进按钮</text>
+<rect x="926" y="367" width="246" height="84" rx="7" fill="#ffffff" stroke="#c6d3e0"/>
+<rect x="926" y="367" width="246" height="28" rx="7" fill="#00675c" stroke="none"/>
+<rect x="926" y="385" width="246" height="10" rx="0" fill="#00675c" stroke="none"/>
+<text x="938" y="387" fill="white" font-size="14" font-weight="600">新增  /  class</text>
+<text x="938" y="418" fill="#10283f" font-size="17" font-weight="700">DialogueHistory</text>
+<text x="938" y="440" fill="#36516a" font-size="15" font-weight="400">通讯记录界面</text>
+<rect x="32" y="657" width="246" height="84" rx="7" fill="#ffffff" stroke="#c6d3e0"/>
+<rect x="32" y="657" width="246" height="28" rx="7" fill="#285795" stroke="none"/>
+<rect x="32" y="675" width="246" height="10" rx="0" fill="#285795" stroke="none"/>
+<text x="44" y="677" fill="white" font-size="14" font-weight="600">基础  /  class</text>
+<text x="44" y="708" fill="#10283f" font-size="17" font-weight="700">BasePanel</text>
+<text x="44" y="730" fill="#36516a" font-size="15" font-weight="400">面板生命周期</text>
+<rect x="330" y="503" width="246" height="84" rx="7" fill="#ffffff" stroke="#c6d3e0"/>
+<rect x="330" y="503" width="246" height="28" rx="7" fill="#00675c" stroke="none"/>
+<rect x="330" y="521" width="246" height="10" rx="0" fill="#00675c" stroke="none"/>
+<text x="342" y="523" fill="white" font-size="14" font-weight="600">新增  /  class</text>
+<text x="342" y="554" fill="#10283f" font-size="17" font-weight="700">DialoguePanel</text>
+<text x="342" y="576" fill="#36516a" font-size="15" font-weight="400">正文与译文显示</text>
+<rect x="330" y="606" width="246" height="84" rx="7" fill="#ffffff" stroke="#c6d3e0"/>
+<rect x="330" y="606" width="246" height="28" rx="7" fill="#00675c" stroke="none"/>
+<rect x="330" y="624" width="246" height="10" rx="0" fill="#00675c" stroke="none"/>
+<text x="342" y="626" fill="white" font-size="14" font-weight="600">新增  /  class</text>
+<text x="342" y="657" fill="#10283f" font-size="17" font-weight="700">DialogueTools</text>
+<text x="342" y="679" fill="#36516a" font-size="15" font-weight="400">回看和快进按钮</text>
+<rect x="330" y="760" width="246" height="84" rx="7" fill="#ffffff" stroke="#c6d3e0"/>
+<rect x="330" y="760" width="246" height="28" rx="7" fill="#00675c" stroke="none"/>
+<rect x="330" y="778" width="246" height="10" rx="0" fill="#00675c" stroke="none"/>
+<text x="342" y="780" fill="white" font-size="14" font-weight="600">新增  /  class</text>
+<text x="342" y="811" fill="#10283f" font-size="17" font-weight="700">DialogueHistory</text>
+<text x="342" y="833" fill="#36516a" font-size="15" font-weight="400">通讯记录界面</text>
+<rect x="628" y="709" width="246" height="84" rx="7" fill="#ffffff" stroke="#c6d3e0"/>
+<rect x="628" y="709" width="246" height="28" rx="7" fill="#00675c" stroke="none"/>
+<rect x="628" y="727" width="246" height="10" rx="0" fill="#00675c" stroke="none"/>
+<text x="640" y="729" fill="white" font-size="14" font-weight="600">新增  /  class</text>
+<text x="640" y="760" fill="#10283f" font-size="17" font-weight="700">DialogueHistoryWrap</text>
+<text x="640" y="782" fill="#36516a" font-size="15" font-weight="400">滚动复用通讯行</text>
+<rect x="628" y="812" width="246" height="84" rx="7" fill="#ffffff" stroke="#c6d3e0"/>
+<rect x="628" y="812" width="246" height="28" rx="7" fill="#00675c" stroke="none"/>
+<rect x="628" y="830" width="246" height="10" rx="0" fill="#00675c" stroke="none"/>
+<text x="640" y="832" fill="white" font-size="14" font-weight="600">新增  /  class</text>
+<text x="640" y="863" fill="#10283f" font-size="17" font-weight="700">DialogueHistoryItem</text>
+<text x="640" y="885" fill="#36516a" font-size="15" font-weight="400">单条通讯与回放</text>
+<rect x="926" y="812" width="246" height="84" rx="7" fill="#ffffff" stroke="#c6d3e0"/>
+<rect x="926" y="812" width="246" height="28" rx="7" fill="#00675c" stroke="none"/>
+<rect x="926" y="830" width="246" height="10" rx="0" fill="#00675c" stroke="none"/>
+<text x="938" y="832" fill="white" font-size="14" font-weight="600">新增  /  class</text>
+<text x="938" y="863" fill="#10283f" font-size="17" font-weight="700">DialogueRecord</text>
+<text x="938" y="885" fill="#36516a" font-size="15" font-weight="400">实际读到的条目</text>
+</svg>

@@ -1,0 +1,137 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1204" height="1035" viewBox="0 0 1204 1035" font-family="Segoe UI, Microsoft YaHei, PingFang SC, sans-serif"><title>07 训练场与炮台</title>
+<rect x="0" y="0" width="1204" height="1035" rx="0" fill="#f1f5fa" stroke="none"/>
+<rect x="0" y="0" width="1204" height="106" rx="0" fill="#112339" stroke="none"/>
+<text x="28" y="30" fill="#80d8c8" font-size="14" font-weight="600">UNIVERSE ADVENTURE     /     UML     +     07   OF   16</text>
+<text x="28" y="77" fill="white" font-size="30" font-weight="700">训练场与炮台</text>
+<rect x="834" y="30" width="106" height="40" rx="6" fill="#285795" stroke="none"/>
+<text x="850" y="56" fill="white" font-size="17" font-weight="600">教程基础</text>
+<rect x="949" y="30" width="106" height="40" rx="6" fill="#a14a13" stroke="none"/>
+<text x="965" y="56" fill="white" font-size="17" font-weight="600">教程扩展</text>
+<rect x="1064" y="30" width="106" height="40" rx="6" fill="#00675c" stroke="none"/>
+<text x="1080" y="56" fill="white" font-size="17" font-weight="600">项目新增</text>
+<text x="29" y="137" fill="#334762" font-size="17" font-weight="400">训练压力按生存时间推进。炮台负责选择发射位置和发射子弹。</text>
+<path d="M278 357 H302 V357 H330" fill="none" stroke="#516680" stroke-width="1.7" stroke-dasharray="5 4"/>
+<path d="M321 352l8 5 -8 5" fill="none" stroke="#516680" stroke-width="2"/>
+<path d="M576 357 H600 V203 H628" fill="none" stroke="#516680" stroke-width="1.7" stroke-dasharray="5 4"/>
+<path d="M619 198l8 5 -8 5" fill="none" stroke="#516680" stroke-width="2"/>
+<path d="M874 203 H898 V203 H926" fill="none" stroke="#516680" stroke-width="1.7" stroke-dasharray="5 4"/>
+<path d="M917 198l8 5 -8 5" fill="none" stroke="#516680" stroke-width="2"/>
+<path d="M576 357 H600 V306 H628" fill="none" stroke="#516680" stroke-width="1.7" />
+<circle cx="584" cy="357" r="6" fill="#f1f5fa" stroke="#516680" stroke-width="1.5"/><path d="M579 357h10 M584 352v10" stroke="#516680" stroke-width="1.5"/>
+<path d="M874 306 H898 V306 H926" fill="none" stroke="#516680" stroke-width="1.7" stroke-dasharray="5 4"/>
+<path d="M917 301l8 5 -8 5" fill="none" stroke="#516680" stroke-width="2"/>
+<path d="M576 357 H600 V409 H628" fill="none" stroke="#516680" stroke-width="1.7" stroke-dasharray="5 4"/>
+<path d="M619 404l8 5 -8 5" fill="none" stroke="#516680" stroke-width="2"/>
+<path d="M874 409 H898 V409 H926" fill="none" stroke="#516680" stroke-width="1.7" stroke-dasharray="5 4"/>
+<path d="M917 404l8 5 -8 5" fill="none" stroke="#516680" stroke-width="2"/>
+<path d="M576 357 H600 V512 H628" fill="none" stroke="#516680" stroke-width="1.7" stroke-dasharray="5 4"/>
+<path d="M619 507l8 5 -8 5" fill="none" stroke="#516680" stroke-width="2"/>
+<path d="M874 512 H898 V512 H926" fill="none" stroke="#516680" stroke-width="1.7" stroke-dasharray="5 4"/>
+<path d="M917 507l8 5 -8 5" fill="none" stroke="#516680" stroke-width="2"/>
+<path d="M278 802 H302 V648 H330" fill="none" stroke="#516680" stroke-width="1.7" stroke-dasharray="5 4"/>
+<path d="M321 643l8 5 -8 5" fill="none" stroke="#516680" stroke-width="2"/>
+<path d="M278 802 H302 V751 H330" fill="none" stroke="#516680" stroke-width="1.7" stroke-dasharray="5 4"/>
+<path d="M321 746l8 5 -8 5" fill="none" stroke="#516680" stroke-width="2"/>
+<path d="M278 802 H302 V854 H330" fill="none" stroke="#516680" stroke-width="1.7" stroke-dasharray="5 4"/>
+<path d="M321 849l8 5 -8 5" fill="none" stroke="#516680" stroke-width="2"/>
+<path d="M576 854 H600 V854 H628" fill="none" stroke="#516680" stroke-width="1.7" stroke-dasharray="5 4"/>
+<path d="M619 849l8 5 -8 5" fill="none" stroke="#516680" stroke-width="2"/>
+<path d="M278 802 H302 V957 H330" fill="none" stroke="#516680" stroke-width="1.7" stroke-dasharray="5 4"/>
+<path d="M321 952l8 5 -8 5" fill="none" stroke="#516680" stroke-width="2"/>
+<rect x="32" y="315" width="246" height="84" rx="7" fill="#ffffff" stroke="#c6d3e0"/>
+<rect x="32" y="315" width="246" height="28" rx="7" fill="#a14a13" stroke="none"/>
+<rect x="32" y="333" width="246" height="10" rx="0" fill="#a14a13" stroke="none"/>
+<text x="44" y="335" fill="white" font-size="14" font-weight="600">扩展  /  class</text>
+<text x="44" y="366" fill="#10283f" font-size="17" font-weight="700">GamePanel</text>
+<text x="44" y="388" fill="#36516a" font-size="15" font-weight="400">战斗界面与训练压力</text>
+<rect x="330" y="315" width="246" height="84" rx="7" fill="#ffffff" stroke="#c6d3e0"/>
+<rect x="330" y="315" width="246" height="28" rx="7" fill="#00675c" stroke="none"/>
+<rect x="330" y="333" width="246" height="10" rx="0" fill="#00675c" stroke="none"/>
+<text x="342" y="335" fill="white" font-size="14" font-weight="600">新增  /  class</text>
+<text x="342" y="366" fill="#10283f" font-size="15" font-weight="700">TrainingPressureController</text>
+<text x="342" y="388" fill="#36516a" font-size="15" font-weight="400">按阶段调整炮台</text>
+<rect x="628" y="161" width="246" height="84" rx="7" fill="#ffffff" stroke="#c6d3e0"/>
+<rect x="628" y="161" width="246" height="28" rx="7" fill="#00675c" stroke="none"/>
+<rect x="628" y="179" width="246" height="10" rx="0" fill="#00675c" stroke="none"/>
+<text x="640" y="181" fill="white" font-size="14" font-weight="600">新增  /  class</text>
+<text x="640" y="212" fill="#10283f" font-size="17" font-weight="700">TrainingPressureData</text>
+<text x="640" y="234" fill="#36516a" font-size="15" font-weight="400">训练压力表</text>
+<rect x="926" y="161" width="246" height="84" rx="7" fill="#ffffff" stroke="#c6d3e0"/>
+<rect x="926" y="161" width="246" height="28" rx="7" fill="#00675c" stroke="none"/>
+<rect x="926" y="179" width="246" height="10" rx="0" fill="#00675c" stroke="none"/>
+<text x="938" y="181" fill="white" font-size="14" font-weight="600">新增  /  class</text>
+<text x="938" y="212" fill="#10283f" font-size="17" font-weight="700">TrainingStage</text>
+<text x="938" y="234" fill="#36516a" font-size="15" font-weight="400">阶段规则</text>
+<rect x="628" y="264" width="246" height="84" rx="7" fill="#ffffff" stroke="#c6d3e0"/>
+<rect x="628" y="264" width="246" height="28" rx="7" fill="#00675c" stroke="none"/>
+<rect x="628" y="282" width="246" height="10" rx="0" fill="#00675c" stroke="none"/>
+<text x="640" y="284" fill="white" font-size="14" font-weight="600">新增  /  class</text>
+<text x="640" y="315" fill="#10283f" font-size="17" font-weight="700">Group</text>
+<text x="640" y="337" fill="#36516a" font-size="15" font-weight="400">阶段开火方案</text>
+<rect x="926" y="264" width="246" height="84" rx="7" fill="#ffffff" stroke="#c6d3e0"/>
+<rect x="926" y="264" width="246" height="28" rx="7" fill="#a14a13" stroke="none"/>
+<rect x="926" y="282" width="246" height="10" rx="0" fill="#a14a13" stroke="none"/>
+<text x="938" y="284" fill="white" font-size="14" font-weight="600">扩展  /  class</text>
+<text x="938" y="315" fill="#10283f" font-size="17" font-weight="700">FireInfo</text>
+<text x="938" y="337" fill="#36516a" font-size="15" font-weight="400">炮台参数与阶段调整</text>
+<rect x="628" y="367" width="246" height="84" rx="7" fill="#ffffff" stroke="#c6d3e0"/>
+<rect x="628" y="367" width="246" height="28" rx="7" fill="#285795" stroke="none"/>
+<rect x="628" y="385" width="246" height="10" rx="0" fill="#285795" stroke="none"/>
+<text x="640" y="387" fill="white" font-size="14" font-weight="600">基础  /  class</text>
+<text x="640" y="418" fill="#10283f" font-size="17" font-weight="700">FireData</text>
+<text x="640" y="440" fill="#36516a" font-size="15" font-weight="400">炮台配置</text>
+<rect x="926" y="367" width="246" height="84" rx="7" fill="#ffffff" stroke="#c6d3e0"/>
+<rect x="926" y="367" width="246" height="28" rx="7" fill="#a14a13" stroke="none"/>
+<rect x="926" y="385" width="246" height="10" rx="0" fill="#a14a13" stroke="none"/>
+<text x="938" y="387" fill="white" font-size="14" font-weight="600">扩展  /  class</text>
+<text x="938" y="418" fill="#10283f" font-size="17" font-weight="700">FireInfo</text>
+<text x="938" y="440" fill="#36516a" font-size="15" font-weight="400">炮台参数与阶段调整</text>
+<rect x="628" y="470" width="246" height="84" rx="7" fill="#ffffff" stroke="#c6d3e0"/>
+<rect x="628" y="470" width="246" height="28" rx="7" fill="#285795" stroke="none"/>
+<rect x="628" y="488" width="246" height="10" rx="0" fill="#285795" stroke="none"/>
+<text x="640" y="490" fill="white" font-size="14" font-weight="600">基础  /  class</text>
+<text x="640" y="521" fill="#10283f" font-size="17" font-weight="700">BulletData</text>
+<text x="640" y="543" fill="#36516a" font-size="15" font-weight="400">子弹配置</text>
+<rect x="926" y="470" width="246" height="84" rx="7" fill="#ffffff" stroke="#c6d3e0"/>
+<rect x="926" y="470" width="246" height="28" rx="7" fill="#a14a13" stroke="none"/>
+<rect x="926" y="488" width="246" height="10" rx="0" fill="#a14a13" stroke="none"/>
+<text x="938" y="490" fill="white" font-size="14" font-weight="600">扩展  /  class</text>
+<text x="938" y="521" fill="#10283f" font-size="17" font-weight="700">BulletInfo</text>
+<text x="938" y="543" fill="#36516a" font-size="15" font-weight="400">弹道与锁定属性</text>
+<rect x="32" y="760" width="246" height="84" rx="7" fill="#ffffff" stroke="#c6d3e0"/>
+<rect x="32" y="760" width="246" height="28" rx="7" fill="#a14a13" stroke="none"/>
+<rect x="32" y="778" width="246" height="10" rx="0" fill="#a14a13" stroke="none"/>
+<text x="44" y="780" fill="white" font-size="14" font-weight="600">扩展  /  class</text>
+<text x="44" y="811" fill="#10283f" font-size="17" font-weight="700">FireObject</text>
+<text x="44" y="833" fill="#36516a" font-size="15" font-weight="400">训练炮台与子弹复用</text>
+<rect x="330" y="606" width="246" height="84" rx="7" fill="#ffffff" stroke="#c6d3e0"/>
+<rect x="330" y="606" width="246" height="28" rx="7" fill="#285795" stroke="none"/>
+<rect x="330" y="624" width="246" height="10" rx="0" fill="#285795" stroke="none"/>
+<text x="342" y="626" fill="white" font-size="14" font-weight="600">基础  /  enum</text>
+<text x="342" y="657" fill="#10283f" font-size="17" font-weight="700">E_FirePos</text>
+<text x="342" y="679" fill="#36516a" font-size="15" font-weight="400">发射位置</text>
+<rect x="330" y="709" width="246" height="84" rx="7" fill="#ffffff" stroke="#c6d3e0"/>
+<rect x="330" y="709" width="246" height="28" rx="7" fill="#a14a13" stroke="none"/>
+<rect x="330" y="727" width="246" height="10" rx="0" fill="#a14a13" stroke="none"/>
+<text x="342" y="729" fill="white" font-size="14" font-weight="600">扩展  /  class</text>
+<text x="342" y="760" fill="#10283f" font-size="17" font-weight="700">FireInfo</text>
+<text x="342" y="782" fill="#36516a" font-size="15" font-weight="400">炮台参数与阶段调整</text>
+<rect x="330" y="812" width="246" height="84" rx="7" fill="#ffffff" stroke="#c6d3e0"/>
+<rect x="330" y="812" width="246" height="28" rx="7" fill="#a14a13" stroke="none"/>
+<rect x="330" y="830" width="246" height="10" rx="0" fill="#a14a13" stroke="none"/>
+<text x="342" y="832" fill="white" font-size="14" font-weight="600">扩展  /  class</text>
+<text x="342" y="863" fill="#10283f" font-size="17" font-weight="700">Bullet</text>
+<text x="342" y="885" fill="#36516a" font-size="15" font-weight="400">多种弹道与对象回收</text>
+<rect x="628" y="812" width="246" height="84" rx="7" fill="#ffffff" stroke="#c6d3e0"/>
+<rect x="628" y="812" width="246" height="28" rx="7" fill="#a14a13" stroke="none"/>
+<rect x="628" y="830" width="246" height="10" rx="0" fill="#a14a13" stroke="none"/>
+<text x="640" y="832" fill="white" font-size="14" font-weight="600">扩展  /  class</text>
+<text x="640" y="863" fill="#10283f" font-size="17" font-weight="700">BulletInfo</text>
+<text x="640" y="885" fill="#36516a" font-size="15" font-weight="400">弹道与锁定属性</text>
+<rect x="330" y="915" width="246" height="84" rx="7" fill="#ffffff" stroke="#c6d3e0"/>
+<rect x="330" y="915" width="246" height="28" rx="7" fill="#00675c" stroke="none"/>
+<rect x="330" y="933" width="246" height="10" rx="0" fill="#00675c" stroke="none"/>
+<text x="342" y="935" fill="white" font-size="14" font-weight="600">新增  /  class</text>
+<text x="342" y="966" fill="#10283f" font-size="17" font-weight="700">CombatPool</text>
+<text x="342" y="988" fill="#36516a" font-size="15" font-weight="400">复用战斗对象</text>
+</svg>

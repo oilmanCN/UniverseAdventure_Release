@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1204" height="726" viewBox="0 0 1204 726" font-family="Segoe UI, Microsoft YaHei, PingFang SC, sans-serif"><title>13 音乐、音效与设置</title>
+<rect x="0" y="0" width="1204" height="726" rx="0" fill="#f1f5fa" stroke="none"/>
+<rect x="0" y="0" width="1204" height="106" rx="0" fill="#112339" stroke="none"/>
+<text x="28" y="30" fill="#80d8c8" font-size="14" font-weight="600">UNIVERSE ADVENTURE     /     UML     +     13   OF   16</text>
+<text x="28" y="77" fill="white" font-size="30" font-weight="700">音乐、音效与设置</text>
+<rect x="834" y="30" width="106" height="40" rx="6" fill="#285795" stroke="none"/>
+<text x="850" y="56" fill="white" font-size="17" font-weight="600">教程基础</text>
+<rect x="949" y="30" width="106" height="40" rx="6" fill="#a14a13" stroke="none"/>
+<text x="965" y="56" fill="white" font-size="17" font-weight="600">教程扩展</text>
+<rect x="1064" y="30" width="106" height="40" rx="6" fill="#00675c" stroke="none"/>
+<text x="1080" y="56" fill="white" font-size="17" font-weight="600">项目新增</text>
+<text x="29" y="137" fill="#334762" font-size="17" font-weight="400">音乐负责切换和恢复曲目，音效负责播放与回放。两者共享玩家设置。</text>
+<path d="M278 357 H302 V255 H330" fill="none" stroke="#516680" stroke-width="1.7" stroke-dasharray="5 4"/>
+<path d="M321 250l8 5 -8 5" fill="none" stroke="#516680" stroke-width="2"/>
+<path d="M576 255 H600 V203 H628" fill="none" stroke="#516680" stroke-width="1.7" />
+<circle cx="584" cy="255" r="6" fill="#f1f5fa" stroke="#516680" stroke-width="1.5"/><path d="M579 255h10 M584 250v10" stroke="#516680" stroke-width="1.5"/>
+<path d="M874 203 H898 V203 H926" fill="none" stroke="#516680" stroke-width="1.7" stroke-dasharray="5 4"/>
+<path d="M917 198l8 5 -8 5" fill="none" stroke="#516680" stroke-width="2"/>
+<path d="M576 255 H600 V306 H628" fill="none" stroke="#516680" stroke-width="1.7" stroke-dasharray="5 4"/>
+<path d="M619 301l8 5 -8 5" fill="none" stroke="#516680" stroke-width="2"/>
+<path d="M874 306 H898 V306 H926" fill="none" stroke="#516680" stroke-width="1.7" stroke-dasharray="5 4"/>
+<path d="M917 301l8 5 -8 5" fill="none" stroke="#516680" stroke-width="2"/>
+<path d="M278 357 H302 V461 H330" fill="none" stroke="#516680" stroke-width="1.7" stroke-dasharray="5 4"/>
+<path d="M321 456l8 5 -8 5" fill="none" stroke="#516680" stroke-width="2"/>
+<path d="M576 461 H600 V409 H628" fill="none" stroke="#516680" stroke-width="1.7" stroke-dasharray="5 4"/>
+<path d="M619 404l8 5 -8 5" fill="none" stroke="#516680" stroke-width="2"/>
+<path d="M576 461 H600 V512 H628" fill="none" stroke="#516680" stroke-width="1.7" stroke-dasharray="5 4"/>
+<path d="M619 507l8 5 -8 5" fill="none" stroke="#516680" stroke-width="2"/>
+<path d="M278 648 H302 V648 H330" fill="none" stroke="#516680" stroke-width="1.7" stroke-dasharray="5 4"/>
+<path d="M321 643l8 5 -8 5" fill="none" stroke="#516680" stroke-width="2"/>
+<path d="M874 648 H898 V648 H926" fill="none" stroke="#516680" stroke-width="1.7" stroke-dasharray="5 4"/>
+<path d="M917 643l8 5 -8 5" fill="none" stroke="#516680" stroke-width="2"/>
+<rect x="32" y="315" width="246" height="84" rx="7" fill="#ffffff" stroke="#c6d3e0"/>
+<rect x="32" y="315" width="246" height="28" rx="7" fill="#00675c" stroke="none"/>
+<rect x="32" y="333" width="246" height="10" rx="0" fill="#00675c" stroke="none"/>
+<text x="44" y="335" fill="white" font-size="14" font-weight="600">新增  /  class</text>
+<text x="44" y="366" fill="#10283f" font-size="15" font-weight="700">DialogueSequencePlayer</text>
+<text x="44" y="388" fill="#36516a" font-size="15" font-weight="400">调度演出与阅读</text>
+<rect x="330" y="213" width="246" height="84" rx="7" fill="#ffffff" stroke="#c6d3e0"/>
+<rect x="330" y="213" width="246" height="28" rx="7" fill="#a14a13" stroke="none"/>
+<rect x="330" y="231" width="246" height="10" rx="0" fill="#a14a13" stroke="none"/>
+<text x="342" y="233" fill="white" font-size="14" font-weight="600">扩展  /  class</text>
+<text x="342" y="264" fill="#10283f" font-size="17" font-weight="700">BGMusicMgr</text>
+<text x="342" y="286" fill="#36516a" font-size="15" font-weight="400">曲目切换与交叉淡化</text>
+<rect x="628" y="161" width="246" height="84" rx="7" fill="#ffffff" stroke="#c6d3e0"/>
+<rect x="628" y="161" width="246" height="28" rx="7" fill="#00675c" stroke="none"/>
+<rect x="628" y="179" width="246" height="10" rx="0" fill="#00675c" stroke="none"/>
+<text x="640" y="181" fill="white" font-size="14" font-weight="600">新增  /  class</text>
+<text x="640" y="212" fill="#10283f" font-size="17" font-weight="700">Channel</text>
+<text x="640" y="234" fill="#36516a" font-size="15" font-weight="400">音乐声道</text>
+<rect x="926" y="161" width="246" height="84" rx="7" fill="#ffffff" stroke="#c6d3e0"/>
+<rect x="926" y="161" width="246" height="28" rx="7" fill="#00675c" stroke="none"/>
+<rect x="926" y="179" width="246" height="10" rx="0" fill="#00675c" stroke="none"/>
+<text x="938" y="181" fill="white" font-size="14" font-weight="600">新增  /  enum</text>
+<text x="938" y="212" fill="#10283f" font-size="17" font-weight="700">Finish</text>
+<text x="938" y="234" fill="#36516a" font-size="15" font-weight="400">淡出后的操作</text>
+<rect x="628" y="264" width="246" height="84" rx="7" fill="#ffffff" stroke="#c6d3e0"/>
+<rect x="628" y="264" width="246" height="28" rx="7" fill="#a14a13" stroke="none"/>
+<rect x="628" y="282" width="246" height="10" rx="0" fill="#a14a13" stroke="none"/>
+<text x="640" y="284" fill="white" font-size="14" font-weight="600">扩展  /  class</text>
+<text x="640" y="315" fill="#10283f" font-size="17" font-weight="700">GameDataMgr</text>
+<text x="640" y="337" fill="#36516a" font-size="15" font-weight="400">引导进度与分榜排序</text>
+<rect x="926" y="264" width="246" height="84" rx="7" fill="#ffffff" stroke="#c6d3e0"/>
+<rect x="926" y="264" width="246" height="28" rx="7" fill="#00675c" stroke="none"/>
+<rect x="926" y="282" width="246" height="10" rx="0" fill="#00675c" stroke="none"/>
+<text x="938" y="284" fill="white" font-size="14" font-weight="600">新增  /  class</text>
+<text x="938" y="315" fill="#10283f" font-size="17" font-weight="700">MusicTable</text>
+<text x="938" y="337" fill="#36516a" font-size="15" font-weight="400">曲目配置</text>
+<rect x="330" y="419" width="246" height="84" rx="7" fill="#ffffff" stroke="#c6d3e0"/>
+<rect x="330" y="419" width="246" height="28" rx="7" fill="#a14a13" stroke="none"/>
+<rect x="330" y="437" width="246" height="10" rx="0" fill="#a14a13" stroke="none"/>
+<text x="342" y="439" fill="white" font-size="14" font-weight="600">扩展  /  class</text>
+<text x="342" y="470" fill="#10283f" font-size="17" font-weight="700">SoundEffMgr</text>
+<text x="342" y="492" fill="#36516a" font-size="15" font-weight="400">战斗音效与通讯回放</text>
+<rect x="628" y="367" width="246" height="84" rx="7" fill="#ffffff" stroke="#c6d3e0"/>
+<rect x="628" y="367" width="246" height="28" rx="7" fill="#285795" stroke="none"/>
+<rect x="628" y="385" width="246" height="10" rx="0" fill="#285795" stroke="none"/>
+<text x="640" y="387" fill="white" font-size="14" font-weight="600">基础  /  class</text>
+<text x="640" y="418" fill="#10283f" font-size="17" font-weight="700">MusicData</text>
+<text x="640" y="440" fill="#36516a" font-size="15" font-weight="400">音乐与音效设置</text>
+<rect x="628" y="470" width="246" height="84" rx="7" fill="#ffffff" stroke="#c6d3e0"/>
+<rect x="628" y="470" width="246" height="28" rx="7" fill="#00675c" stroke="none"/>
+<rect x="628" y="488" width="246" height="10" rx="0" fill="#00675c" stroke="none"/>
+<text x="640" y="490" fill="white" font-size="14" font-weight="600">新增  /  class</text>
+<text x="640" y="521" fill="#10283f" font-size="17" font-weight="700">DialogueSound</text>
+<text x="640" y="543" fill="#36516a" font-size="15" font-weight="400">播放通讯音频</text>
+<rect x="32" y="606" width="246" height="84" rx="7" fill="#ffffff" stroke="#c6d3e0"/>
+<rect x="32" y="606" width="246" height="28" rx="7" fill="#00675c" stroke="none"/>
+<rect x="32" y="624" width="246" height="10" rx="0" fill="#00675c" stroke="none"/>
+<text x="44" y="626" fill="white" font-size="14" font-weight="600">新增  /  class</text>
+<text x="44" y="657" fill="#10283f" font-size="17" font-weight="700">MusicTable</text>
+<text x="44" y="679" fill="#36516a" font-size="15" font-weight="400">曲目配置</text>
+<rect x="330" y="606" width="246" height="84" rx="7" fill="#ffffff" stroke="#c6d3e0"/>
+<rect x="330" y="606" width="246" height="28" rx="7" fill="#00675c" stroke="none"/>
+<rect x="330" y="624" width="246" height="10" rx="0" fill="#00675c" stroke="none"/>
+<text x="342" y="626" fill="white" font-size="14" font-weight="600">新增  /  class</text>
+<text x="342" y="657" fill="#10283f" font-size="17" font-weight="700">MusicTrack</text>
+<text x="342" y="679" fill="#36516a" font-size="15" font-weight="400">单首曲目</text>
+<rect x="628" y="606" width="246" height="84" rx="7" fill="#ffffff" stroke="#c6d3e0"/>
+<rect x="628" y="606" width="246" height="28" rx="7" fill="#a14a13" stroke="none"/>
+<rect x="628" y="624" width="246" height="10" rx="0" fill="#a14a13" stroke="none"/>
+<text x="640" y="626" fill="white" font-size="14" font-weight="600">扩展  /  class</text>
+<text x="640" y="657" fill="#10283f" font-size="17" font-weight="700">SettingPanel</text>
+<text x="640" y="679" fill="#36516a" font-size="15" font-weight="400">音量与显示设置</text>
+<rect x="926" y="606" width="246" height="84" rx="7" fill="#ffffff" stroke="#c6d3e0"/>
+<rect x="926" y="606" width="246" height="28" rx="7" fill="#285795" stroke="none"/>
+<rect x="926" y="624" width="246" height="10" rx="0" fill="#285795" stroke="none"/>
+<text x="938" y="626" fill="white" font-size="14" font-weight="600">基础  /  class</text>
+<text x="938" y="657" fill="#10283f" font-size="17" font-weight="700">MusicData</text>
+<text x="938" y="679" fill="#36516a" font-size="15" font-weight="400">音乐与音效设置</text>
+</svg>

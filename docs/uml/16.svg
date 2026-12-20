@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1204" height="656" viewBox="0 0 1204 656" font-family="Segoe UI, Microsoft YaHei, PingFang SC, sans-serif"><title>16 编辑器工具</title>
+<rect x="0" y="0" width="1204" height="656" rx="0" fill="#f1f5fa" stroke="none"/>
+<rect x="0" y="0" width="1204" height="106" rx="0" fill="#112339" stroke="none"/>
+<text x="28" y="30" fill="#80d8c8" font-size="14" font-weight="600">UNIVERSE ADVENTURE     /     UML     +     16   OF   16</text>
+<text x="28" y="77" fill="white" font-size="30" font-weight="700">编辑器工具</text>
+<rect x="834" y="30" width="106" height="40" rx="6" fill="#285795" stroke="none"/>
+<text x="850" y="56" fill="white" font-size="17" font-weight="600">教程基础</text>
+<rect x="949" y="30" width="106" height="40" rx="6" fill="#a14a13" stroke="none"/>
+<text x="965" y="56" fill="white" font-size="17" font-weight="600">教程扩展</text>
+<rect x="1064" y="30" width="106" height="40" rx="6" fill="#00675c" stroke="none"/>
+<text x="1080" y="56" fill="white" font-size="17" font-weight="600">项目新增</text>
+<text x="29" y="137" fill="#334762" font-size="17" font-weight="400">开发工具只标注各自用途。玩家无需使用这些工具。</text>
+<path d="M278 255 H302 V203 H330" fill="none" stroke="#516680" stroke-width="1.7" stroke-dasharray="5 4"/>
+<path d="M321 198l8 5 -8 5" fill="none" stroke="#516680" stroke-width="2"/>
+<path d="M278 255 H302 V306 H330" fill="none" stroke="#516680" stroke-width="1.7" stroke-dasharray="5 4"/>
+<path d="M321 301l8 5 -8 5" fill="none" stroke="#516680" stroke-width="2"/>
+<path d="M874 255 H898 V203 H926" fill="none" stroke="#516680" stroke-width="1.7" stroke-dasharray="5 4"/>
+<path d="M917 198l8 5 -8 5" fill="none" stroke="#516680" stroke-width="2"/>
+<path d="M874 255 H898 V306 H926" fill="none" stroke="#516680" stroke-width="1.7" stroke-dasharray="5 4"/>
+<path d="M917 301l8 5 -8 5" fill="none" stroke="#516680" stroke-width="2"/>
+<path d="M278 442 H302 V442 H330" fill="none" stroke="#516680" stroke-width="1.7" stroke-dasharray="5 4"/>
+<path d="M321 437l8 5 -8 5" fill="none" stroke="#516680" stroke-width="2"/>
+<path d="M874 442 H898 V442 H926" fill="none" stroke="#516680" stroke-width="1.7" stroke-dasharray="5 4"/>
+<path d="M917 437l8 5 -8 5" fill="none" stroke="#516680" stroke-width="2"/>
+<rect x="32" y="213" width="246" height="84" rx="7" fill="#ffffff" stroke="#c6d3e0"/>
+<rect x="32" y="213" width="246" height="28" rx="7" fill="#00675c" stroke="none"/>
+<rect x="32" y="231" width="246" height="10" rx="0" fill="#00675c" stroke="none"/>
+<text x="44" y="233" fill="white" font-size="14" font-weight="600">新增  /  class</text>
+<text x="44" y="264" fill="#10283f" font-size="17" font-weight="700">SpecialBattleGMWindow</text>
+<text x="44" y="286" fill="#36516a" font-size="15" font-weight="400">特殊模式试战</text>
+<rect x="330" y="161" width="246" height="84" rx="7" fill="#ffffff" stroke="#c6d3e0"/>
+<rect x="330" y="161" width="246" height="28" rx="7" fill="#00675c" stroke="none"/>
+<rect x="330" y="179" width="246" height="10" rx="0" fill="#00675c" stroke="none"/>
+<text x="342" y="181" fill="white" font-size="14" font-weight="600">新增  /  class</text>
+<text x="342" y="212" fill="#10283f" font-size="17" font-weight="700">SpecialBattleGM</text>
+<text x="342" y="234" fill="#36516a" font-size="15" font-weight="400">编辑器试战参数</text>
+<rect x="330" y="264" width="246" height="84" rx="7" fill="#ffffff" stroke="#c6d3e0"/>
+<rect x="330" y="264" width="246" height="28" rx="7" fill="#00675c" stroke="none"/>
+<rect x="330" y="282" width="246" height="10" rx="0" fill="#00675c" stroke="none"/>
+<text x="342" y="284" fill="white" font-size="14" font-weight="600">新增  /  class</text>
+<text x="342" y="315" fill="#10283f" font-size="17" font-weight="700">StageFlow</text>
+<text x="342" y="337" fill="#36516a" font-size="15" font-weight="400">关卡流程表</text>
+<rect x="628" y="213" width="246" height="84" rx="7" fill="#ffffff" stroke="#c6d3e0"/>
+<rect x="628" y="213" width="246" height="28" rx="7" fill="#00675c" stroke="none"/>
+<rect x="628" y="231" width="246" height="10" rx="0" fill="#00675c" stroke="none"/>
+<text x="640" y="233" fill="white" font-size="14" font-weight="600">新增  /  class</text>
+<text x="640" y="264" fill="#10283f" font-size="17" font-weight="700">TrainingGMWindow</text>
+<text x="640" y="286" fill="#36516a" font-size="15" font-weight="400">训练场试战</text>
+<rect x="926" y="161" width="246" height="84" rx="7" fill="#ffffff" stroke="#c6d3e0"/>
+<rect x="926" y="161" width="246" height="28" rx="7" fill="#00675c" stroke="none"/>
+<rect x="926" y="179" width="246" height="10" rx="0" fill="#00675c" stroke="none"/>
+<text x="938" y="181" fill="white" font-size="14" font-weight="600">新增  /  class</text>
+<text x="938" y="212" fill="#10283f" font-size="17" font-weight="700">TrainingPressureData</text>
+<text x="938" y="234" fill="#36516a" font-size="15" font-weight="400">训练压力表</text>
+<rect x="926" y="264" width="246" height="84" rx="7" fill="#ffffff" stroke="#c6d3e0"/>
+<rect x="926" y="264" width="246" height="28" rx="7" fill="#00675c" stroke="none"/>
+<rect x="926" y="282" width="246" height="10" rx="0" fill="#00675c" stroke="none"/>
+<text x="938" y="284" fill="white" font-size="14" font-weight="600">新增  /  class</text>
+<text x="938" y="315" fill="#10283f" font-size="17" font-weight="700">SpecialBattleGM</text>
+<text x="938" y="337" fill="#36516a" font-size="15" font-weight="400">编辑器试战参数</text>
+<rect x="32" y="400" width="246" height="84" rx="7" fill="#ffffff" stroke="#c6d3e0"/>
+<rect x="32" y="400" width="246" height="28" rx="7" fill="#00675c" stroke="none"/>
+<rect x="32" y="418" width="246" height="10" rx="0" fill="#00675c" stroke="none"/>
+<text x="44" y="420" fill="white" font-size="14" font-weight="600">新增  /  class</text>
+<text x="44" y="451" fill="#10283f" font-size="15" font-weight="700">BattleResolutionWindow</text>
+<text x="44" y="473" fill="#36516a" font-size="15" font-weight="400">检查分辨率</text>
+<rect x="330" y="400" width="246" height="84" rx="7" fill="#ffffff" stroke="#c6d3e0"/>
+<rect x="330" y="400" width="246" height="28" rx="7" fill="#00675c" stroke="none"/>
+<rect x="330" y="418" width="246" height="10" rx="0" fill="#00675c" stroke="none"/>
+<text x="342" y="420" fill="white" font-size="14" font-weight="600">新增  /  class</text>
+<text x="342" y="451" fill="#10283f" font-size="17" font-weight="700">BattleViewport</text>
+<text x="342" y="473" fill="#36516a" font-size="15" font-weight="400">计算作战视口</text>
+<rect x="628" y="400" width="246" height="84" rx="7" fill="#ffffff" stroke="#c6d3e0"/>
+<rect x="628" y="400" width="246" height="28" rx="7" fill="#00675c" stroke="none"/>
+<rect x="628" y="418" width="246" height="10" rx="0" fill="#00675c" stroke="none"/>
+<text x="640" y="420" fill="white" font-size="14" font-weight="600">新增  /  class</text>
+<text x="640" y="451" fill="#10283f" font-size="17" font-weight="700">BGMusicMgrEditor</text>
+<text x="640" y="473" fill="#36516a" font-size="15" font-weight="400">音乐试听</text>
+<rect x="926" y="400" width="246" height="84" rx="7" fill="#ffffff" stroke="#c6d3e0"/>
+<rect x="926" y="400" width="246" height="28" rx="7" fill="#a14a13" stroke="none"/>
+<rect x="926" y="418" width="246" height="10" rx="0" fill="#a14a13" stroke="none"/>
+<text x="938" y="420" fill="white" font-size="14" font-weight="600">扩展  /  class</text>
+<text x="938" y="451" fill="#10283f" font-size="17" font-weight="700">BGMusicMgr</text>
+<text x="938" y="473" fill="#36516a" font-size="15" font-weight="400">曲目切换与交叉淡化</text>
+<rect x="32" y="536" width="246" height="84" rx="7" fill="#ffffff" stroke="#c6d3e0"/>
+<rect x="32" y="536" width="246" height="28" rx="7" fill="#285795" stroke="none"/>
+<rect x="32" y="554" width="246" height="10" rx="0" fill="#285795" stroke="none"/>
+<text x="44" y="556" fill="white" font-size="14" font-weight="600">基础  /  class</text>
+<text x="44" y="587" fill="#10283f" font-size="17" font-weight="700">ComponentsCopier</text>
+<text x="44" y="609" fill="#36516a" font-size="15" font-weight="400">复制组件</text>
+</svg>

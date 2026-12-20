@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1204" height="726" viewBox="0 0 1204 726" font-family="Segoe UI, Microsoft YaHei, PingFang SC, sans-serif"><title>14 视口、边界与鼠标</title>
+<rect x="0" y="0" width="1204" height="726" rx="0" fill="#f1f5fa" stroke="none"/>
+<rect x="0" y="0" width="1204" height="106" rx="0" fill="#112339" stroke="none"/>
+<text x="28" y="30" fill="#80d8c8" font-size="14" font-weight="600">UNIVERSE ADVENTURE     /     UML     +     14   OF   16</text>
+<text x="28" y="77" fill="white" font-size="30" font-weight="700">视口、边界与鼠标</text>
+<rect x="834" y="30" width="106" height="40" rx="6" fill="#285795" stroke="none"/>
+<text x="850" y="56" fill="white" font-size="17" font-weight="600">教程基础</text>
+<rect x="949" y="30" width="106" height="40" rx="6" fill="#a14a13" stroke="none"/>
+<text x="965" y="56" fill="white" font-size="17" font-weight="600">教程扩展</text>
+<rect x="1064" y="30" width="106" height="40" rx="6" fill="#00675c" stroke="none"/>
+<text x="1080" y="56" fill="white" font-size="17" font-weight="600">项目新增</text>
+<text x="29" y="137" fill="#334762" font-size="17" font-weight="400">战斗范围和装饰区域分别处理。准星跟随可消弹状态更新。</text>
+<path d="M278 203 H302 V203 H330" fill="none" stroke="#516680" stroke-width="1.7" stroke-dasharray="5 4"/>
+<path d="M321 198l8 5 -8 5" fill="none" stroke="#516680" stroke-width="2"/>
+<path d="M874 306 H898 V203 H926" fill="none" stroke="#516680" stroke-width="1.7" stroke-dasharray="5 4"/>
+<path d="M917 198l8 5 -8 5" fill="none" stroke="#516680" stroke-width="2"/>
+<path d="M874 306 H898 V306 H926" fill="none" stroke="#516680" stroke-width="1.7" stroke-dasharray="5 4"/>
+<path d="M917 301l8 5 -8 5" fill="none" stroke="#516680" stroke-width="2"/>
+<path d="M874 306 H898 V409 H926" fill="none" stroke="#516680" stroke-width="1.7" stroke-dasharray="5 4"/>
+<path d="M917 404l8 5 -8 5" fill="none" stroke="#516680" stroke-width="2"/>
+<path d="M278 339 H302 V339 H330" fill="none" stroke="#516680" stroke-width="1.7" stroke-dasharray="5 4"/>
+<path d="M321 334l8 5 -8 5" fill="none" stroke="#516680" stroke-width="2"/>
+<path d="M278 596 H302 V545 H330" fill="none" stroke="#516680" stroke-width="1.7" stroke-dasharray="5 4"/>
+<path d="M321 540l8 5 -8 5" fill="none" stroke="#516680" stroke-width="2"/>
+<path d="M576 545 H600 V545 H628" fill="none" stroke="#516680" stroke-width="1.7" />
+<circle cx="584" cy="545" r="6" fill="#f1f5fa" stroke="#516680" stroke-width="1.5"/><path d="M579 545h10 M584 540v10" stroke="#516680" stroke-width="1.5"/>
+<path d="M278 596 H302 V648 H330" fill="none" stroke="#516680" stroke-width="1.7" stroke-dasharray="5 4"/>
+<path d="M321 643l8 5 -8 5" fill="none" stroke="#516680" stroke-width="2"/>
+<rect x="32" y="161" width="246" height="84" rx="7" fill="#ffffff" stroke="#c6d3e0"/>
+<rect x="32" y="161" width="246" height="28" rx="7" fill="#00675c" stroke="none"/>
+<rect x="32" y="179" width="246" height="10" rx="0" fill="#00675c" stroke="none"/>
+<text x="44" y="181" fill="white" font-size="14" font-weight="600">新增  /  class</text>
+<text x="44" y="212" fill="#10283f" font-size="17" font-weight="700">MenuCameraFit</text>
+<text x="44" y="234" fill="#36516a" font-size="15" font-weight="400">菜单相机适配</text>
+<rect x="330" y="161" width="246" height="84" rx="7" fill="#ffffff" stroke="#c6d3e0"/>
+<rect x="330" y="161" width="246" height="28" rx="7" fill="#00675c" stroke="none"/>
+<rect x="330" y="179" width="246" height="10" rx="0" fill="#00675c" stroke="none"/>
+<text x="342" y="181" fill="white" font-size="14" font-weight="600">新增  /  class</text>
+<text x="342" y="212" fill="#10283f" font-size="17" font-weight="700">BattleViewport</text>
+<text x="342" y="234" fill="#36516a" font-size="15" font-weight="400">计算作战视口</text>
+<rect x="628" y="264" width="246" height="84" rx="7" fill="#ffffff" stroke="#c6d3e0"/>
+<rect x="628" y="264" width="246" height="28" rx="7" fill="#00675c" stroke="none"/>
+<rect x="628" y="282" width="246" height="10" rx="0" fill="#00675c" stroke="none"/>
+<text x="640" y="284" fill="white" font-size="14" font-weight="600">新增  /  class</text>
+<text x="640" y="315" fill="#10283f" font-size="17" font-weight="700">BattleBoundary</text>
+<text x="640" y="337" fill="#36516a" font-size="15" font-weight="400">绘制作战边界</text>
+<rect x="926" y="161" width="246" height="84" rx="7" fill="#ffffff" stroke="#c6d3e0"/>
+<rect x="926" y="161" width="246" height="28" rx="7" fill="#00675c" stroke="none"/>
+<rect x="926" y="179" width="246" height="10" rx="0" fill="#00675c" stroke="none"/>
+<text x="938" y="181" fill="white" font-size="14" font-weight="600">新增  /  class</text>
+<text x="938" y="212" fill="#10283f" font-size="17" font-weight="700">BattleViewport</text>
+<text x="938" y="234" fill="#36516a" font-size="15" font-weight="400">计算作战视口</text>
+<rect x="926" y="264" width="246" height="84" rx="7" fill="#ffffff" stroke="#c6d3e0"/>
+<rect x="926" y="264" width="246" height="28" rx="7" fill="#00675c" stroke="none"/>
+<rect x="926" y="282" width="246" height="10" rx="0" fill="#00675c" stroke="none"/>
+<text x="938" y="284" fill="white" font-size="14" font-weight="600">新增  /  class</text>
+<text x="938" y="315" fill="#10283f" font-size="15" font-weight="700">DialogueSequencePlayer</text>
+<text x="938" y="337" fill="#36516a" font-size="15" font-weight="400">调度演出与阅读</text>
+<rect x="926" y="367" width="246" height="84" rx="7" fill="#ffffff" stroke="#c6d3e0"/>
+<rect x="926" y="367" width="246" height="28" rx="7" fill="#a14a13" stroke="none"/>
+<rect x="926" y="385" width="246" height="10" rx="0" fill="#a14a13" stroke="none"/>
+<text x="938" y="387" fill="white" font-size="14" font-weight="600">扩展  /  class</text>
+<text x="938" y="418" fill="#10283f" font-size="17" font-weight="700">Player</text>
+<text x="938" y="440" fill="#36516a" font-size="15" font-weight="400">飞行、消弹与低速判定</text>
+<rect x="32" y="297" width="246" height="84" rx="7" fill="#ffffff" stroke="#c6d3e0"/>
+<rect x="32" y="297" width="246" height="28" rx="7" fill="#a14a13" stroke="none"/>
+<rect x="32" y="315" width="246" height="10" rx="0" fill="#a14a13" stroke="none"/>
+<text x="44" y="317" fill="white" font-size="14" font-weight="600">扩展  /  class</text>
+<text x="44" y="348" fill="#10283f" font-size="17" font-weight="700">TransformTools</text>
+<text x="44" y="370" fill="#36516a" font-size="15" font-weight="400">变换、查找与边界判断</text>
+<rect x="330" y="297" width="246" height="84" rx="7" fill="#ffffff" stroke="#c6d3e0"/>
+<rect x="330" y="297" width="246" height="28" rx="7" fill="#00675c" stroke="none"/>
+<rect x="330" y="315" width="246" height="10" rx="0" fill="#00675c" stroke="none"/>
+<text x="342" y="317" fill="white" font-size="14" font-weight="600">新增  /  class</text>
+<text x="342" y="348" fill="#10283f" font-size="17" font-weight="700">BattleViewport</text>
+<text x="342" y="370" fill="#36516a" font-size="15" font-weight="400">计算作战视口</text>
+<rect x="32" y="554" width="246" height="84" rx="7" fill="#ffffff" stroke="#c6d3e0"/>
+<rect x="32" y="554" width="246" height="28" rx="7" fill="#00675c" stroke="none"/>
+<rect x="32" y="572" width="246" height="10" rx="0" fill="#00675c" stroke="none"/>
+<text x="44" y="574" fill="white" font-size="14" font-weight="600">新增  /  class</text>
+<text x="44" y="605" fill="#10283f" font-size="17" font-weight="700">GameCursor</text>
+<text x="44" y="627" fill="#36516a" font-size="15" font-weight="400">选择箭头或准星</text>
+<rect x="330" y="503" width="246" height="84" rx="7" fill="#ffffff" stroke="#c6d3e0"/>
+<rect x="330" y="503" width="246" height="28" rx="7" fill="#00675c" stroke="none"/>
+<rect x="330" y="521" width="246" height="10" rx="0" fill="#00675c" stroke="none"/>
+<text x="342" y="523" fill="white" font-size="14" font-weight="600">新增  /  class</text>
+<text x="342" y="554" fill="#10283f" font-size="17" font-weight="700">CursorTheme</text>
+<text x="342" y="576" fill="#36516a" font-size="15" font-weight="400">光标外观</text>
+<rect x="628" y="503" width="246" height="84" rx="7" fill="#ffffff" stroke="#c6d3e0"/>
+<rect x="628" y="503" width="246" height="28" rx="7" fill="#00675c" stroke="none"/>
+<rect x="628" y="521" width="246" height="10" rx="0" fill="#00675c" stroke="none"/>
+<text x="640" y="523" fill="white" font-size="14" font-weight="600">新增  /  enum</text>
+<text x="640" y="554" fill="#10283f" font-size="17" font-weight="700">Style</text>
+<text x="640" y="576" fill="#36516a" font-size="15" font-weight="400">三款准星</text>
+<rect x="330" y="606" width="246" height="84" rx="7" fill="#ffffff" stroke="#c6d3e0"/>
+<rect x="330" y="606" width="246" height="28" rx="7" fill="#a14a13" stroke="none"/>
+<rect x="330" y="624" width="246" height="10" rx="0" fill="#a14a13" stroke="none"/>
+<text x="342" y="626" fill="white" font-size="14" font-weight="600">扩展  /  class</text>
+<text x="342" y="657" fill="#10283f" font-size="17" font-weight="700">Player</text>
+<text x="342" y="679" fill="#36516a" font-size="15" font-weight="400">飞行、消弹与低速判定</text>
+<rect x="926" y="503" width="246" height="84" rx="7" fill="#ffffff" stroke="#c6d3e0"/>
+<rect x="926" y="503" width="246" height="28" rx="7" fill="#00675c" stroke="none"/>
+<rect x="926" y="521" width="246" height="10" rx="0" fill="#00675c" stroke="none"/>
+<text x="938" y="523" fill="white" font-size="14" font-weight="600">新增  /  class</text>
+<text x="938" y="554" fill="#10283f" font-size="17" font-weight="700">SpaceBackgroundLayer</text>
+<text x="938" y="576" fill="#36516a" font-size="15" font-weight="400">星空分层滚动</text>
+</svg>

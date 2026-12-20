@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1204" height="899" viewBox="0 0 1204 899" font-family="Segoe UI, Microsoft YaHei, PingFang SC, sans-serif"><title>01 主菜单与新手引导</title>
+<rect x="0" y="0" width="1204" height="899" rx="0" fill="#f1f5fa" stroke="none"/>
+<rect x="0" y="0" width="1204" height="106" rx="0" fill="#112339" stroke="none"/>
+<text x="28" y="30" fill="#80d8c8" font-size="14" font-weight="600">UNIVERSE ADVENTURE     /     UML     +     01   OF   16</text>
+<text x="28" y="77" fill="white" font-size="30" font-weight="700">主菜单与新手引导</text>
+<rect x="834" y="30" width="106" height="40" rx="6" fill="#285795" stroke="none"/>
+<text x="850" y="56" fill="white" font-size="17" font-weight="600">教程基础</text>
+<rect x="949" y="30" width="106" height="40" rx="6" fill="#a14a13" stroke="none"/>
+<text x="965" y="56" fill="white" font-size="17" font-weight="600">教程扩展</text>
+<rect x="1064" y="30" width="106" height="40" rx="6" fill="#00675c" stroke="none"/>
+<text x="1080" y="56" fill="white" font-size="17" font-weight="600">项目新增</text>
+<text x="29" y="137" fill="#334762" font-size="17" font-weight="400">从首次设置到选择机体，菜单引导读取当前进度并安排下一步。</text>
+<path d="M278 512 H302 V306 H330" fill="none" stroke="#516680" stroke-width="1.7" stroke-dasharray="5 4"/>
+<path d="M321 301l8 5 -8 5" fill="none" stroke="#516680" stroke-width="2"/>
+<path d="M576 306 H600 V203 H628" fill="none" stroke="#516680" stroke-width="1.7" stroke-dasharray="5 4"/>
+<path d="M619 198l8 5 -8 5" fill="none" stroke="#516680" stroke-width="2"/>
+<path d="M874 203 H898 V203 H926" fill="none" stroke="#516680" stroke-width="1.7" stroke-dasharray="5 4"/>
+<path d="M917 198l8 5 -8 5" fill="none" stroke="#516680" stroke-width="2"/>
+<path d="M576 306 H600 V306 H628" fill="none" stroke="#516680" stroke-width="1.7" stroke-dasharray="5 4"/>
+<path d="M619 301l8 5 -8 5" fill="none" stroke="#516680" stroke-width="2"/>
+<path d="M576 306 H600 V409 H628" fill="none" stroke="#516680" stroke-width="1.7" stroke-dasharray="5 4"/>
+<path d="M619 404l8 5 -8 5" fill="none" stroke="#516680" stroke-width="2"/>
+<path d="M278 512 H302 V512 H330" fill="none" stroke="#516680" stroke-width="1.7" stroke-dasharray="5 4"/>
+<path d="M321 507l8 5 -8 5" fill="none" stroke="#516680" stroke-width="2"/>
+<path d="M576 512 H600 V512 H628" fill="none" stroke="#516680" stroke-width="1.7" stroke-dasharray="5 4"/>
+<path d="M619 507l8 5 -8 5" fill="none" stroke="#516680" stroke-width="2"/>
+<path d="M874 512 H898 V512 H926" fill="none" stroke="#516680" stroke-width="1.7" stroke-dasharray="5 4"/>
+<path d="M917 507l8 5 -8 5" fill="none" stroke="#516680" stroke-width="2"/>
+<path d="M278 512 H302 V615 H330" fill="none" stroke="#516680" stroke-width="1.7" stroke-dasharray="5 4"/>
+<path d="M321 610l8 5 -8 5" fill="none" stroke="#516680" stroke-width="2"/>
+<path d="M278 512 H302 V718 H330" fill="none" stroke="#516680" stroke-width="1.7" stroke-dasharray="5 4"/>
+<path d="M321 713l8 5 -8 5" fill="none" stroke="#516680" stroke-width="2"/>
+<path d="M576 718 H600 V718 H628" fill="none" stroke="#516680" stroke-width="1.7" stroke-dasharray="5 4"/>
+<path d="M619 713l8 5 -8 5" fill="none" stroke="#516680" stroke-width="2"/>
+<path d="M278 512 H302 V821 H330" fill="none" stroke="#516680" stroke-width="1.7" stroke-dasharray="5 4"/>
+<path d="M321 816l8 5 -8 5" fill="none" stroke="#516680" stroke-width="2"/>
+<rect x="32" y="470" width="246" height="84" rx="7" fill="#ffffff" stroke="#c6d3e0"/>
+<rect x="32" y="470" width="246" height="28" rx="7" fill="#00675c" stroke="none"/>
+<rect x="32" y="488" width="246" height="10" rx="0" fill="#00675c" stroke="none"/>
+<text x="44" y="490" fill="white" font-size="14" font-weight="600">新增  /  class</text>
+<text x="44" y="521" fill="#10283f" font-size="17" font-weight="700">MenuFlowController</text>
+<text x="44" y="543" fill="#36516a" font-size="15" font-weight="400">引导菜单与对话</text>
+<rect x="330" y="264" width="246" height="84" rx="7" fill="#ffffff" stroke="#c6d3e0"/>
+<rect x="330" y="264" width="246" height="28" rx="7" fill="#00675c" stroke="none"/>
+<rect x="330" y="282" width="246" height="10" rx="0" fill="#00675c" stroke="none"/>
+<text x="342" y="284" fill="white" font-size="14" font-weight="600">新增  /  class</text>
+<text x="342" y="315" fill="#10283f" font-size="17" font-weight="700">GameFlowController</text>
+<text x="342" y="337" fill="#36516a" font-size="15" font-weight="400">读取引导与进度</text>
+<rect x="628" y="161" width="246" height="84" rx="7" fill="#ffffff" stroke="#c6d3e0"/>
+<rect x="628" y="161" width="246" height="28" rx="7" fill="#00675c" stroke="none"/>
+<rect x="628" y="179" width="246" height="10" rx="0" fill="#00675c" stroke="none"/>
+<text x="640" y="181" fill="white" font-size="14" font-weight="600">新增  /  class</text>
+<text x="640" y="212" fill="#10283f" font-size="17" font-weight="700">GameFlowData</text>
+<text x="640" y="234" fill="#36516a" font-size="15" font-weight="400">引导流程表</text>
+<rect x="926" y="161" width="246" height="84" rx="7" fill="#ffffff" stroke="#c6d3e0"/>
+<rect x="926" y="161" width="246" height="28" rx="7" fill="#00675c" stroke="none"/>
+<rect x="926" y="179" width="246" height="10" rx="0" fill="#00675c" stroke="none"/>
+<text x="938" y="181" fill="white" font-size="14" font-weight="600">新增  /  class</text>
+<text x="938" y="212" fill="#10283f" font-size="17" font-weight="700">GuideStep</text>
+<text x="938" y="234" fill="#36516a" font-size="15" font-weight="400">单步引导</text>
+<rect x="628" y="264" width="246" height="84" rx="7" fill="#ffffff" stroke="#c6d3e0"/>
+<rect x="628" y="264" width="246" height="28" rx="7" fill="#00675c" stroke="none"/>
+<rect x="628" y="282" width="246" height="10" rx="0" fill="#00675c" stroke="none"/>
+<text x="640" y="284" fill="white" font-size="14" font-weight="600">新增  /  class</text>
+<text x="640" y="315" fill="#10283f" font-size="17" font-weight="700">GameProgress</text>
+<text x="640" y="337" fill="#36516a" font-size="15" font-weight="400">记录进度与难度</text>
+<rect x="628" y="367" width="246" height="84" rx="7" fill="#ffffff" stroke="#c6d3e0"/>
+<rect x="628" y="367" width="246" height="28" rx="7" fill="#00675c" stroke="none"/>
+<rect x="628" y="385" width="246" height="10" rx="0" fill="#00675c" stroke="none"/>
+<text x="640" y="387" fill="white" font-size="14" font-weight="600">新增  /  enum</text>
+<text x="640" y="418" fill="#10283f" font-size="17" font-weight="700">GuideAction</text>
+<text x="640" y="440" fill="#36516a" font-size="15" font-weight="400">引导操作类型</text>
+<rect x="330" y="470" width="246" height="84" rx="7" fill="#ffffff" stroke="#c6d3e0"/>
+<rect x="330" y="470" width="246" height="28" rx="7" fill="#00675c" stroke="none"/>
+<rect x="330" y="488" width="246" height="10" rx="0" fill="#00675c" stroke="none"/>
+<text x="342" y="490" fill="white" font-size="14" font-weight="600">新增  /  class</text>
+<text x="342" y="521" fill="#10283f" font-size="17" font-weight="700">GuidePanel</text>
+<text x="342" y="543" fill="#36516a" font-size="15" font-weight="400">高亮当前按钮</text>
+<rect x="628" y="470" width="246" height="84" rx="7" fill="#ffffff" stroke="#c6d3e0"/>
+<rect x="628" y="470" width="246" height="28" rx="7" fill="#a14a13" stroke="none"/>
+<rect x="628" y="488" width="246" height="10" rx="0" fill="#a14a13" stroke="none"/>
+<text x="640" y="490" fill="white" font-size="14" font-weight="600">扩展  /  class</text>
+<text x="640" y="521" fill="#10283f" font-size="17" font-weight="700">BeginPanel</text>
+<text x="640" y="543" fill="#36516a" font-size="15" font-weight="400">主菜单与模式解锁</text>
+<rect x="926" y="470" width="246" height="84" rx="7" fill="#ffffff" stroke="#c6d3e0"/>
+<rect x="926" y="470" width="246" height="28" rx="7" fill="#00675c" stroke="none"/>
+<rect x="926" y="488" width="246" height="10" rx="0" fill="#00675c" stroke="none"/>
+<text x="938" y="490" fill="white" font-size="14" font-weight="600">新增  /  class</text>
+<text x="938" y="521" fill="#10283f" font-size="17" font-weight="700">ModePanel</text>
+<text x="938" y="543" fill="#36516a" font-size="15" font-weight="400">选择游戏模式</text>
+<rect x="330" y="573" width="246" height="84" rx="7" fill="#ffffff" stroke="#c6d3e0"/>
+<rect x="330" y="573" width="246" height="28" rx="7" fill="#00675c" stroke="none"/>
+<rect x="330" y="591" width="246" height="10" rx="0" fill="#00675c" stroke="none"/>
+<text x="342" y="593" fill="white" font-size="14" font-weight="600">新增  /  class</text>
+<text x="342" y="624" fill="#10283f" font-size="17" font-weight="700">WarpCommandPanel</text>
+<text x="342" y="646" fill="#36516a" font-size="15" font-weight="400">接收折跃指令</text>
+<rect x="330" y="676" width="246" height="84" rx="7" fill="#ffffff" stroke="#c6d3e0"/>
+<rect x="330" y="676" width="246" height="28" rx="7" fill="#a14a13" stroke="none"/>
+<rect x="330" y="694" width="246" height="10" rx="0" fill="#a14a13" stroke="none"/>
+<text x="342" y="696" fill="white" font-size="14" font-weight="600">扩展  /  class</text>
+<text x="342" y="727" fill="#10283f" font-size="17" font-weight="700">CharaSelPanel</text>
+<text x="342" y="749" fill="#36516a" font-size="15" font-weight="400">预览机体与出击引导</text>
+<rect x="628" y="676" width="246" height="84" rx="7" fill="#ffffff" stroke="#c6d3e0"/>
+<rect x="628" y="676" width="246" height="28" rx="7" fill="#00675c" stroke="none"/>
+<rect x="628" y="694" width="246" height="10" rx="0" fill="#00675c" stroke="none"/>
+<text x="640" y="696" fill="white" font-size="14" font-weight="600">新增  /  class</text>
+<text x="640" y="727" fill="#10283f" font-size="17" font-weight="700">DifficultyPanel</text>
+<text x="640" y="749" fill="#36516a" font-size="15" font-weight="400">选择作战难度</text>
+<rect x="330" y="779" width="246" height="84" rx="7" fill="#ffffff" stroke="#c6d3e0"/>
+<rect x="330" y="779" width="246" height="28" rx="7" fill="#a14a13" stroke="none"/>
+<rect x="330" y="797" width="246" height="10" rx="0" fill="#a14a13" stroke="none"/>
+<text x="342" y="799" fill="white" font-size="14" font-weight="600">扩展  /  class</text>
+<text x="342" y="830" fill="#10283f" font-size="17" font-weight="700">SettingPanel</text>
+<text x="342" y="852" fill="#36516a" font-size="15" font-weight="400">音量与显示设置</text>
+</svg>

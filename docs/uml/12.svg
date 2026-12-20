@@ -1,0 +1,141 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1502" height="932" viewBox="0 0 1502 932" font-family="Segoe UI, Microsoft YaHei, PingFang SC, sans-serif"><title>12 编队弹、命中与回收</title>
+<rect x="0" y="0" width="1502" height="932" rx="0" fill="#f1f5fa" stroke="none"/>
+<rect x="0" y="0" width="1502" height="106" rx="0" fill="#112339" stroke="none"/>
+<text x="28" y="30" fill="#80d8c8" font-size="14" font-weight="600">UNIVERSE ADVENTURE     /     UML     +     12   OF   16</text>
+<text x="28" y="77" fill="white" font-size="30" font-weight="700">编队弹、命中与回收</text>
+<rect x="1132" y="30" width="106" height="40" rx="6" fill="#285795" stroke="none"/>
+<text x="1148" y="56" fill="white" font-size="17" font-weight="600">教程基础</text>
+<rect x="1247" y="30" width="106" height="40" rx="6" fill="#a14a13" stroke="none"/>
+<text x="1263" y="56" fill="white" font-size="17" font-weight="600">教程扩展</text>
+<rect x="1362" y="30" width="106" height="40" rx="6" fill="#00675c" stroke="none"/>
+<text x="1378" y="56" fill="white" font-size="17" font-weight="600">项目新增</text>
+<text x="29" y="137" fill="#334762" font-size="17" font-weight="400">先形成弹阵，再释放。弹药和爆炸特效在不同时间归还对象池。</text>
+<path d="M278 357 H302 V255 H330" fill="none" stroke="#516680" stroke-width="1.7" stroke-dasharray="5 4"/>
+<path d="M321 250l8 5 -8 5" fill="none" stroke="#516680" stroke-width="2"/>
+<path d="M576 255 H600 V203 H628" fill="none" stroke="#516680" stroke-width="1.7" stroke-dasharray="5 4"/>
+<path d="M619 198l8 5 -8 5" fill="none" stroke="#516680" stroke-width="2"/>
+<path d="M576 255 H600 V306 H628" fill="none" stroke="#516680" stroke-width="1.7" stroke-dasharray="5 4"/>
+<path d="M619 301l8 5 -8 5" fill="none" stroke="#516680" stroke-width="2"/>
+<path d="M278 357 H302 V461 H330" fill="none" stroke="#516680" stroke-width="1.7" stroke-dasharray="5 4"/>
+<path d="M321 456l8 5 -8 5" fill="none" stroke="#516680" stroke-width="2"/>
+<path d="M576 461 H600 V409 H628" fill="none" stroke="#516680" stroke-width="1.7" />
+<circle cx="584" cy="461" r="6" fill="#f1f5fa" stroke="#516680" stroke-width="1.5"/><path d="M579 461h10 M584 456v10" stroke="#516680" stroke-width="1.5"/>
+<path d="M874 409 H898 V409 H926" fill="none" stroke="#516680" stroke-width="1.7" stroke-dasharray="5 4"/>
+<path d="M917 404l8 5 -8 5" fill="none" stroke="#516680" stroke-width="2"/>
+<path d="M576 461 H600 V512 H628" fill="none" stroke="#516680" stroke-width="1.7" stroke-dasharray="5 4"/>
+<path d="M619 507l8 5 -8 5" fill="none" stroke="#516680" stroke-width="2"/>
+<path d="M278 751 H302 V648 H330" fill="none" stroke="#516680" stroke-width="1.7" />
+<circle cx="286" cy="751" r="6" fill="#f1f5fa" stroke="#516680" stroke-width="1.5"/><path d="M281 751h10 M286 746v10" stroke="#516680" stroke-width="1.5"/>
+<path d="M278 751 H302 V802 H330" fill="none" stroke="#516680" stroke-width="1.7" stroke-dasharray="5 4"/>
+<path d="M321 797l8 5 -8 5" fill="none" stroke="#516680" stroke-width="2"/>
+<path d="M576 802 H600 V751 H628" fill="none" stroke="#516680" stroke-width="1.7" stroke-dasharray="5 4"/>
+<path d="M619 746l8 5 -8 5" fill="none" stroke="#516680" stroke-width="2"/>
+<path d="M576 802 H600 V854 H628" fill="none" stroke="#516680" stroke-width="1.7" stroke-dasharray="5 4"/>
+<path d="M619 849l8 5 -8 5" fill="none" stroke="#516680" stroke-width="2"/>
+<path d="M1172 648 H1196 V648 H1224" fill="none" stroke="#516680" stroke-width="1.7" stroke-dasharray="5 4"/>
+<path d="M1215 643l8 5 -8 5" fill="none" stroke="#516680" stroke-width="2"/>
+<path d="M1172 784 H1196 V784 H1224" fill="none" stroke="#516680" stroke-width="1.7" stroke-dasharray="5 4"/>
+<path d="M1215 779l8 5 -8 5" fill="none" stroke="#516680" stroke-width="2"/>
+<rect x="32" y="315" width="246" height="84" rx="7" fill="#ffffff" stroke="#c6d3e0"/>
+<rect x="32" y="315" width="246" height="28" rx="7" fill="#00675c" stroke="none"/>
+<rect x="32" y="333" width="246" height="10" rx="0" fill="#00675c" stroke="none"/>
+<text x="44" y="335" fill="white" font-size="14" font-weight="600">新增  /  class</text>
+<text x="44" y="366" fill="#10283f" font-size="17" font-weight="700">AimWaveManager</text>
+<text x="44" y="388" fill="#36516a" font-size="15" font-weight="400">推进在场弹阵</text>
+<rect x="330" y="213" width="246" height="84" rx="7" fill="#ffffff" stroke="#c6d3e0"/>
+<rect x="330" y="213" width="246" height="28" rx="7" fill="#00675c" stroke="none"/>
+<rect x="330" y="231" width="246" height="10" rx="0" fill="#00675c" stroke="none"/>
+<text x="342" y="233" fill="white" font-size="14" font-weight="600">新增  /  class</text>
+<text x="342" y="264" fill="#10283f" font-size="17" font-weight="700">AimWave</text>
+<text x="342" y="286" fill="#36516a" font-size="15" font-weight="400">延迟瞄准弹阵</text>
+<rect x="628" y="161" width="246" height="84" rx="7" fill="#ffffff" stroke="#c6d3e0"/>
+<rect x="628" y="161" width="246" height="28" rx="7" fill="#a14a13" stroke="none"/>
+<rect x="628" y="179" width="246" height="10" rx="0" fill="#a14a13" stroke="none"/>
+<text x="640" y="181" fill="white" font-size="14" font-weight="600">扩展  /  class</text>
+<text x="640" y="212" fill="#10283f" font-size="17" font-weight="700">Player</text>
+<text x="640" y="234" fill="#36516a" font-size="15" font-weight="400">飞行、消弹与低速判定</text>
+<rect x="628" y="264" width="246" height="84" rx="7" fill="#ffffff" stroke="#c6d3e0"/>
+<rect x="628" y="264" width="246" height="28" rx="7" fill="#00675c" stroke="none"/>
+<rect x="628" y="282" width="246" height="10" rx="0" fill="#00675c" stroke="none"/>
+<text x="640" y="284" fill="white" font-size="14" font-weight="600">新增  /  struct</text>
+<text x="640" y="315" fill="#10283f" font-size="17" font-weight="700">Lease</text>
+<text x="640" y="337" fill="#36516a" font-size="15" font-weight="400">本轮子弹引用</text>
+<rect x="330" y="419" width="246" height="84" rx="7" fill="#ffffff" stroke="#c6d3e0"/>
+<rect x="330" y="419" width="246" height="28" rx="7" fill="#00675c" stroke="none"/>
+<rect x="330" y="437" width="246" height="10" rx="0" fill="#00675c" stroke="none"/>
+<text x="342" y="439" fill="white" font-size="14" font-weight="600">新增  /  class</text>
+<text x="342" y="470" fill="#10283f" font-size="17" font-weight="700">FormationWave</text>
+<text x="342" y="492" fill="#36516a" font-size="15" font-weight="400">多层弹阵</text>
+<rect x="628" y="367" width="246" height="84" rx="7" fill="#ffffff" stroke="#c6d3e0"/>
+<rect x="628" y="367" width="246" height="28" rx="7" fill="#00675c" stroke="none"/>
+<rect x="628" y="385" width="246" height="10" rx="0" fill="#00675c" stroke="none"/>
+<text x="640" y="387" fill="white" font-size="14" font-weight="600">新增  /  struct</text>
+<text x="640" y="418" fill="#10283f" font-size="17" font-weight="700">Settings</text>
+<text x="640" y="440" fill="#36516a" font-size="15" font-weight="400">弹阵参数</text>
+<rect x="926" y="367" width="246" height="84" rx="7" fill="#ffffff" stroke="#c6d3e0"/>
+<rect x="926" y="367" width="246" height="28" rx="7" fill="#00675c" stroke="none"/>
+<rect x="926" y="385" width="246" height="10" rx="0" fill="#00675c" stroke="none"/>
+<text x="938" y="387" fill="white" font-size="14" font-weight="600">新增  /  struct</text>
+<text x="938" y="418" fill="#10283f" font-size="17" font-weight="700">Layer</text>
+<text x="938" y="440" fill="#36516a" font-size="15" font-weight="400">弹阵层</text>
+<rect x="628" y="470" width="246" height="84" rx="7" fill="#ffffff" stroke="#c6d3e0"/>
+<rect x="628" y="470" width="246" height="28" rx="7" fill="#00675c" stroke="none"/>
+<rect x="628" y="488" width="246" height="10" rx="0" fill="#00675c" stroke="none"/>
+<text x="640" y="490" fill="white" font-size="14" font-weight="600">新增  /  struct</text>
+<text x="640" y="521" fill="#10283f" font-size="17" font-weight="700">Lease</text>
+<text x="640" y="543" fill="#36516a" font-size="15" font-weight="400">本轮子弹引用</text>
+<rect x="32" y="709" width="246" height="84" rx="7" fill="#ffffff" stroke="#c6d3e0"/>
+<rect x="32" y="709" width="246" height="28" rx="7" fill="#a14a13" stroke="none"/>
+<rect x="32" y="727" width="246" height="10" rx="0" fill="#a14a13" stroke="none"/>
+<text x="44" y="729" fill="white" font-size="14" font-weight="600">扩展  /  class</text>
+<text x="44" y="760" fill="#10283f" font-size="17" font-weight="700">Bullet</text>
+<text x="44" y="782" fill="#36516a" font-size="15" font-weight="400">多种弹道与对象回收</text>
+<rect x="330" y="606" width="246" height="84" rx="7" fill="#ffffff" stroke="#c6d3e0"/>
+<rect x="330" y="606" width="246" height="28" rx="7" fill="#00675c" stroke="none"/>
+<rect x="330" y="624" width="246" height="10" rx="0" fill="#00675c" stroke="none"/>
+<text x="342" y="626" fill="white" font-size="14" font-weight="600">新增  /  struct</text>
+<text x="342" y="657" fill="#10283f" font-size="17" font-weight="700">Lease</text>
+<text x="342" y="679" fill="#36516a" font-size="15" font-weight="400">本轮子弹引用</text>
+<rect x="330" y="760" width="246" height="84" rx="7" fill="#ffffff" stroke="#c6d3e0"/>
+<rect x="330" y="760" width="246" height="28" rx="7" fill="#00675c" stroke="none"/>
+<rect x="330" y="778" width="246" height="10" rx="0" fill="#00675c" stroke="none"/>
+<text x="342" y="780" fill="white" font-size="14" font-weight="600">新增  /  class</text>
+<text x="342" y="811" fill="#10283f" font-size="17" font-weight="700">DeathEffect</text>
+<text x="342" y="833" fill="#36516a" font-size="15" font-weight="400">爆炸与消散</text>
+<rect x="628" y="709" width="246" height="84" rx="7" fill="#ffffff" stroke="#c6d3e0"/>
+<rect x="628" y="709" width="246" height="28" rx="7" fill="#00675c" stroke="none"/>
+<rect x="628" y="727" width="246" height="10" rx="0" fill="#00675c" stroke="none"/>
+<text x="640" y="729" fill="white" font-size="14" font-weight="600">新增  /  class</text>
+<text x="640" y="760" fill="#10283f" font-size="17" font-weight="700">CombatPool</text>
+<text x="640" y="782" fill="#36516a" font-size="15" font-weight="400">复用战斗对象</text>
+<rect x="628" y="812" width="246" height="84" rx="7" fill="#ffffff" stroke="#c6d3e0"/>
+<rect x="628" y="812" width="246" height="28" rx="7" fill="#a14a13" stroke="none"/>
+<rect x="628" y="830" width="246" height="10" rx="0" fill="#a14a13" stroke="none"/>
+<text x="640" y="832" fill="white" font-size="14" font-weight="600">扩展  /  class</text>
+<text x="640" y="863" fill="#10283f" font-size="17" font-weight="700">SoundEffMgr</text>
+<text x="640" y="885" fill="#36516a" font-size="15" font-weight="400">战斗音效与通讯回放</text>
+<rect x="926" y="606" width="246" height="84" rx="7" fill="#ffffff" stroke="#c6d3e0"/>
+<rect x="926" y="606" width="246" height="28" rx="7" fill="#00675c" stroke="none"/>
+<rect x="926" y="624" width="246" height="10" rx="0" fill="#00675c" stroke="none"/>
+<text x="938" y="626" fill="white" font-size="14" font-weight="600">新增  /  class</text>
+<text x="938" y="657" fill="#10283f" font-size="17" font-weight="700">Enemy</text>
+<text x="938" y="679" fill="#36516a" font-size="15" font-weight="400">受击与击毁</text>
+<rect x="1224" y="606" width="246" height="84" rx="7" fill="#ffffff" stroke="#c6d3e0"/>
+<rect x="1224" y="606" width="246" height="28" rx="7" fill="#00675c" stroke="none"/>
+<rect x="1224" y="624" width="246" height="10" rx="0" fill="#00675c" stroke="none"/>
+<text x="1236" y="626" fill="white" font-size="14" font-weight="600">新增  /  class</text>
+<text x="1236" y="657" fill="#10283f" font-size="17" font-weight="700">CombatPool</text>
+<text x="1236" y="679" fill="#36516a" font-size="15" font-weight="400">复用战斗对象</text>
+<rect x="926" y="742" width="246" height="84" rx="7" fill="#ffffff" stroke="#c6d3e0"/>
+<rect x="926" y="742" width="246" height="28" rx="7" fill="#00675c" stroke="none"/>
+<rect x="926" y="760" width="246" height="10" rx="0" fill="#00675c" stroke="none"/>
+<text x="938" y="762" fill="white" font-size="14" font-weight="600">新增  /  class</text>
+<text x="938" y="793" fill="#10283f" font-size="17" font-weight="700">PlayerWeapon</text>
+<text x="938" y="815" fill="#36516a" font-size="15" font-weight="400">主副炮与集中射击</text>
+<rect x="1224" y="742" width="246" height="84" rx="7" fill="#ffffff" stroke="#c6d3e0"/>
+<rect x="1224" y="742" width="246" height="28" rx="7" fill="#00675c" stroke="none"/>
+<rect x="1224" y="760" width="246" height="10" rx="0" fill="#00675c" stroke="none"/>
+<text x="1236" y="762" fill="white" font-size="14" font-weight="600">新增  /  class</text>
+<text x="1236" y="793" fill="#10283f" font-size="17" font-weight="700">CombatPool</text>
+<text x="1236" y="815" fill="#36516a" font-size="15" font-weight="400">复用战斗对象</text>
+</svg>

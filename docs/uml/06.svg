@@ -1,0 +1,145 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1502" height="1241" viewBox="0 0 1502 1241" font-family="Segoe UI, Microsoft YaHei, PingFang SC, sans-serif"><title>06 特殊模式与战斗流程</title>
+<rect x="0" y="0" width="1502" height="1241" rx="0" fill="#f1f5fa" stroke="none"/>
+<rect x="0" y="0" width="1502" height="106" rx="0" fill="#112339" stroke="none"/>
+<text x="28" y="30" fill="#80d8c8" font-size="14" font-weight="600">UNIVERSE ADVENTURE     /     UML     +     06   OF   16</text>
+<text x="28" y="77" fill="white" font-size="30" font-weight="700">特殊模式与战斗流程</text>
+<rect x="1132" y="30" width="106" height="40" rx="6" fill="#285795" stroke="none"/>
+<text x="1148" y="56" fill="white" font-size="17" font-weight="600">教程基础</text>
+<rect x="1247" y="30" width="106" height="40" rx="6" fill="#a14a13" stroke="none"/>
+<text x="1263" y="56" fill="white" font-size="17" font-weight="600">教程扩展</text>
+<rect x="1362" y="30" width="106" height="40" rx="6" fill="#00675c" stroke="none"/>
+<text x="1378" y="56" fill="white" font-size="17" font-weight="600">项目新增</text>
+<text x="29" y="137" fill="#334762" font-size="17" font-weight="400">关卡表描述步骤顺序。遭遇流程衔接对话、编队战、首领战与结算。</text>
+<path d="M278 461 H302 V203 H330" fill="none" stroke="#516680" stroke-width="1.7" />
+<circle cx="286" cy="461" r="6" fill="#f1f5fa" stroke="#516680" stroke-width="1.5"/><path d="M281 461h10 M286 456v10" stroke="#516680" stroke-width="1.5"/>
+<path d="M278 461 H302 V306 H330" fill="none" stroke="#516680" stroke-width="1.7" stroke-dasharray="5 4"/>
+<path d="M321 301l8 5 -8 5" fill="none" stroke="#516680" stroke-width="2"/>
+<path d="M576 306 H600 V306 H628" fill="none" stroke="#516680" stroke-width="1.7" stroke-dasharray="5 4"/>
+<path d="M619 301l8 5 -8 5" fill="none" stroke="#516680" stroke-width="2"/>
+<path d="M278 461 H302 V409 H330" fill="none" stroke="#516680" stroke-width="1.7" stroke-dasharray="5 4"/>
+<path d="M321 404l8 5 -8 5" fill="none" stroke="#516680" stroke-width="2"/>
+<path d="M278 461 H302 V512 H330" fill="none" stroke="#516680" stroke-width="1.7" stroke-dasharray="5 4"/>
+<path d="M321 507l8 5 -8 5" fill="none" stroke="#516680" stroke-width="2"/>
+<path d="M576 512 H600 V512 H628" fill="none" stroke="#516680" stroke-width="1.7" />
+<circle cx="584" cy="512" r="6" fill="#f1f5fa" stroke="#516680" stroke-width="1.5"/><path d="M579 512h10 M584 507v10" stroke="#516680" stroke-width="1.5"/>
+<path d="M278 461 H302 V615 H330" fill="none" stroke="#516680" stroke-width="1.7" stroke-dasharray="5 4"/>
+<path d="M321 610l8 5 -8 5" fill="none" stroke="#516680" stroke-width="2"/>
+<path d="M576 615 H600 V615 H628" fill="none" stroke="#516680" stroke-width="1.7" stroke-dasharray="5 4"/>
+<path d="M619 610l8 5 -8 5" fill="none" stroke="#516680" stroke-width="2"/>
+<path d="M278 461 H302 V718 H330" fill="none" stroke="#516680" stroke-width="1.7" stroke-dasharray="5 4"/>
+<path d="M321 713l8 5 -8 5" fill="none" stroke="#516680" stroke-width="2"/>
+<path d="M576 718 H600 V718 H628" fill="none" stroke="#516680" stroke-width="1.7" stroke-dasharray="5 4"/>
+<path d="M619 713l8 5 -8 5" fill="none" stroke="#516680" stroke-width="2"/>
+<path d="M874 718 H898 V718 H926" fill="none" stroke="#516680" stroke-width="1.7" stroke-dasharray="5 4"/>
+<path d="M917 713l8 5 -8 5" fill="none" stroke="#516680" stroke-width="2"/>
+<path d="M289 1008 H302 V854 H330" fill="none" stroke="#516680" stroke-width="1.7" />
+<path d="M278 1008 l11 -6 v12 Z" fill="white" stroke="#516680" stroke-width="1.6"/>
+<path d="M289 1008 H302 V957 H330" fill="none" stroke="#516680" stroke-width="1.7" />
+<path d="M278 1008 l11 -6 v12 Z" fill="white" stroke="#516680" stroke-width="1.6"/>
+<path d="M289 1008 H302 V1060 H330" fill="none" stroke="#516680" stroke-width="1.7" />
+<path d="M278 1008 l11 -6 v12 Z" fill="white" stroke="#516680" stroke-width="1.6"/>
+<path d="M289 1008 H302 V1163 H330" fill="none" stroke="#516680" stroke-width="1.7" />
+<path d="M278 1008 l11 -6 v12 Z" fill="white" stroke="#516680" stroke-width="1.6"/>
+<rect x="32" y="419" width="246" height="84" rx="7" fill="#ffffff" stroke="#c6d3e0"/>
+<rect x="32" y="419" width="246" height="28" rx="7" fill="#00675c" stroke="none"/>
+<rect x="32" y="437" width="246" height="10" rx="0" fill="#00675c" stroke="none"/>
+<text x="44" y="439" fill="white" font-size="14" font-weight="600">新增  /  class</text>
+<text x="44" y="470" fill="#10283f" font-size="17" font-weight="700">BossEncounterFlow</text>
+<text x="44" y="492" fill="#36516a" font-size="15" font-weight="400">衔接战斗与演出</text>
+<rect x="330" y="161" width="246" height="84" rx="7" fill="#ffffff" stroke="#c6d3e0"/>
+<rect x="330" y="161" width="246" height="28" rx="7" fill="#00675c" stroke="none"/>
+<rect x="330" y="179" width="246" height="10" rx="0" fill="#00675c" stroke="none"/>
+<text x="342" y="181" fill="white" font-size="14" font-weight="600">新增  /  enum</text>
+<text x="342" y="212" fill="#10283f" font-size="17" font-weight="700">Phase</text>
+<text x="342" y="234" fill="#36516a" font-size="15" font-weight="400">遭遇阶段</text>
+<rect x="330" y="264" width="246" height="84" rx="7" fill="#ffffff" stroke="#c6d3e0"/>
+<rect x="330" y="264" width="246" height="28" rx="7" fill="#00675c" stroke="none"/>
+<rect x="330" y="282" width="246" height="10" rx="0" fill="#00675c" stroke="none"/>
+<text x="342" y="284" fill="white" font-size="14" font-weight="600">新增  /  class</text>
+<text x="342" y="315" fill="#10283f" font-size="17" font-weight="700">BattleEventController</text>
+<text x="342" y="337" fill="#36516a" font-size="15" font-weight="400">处理战中事件</text>
+<rect x="628" y="264" width="246" height="84" rx="7" fill="#ffffff" stroke="#c6d3e0"/>
+<rect x="628" y="264" width="246" height="28" rx="7" fill="#00675c" stroke="none"/>
+<rect x="628" y="282" width="246" height="10" rx="0" fill="#00675c" stroke="none"/>
+<text x="640" y="284" fill="white" font-size="14" font-weight="600">新增  /  class</text>
+<text x="640" y="315" fill="#10283f" font-size="17" font-weight="700">BattleRunData</text>
+<text x="640" y="337" fill="#36516a" font-size="15" font-weight="400">本局事件记录</text>
+<rect x="330" y="367" width="246" height="84" rx="7" fill="#ffffff" stroke="#c6d3e0"/>
+<rect x="330" y="367" width="246" height="28" rx="7" fill="#00675c" stroke="none"/>
+<rect x="330" y="385" width="246" height="10" rx="0" fill="#00675c" stroke="none"/>
+<text x="342" y="387" fill="white" font-size="14" font-weight="600">新增  /  class</text>
+<text x="342" y="418" fill="#10283f" font-size="15" font-weight="700">DialogueSequencePlayer</text>
+<text x="342" y="440" fill="#36516a" font-size="15" font-weight="400">调度演出与阅读</text>
+<rect x="330" y="470" width="246" height="84" rx="7" fill="#ffffff" stroke="#c6d3e0"/>
+<rect x="330" y="470" width="246" height="28" rx="7" fill="#00675c" stroke="none"/>
+<rect x="330" y="488" width="246" height="10" rx="0" fill="#00675c" stroke="none"/>
+<text x="342" y="490" fill="white" font-size="14" font-weight="600">新增  /  class</text>
+<text x="342" y="521" fill="#10283f" font-size="17" font-weight="700">EnemyWaveController</text>
+<text x="342" y="543" fill="#36516a" font-size="15" font-weight="400">生成编队与判定结束</text>
+<rect x="628" y="470" width="246" height="84" rx="7" fill="#ffffff" stroke="#c6d3e0"/>
+<rect x="628" y="470" width="246" height="28" rx="7" fill="#00675c" stroke="none"/>
+<rect x="628" y="488" width="246" height="10" rx="0" fill="#00675c" stroke="none"/>
+<text x="640" y="490" fill="white" font-size="14" font-weight="600">新增  /  enum</text>
+<text x="640" y="521" fill="#10283f" font-size="17" font-weight="700">Outcome</text>
+<text x="640" y="543" fill="#36516a" font-size="15" font-weight="400">波次结果</text>
+<rect x="330" y="573" width="246" height="84" rx="7" fill="#ffffff" stroke="#c6d3e0"/>
+<rect x="330" y="573" width="246" height="28" rx="7" fill="#00675c" stroke="none"/>
+<rect x="330" y="591" width="246" height="10" rx="0" fill="#00675c" stroke="none"/>
+<text x="342" y="593" fill="white" font-size="14" font-weight="600">新增  /  class</text>
+<text x="342" y="624" fill="#10283f" font-size="17" font-weight="700">BossBattleController</text>
+<text x="342" y="646" fill="#36516a" font-size="15" font-weight="400">管理首领战阵容</text>
+<rect x="628" y="573" width="246" height="84" rx="7" fill="#ffffff" stroke="#c6d3e0"/>
+<rect x="628" y="573" width="246" height="28" rx="7" fill="#00675c" stroke="none"/>
+<rect x="628" y="591" width="246" height="10" rx="0" fill="#00675c" stroke="none"/>
+<text x="640" y="593" fill="white" font-size="14" font-weight="600">新增  /  class</text>
+<text x="640" y="624" fill="#10283f" font-size="17" font-weight="700">BossSlot</text>
+<text x="640" y="646" fill="#36516a" font-size="15" font-weight="400">阵容站位</text>
+<rect x="330" y="676" width="246" height="84" rx="7" fill="#ffffff" stroke="#c6d3e0"/>
+<rect x="330" y="676" width="246" height="28" rx="7" fill="#00675c" stroke="none"/>
+<rect x="330" y="694" width="246" height="10" rx="0" fill="#00675c" stroke="none"/>
+<text x="342" y="696" fill="white" font-size="14" font-weight="600">新增  /  class</text>
+<text x="342" y="727" fill="#10283f" font-size="17" font-weight="700">StageFlowController</text>
+<text x="342" y="749" fill="#36516a" font-size="15" font-weight="400">读取下一步</text>
+<rect x="628" y="676" width="246" height="84" rx="7" fill="#ffffff" stroke="#c6d3e0"/>
+<rect x="628" y="676" width="246" height="28" rx="7" fill="#00675c" stroke="none"/>
+<rect x="628" y="694" width="246" height="10" rx="0" fill="#00675c" stroke="none"/>
+<text x="640" y="696" fill="white" font-size="14" font-weight="600">新增  /  class</text>
+<text x="640" y="727" fill="#10283f" font-size="17" font-weight="700">StageFlow</text>
+<text x="640" y="749" fill="#36516a" font-size="15" font-weight="400">关卡流程表</text>
+<rect x="926" y="676" width="246" height="84" rx="7" fill="#ffffff" stroke="#c6d3e0"/>
+<rect x="926" y="676" width="246" height="28" rx="7" fill="#00675c" stroke="none"/>
+<rect x="926" y="694" width="246" height="10" rx="0" fill="#00675c" stroke="none"/>
+<text x="938" y="696" fill="white" font-size="14" font-weight="600">新增  /  class</text>
+<text x="938" y="727" fill="#10283f" font-size="17" font-weight="700">StageStep</text>
+<text x="938" y="749" fill="#36516a" font-size="15" font-weight="400">关卡步骤基类</text>
+<rect x="32" y="966" width="246" height="84" rx="7" fill="#ffffff" stroke="#c6d3e0"/>
+<rect x="32" y="966" width="246" height="28" rx="7" fill="#00675c" stroke="none"/>
+<rect x="32" y="984" width="246" height="10" rx="0" fill="#00675c" stroke="none"/>
+<text x="44" y="986" fill="white" font-size="14" font-weight="600">新增  /  class</text>
+<text x="44" y="1017" fill="#10283f" font-size="17" font-weight="700">StageStep</text>
+<text x="44" y="1039" fill="#36516a" font-size="15" font-weight="400">关卡步骤基类</text>
+<rect x="330" y="812" width="246" height="84" rx="7" fill="#ffffff" stroke="#c6d3e0"/>
+<rect x="330" y="812" width="246" height="28" rx="7" fill="#00675c" stroke="none"/>
+<rect x="330" y="830" width="246" height="10" rx="0" fill="#00675c" stroke="none"/>
+<text x="342" y="832" fill="white" font-size="14" font-weight="600">新增  /  class</text>
+<text x="342" y="863" fill="#10283f" font-size="17" font-weight="700">StoryStep</text>
+<text x="342" y="885" fill="#36516a" font-size="15" font-weight="400">剧情步骤</text>
+<rect x="330" y="915" width="246" height="84" rx="7" fill="#ffffff" stroke="#c6d3e0"/>
+<rect x="330" y="915" width="246" height="28" rx="7" fill="#00675c" stroke="none"/>
+<rect x="330" y="933" width="246" height="10" rx="0" fill="#00675c" stroke="none"/>
+<text x="342" y="935" fill="white" font-size="14" font-weight="600">新增  /  class</text>
+<text x="342" y="966" fill="#10283f" font-size="17" font-weight="700">WaveStep</text>
+<text x="342" y="988" fill="#36516a" font-size="15" font-weight="400">编队战步骤</text>
+<rect x="330" y="1018" width="246" height="84" rx="7" fill="#ffffff" stroke="#c6d3e0"/>
+<rect x="330" y="1018" width="246" height="28" rx="7" fill="#00675c" stroke="none"/>
+<rect x="330" y="1036" width="246" height="10" rx="0" fill="#00675c" stroke="none"/>
+<text x="342" y="1038" fill="white" font-size="14" font-weight="600">新增  /  class</text>
+<text x="342" y="1069" fill="#10283f" font-size="17" font-weight="700">BossStep</text>
+<text x="342" y="1091" fill="#36516a" font-size="15" font-weight="400">首领战步骤</text>
+<rect x="330" y="1121" width="246" height="84" rx="7" fill="#ffffff" stroke="#c6d3e0"/>
+<rect x="330" y="1121" width="246" height="28" rx="7" fill="#00675c" stroke="none"/>
+<rect x="330" y="1139" width="246" height="10" rx="0" fill="#00675c" stroke="none"/>
+<text x="342" y="1141" fill="white" font-size="14" font-weight="600">新增  /  class</text>
+<text x="342" y="1172" fill="#10283f" font-size="17" font-weight="700">ResultStep</text>
+<text x="342" y="1194" fill="#36516a" font-size="15" font-weight="400">结算步骤</text>
+</svg>
