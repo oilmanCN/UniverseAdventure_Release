@@ -8,25 +8,15 @@
 
 ## 简体中文
 
-新基地报到第一天，舰载系统连你的个人档案都没同步好，就催你去训练场交成绩。等到无线电里传来第一道出击命令，你得同时盯住两样东西。一样是迎面飞来的弹幕，另一样是舰载系统给出的翻译。
+新基地报到第一天，舰载系统连你的个人档案都没同步好，就催你去训练场交成绩。等到无线电里传来第一道出击命令，除了躲开迎面飞来的弹幕，你还得留个心眼，看看舰载系统到底翻译出了什么。
 
-这是 oilmanCN 从付费 Unity 飞机大战教程逐步扩展的**非官方、非商业同人练习作品**，包含《东方 Project》二次创作及对《明日方舟》等作品的致敬。与原作权利方没有隶属关系，未获官方背书。
+《Universe Adventure》从一堂 Unity 飞机大战课起飞，沿途遇见了《东方 Project》的弹幕和《明日方舟》的故事。这是一款非商业同人练习作品。
 
 ### 启动
 
-1. 使用 GitHub Desktop 克隆本仓库，或按下方命令用 Git LFS 拉取完整文件。部分资源较大，下载源码 ZIP 可能只拿到指针文件。
-2. 保持目录结构不变，运行 **`Universe Adventure.exe`**。请保留同级的 `Universe Adventure_Data`、`MonoBleedingEdge` 和 DLL 文件。无需安装 Unity。
-3. 新档先设置音量、分辨率和窗口模式，点设置面板右上角的 **×** 保存并进入序章。按游戏内提示完成训练和选机。
-
-在已安装 Git 和 [Git LFS](https://git-lfs.com/) 的电脑上，用普通权限打开 PowerShell，切换到准备存放游戏的目录后运行以下命令。访问受限时需先登录有权限的 GitHub 账号。
-
-```powershell
-git lfs install
-git clone https://github.com/oilmanCN/UniverseAdventure_Release.git
-Set-Location UniverseAdventure_Release
-git lfs pull
-& ".\Universe Adventure.exe"
-```
+1. 在 [Releases](https://github.com/oilmanCN/UniverseAdventure_Release/releases/latest) 下载 **Universe-Adventure-Win64.zip**，解压整个文件夹。
+2. 打开解压后的文件夹，双击 **Universe Adventure.exe**。
+3. 首次启动时调好音量、分辨率和窗口模式，点右上角的 **×** 进入序章。
 
 ### 飞行手册
 
@@ -60,19 +50,19 @@ git lfs pull
 | 岗位 | 当班成员 | 工作记录 |
 | --- | --- | --- |
 | 项目立项 | oilmanCN | 跟着教程做飞机大战，后来决定让这架飞机多飞一程。 |
-| 程序与玩法设计 | 原教程、oilmanCN | 教程搭起最早的训练场。oilmanCN 负责部分架构与实现、玩法取舍和上机试飞。 |
+| 程序与玩法设计 | 原教程、oilmanCN | 教程架起八座炮台，oilmanCN 接着搭系统、写玩法，最后亲自飞进去挨打。 |
 | 技术示范 | 龙娘（ChatGPT / Codex） | 遇到还没学过的部分，先写一版能跑的示范，再陪机师拆开来看。顺带负责回答「这行为什么要这么写」。 |
-| 架构参谋 | 大肥鱼（DeepSeek） | 参与部分架构设计，负责把零件之间的关系讲明白。 |
+| 架构参谋 | 大肥鱼（DeepSeek） | 一起设计程序架构，讲解各个零件怎么配合。 |
 | 文案策划 | oilmanCN、哈基米（Gemini） | oilmanCN 写剧本大纲、做整体设计。哈基米发动鬼脑，往提案箱里塞鬼点子。 |
 | 审阅校对 | 龙娘（ChatGPT）、大小姐（Claude） | 复核对白和前后逻辑，顺便检查舰载系统到底是在翻译，还是在自由发挥。 |
 
-这些是作者给 AI 助手起的同人昵称。选用哪些建议、怎样实现以及最终发布的内容，都由 oilmanCN 决定。美术、音乐、教程与第三方素材另见[素材署名](CREDITS.md)。
+> 地勤组再次确认，舰载翻译的异常表现已原样保留。
 
-### 发布范围
+### 关于这个版本
 
-仅提供 Windows 可运行版本、必要运行文件和说明。部分脚本从付费教程逐步改写，**不公开 Unity 工程、C# 源文件或教程资料**。运行时包含编译后的程序集和 XML 数据。游戏仅供个人非商业试玩，请勿将本作或其中素材用于商业内容。独立许可的第三方素材按原条款处理，详见 [LICENSE](LICENSE)。
+这里收录 Windows x64 游戏成品和 16 张工程类图。部分脚本沿用付费教程的实现，因此以编译好的游戏形式分享。素材来源和非商业使用约定见[署名表](CREDITS.md)与[使用条款](LICENSE)。
 
-如有署名疏漏、错误或涉嫌侵权的内容，请[联系作者 oilmanCN](https://github.com/oilmanCN/UniverseAdventure_Release/issues)，方便我核实、更正或移除相关内容。
+如有署名遗漏或侵权问题，欢迎通过 [Issues](https://github.com/oilmanCN/UniverseAdventure_Release/issues) 联系我。
 
 <a id="en"></a>
 
@@ -80,9 +70,9 @@ git lfs pull
 
 You have just transferred to a new base. The ship computer still hasn't synced your profile. Put a score on the training board, keep an ear on the radio, and watch that translation line.
 
-Universe Adventure is a **non-commercial, unofficial fan game** by oilmanCN, developed as a Unity learning project. It includes Touhou Project fan work and references to Arknights and other works. The original rights holders are not affiliated with this project and have not endorsed it.
+What began as a Unity flight tutorial grew into a **non-commercial fan game** featuring Touhou Project characters and nods to Arknights.
 
-**Run on Windows x64.** Clone with GitHub Desktop or use the PowerShell commands above with Git LFS installed. Keep the full folder together and run `Universe Adventure.exe`. Close the initial settings with **×** to begin. The game includes Chinese text and multilingual dialogue.
+**Run on Windows x64.** Download **Universe-Adventure-Win64.zip** from [Releases](https://github.com/oilmanCN/UniverseAdventure_Release/releases/latest) and extract it. Open the extracted folder and run `Universe Adventure.exe`. Close the initial settings with **×** to begin. The game includes Chinese text and multilingual dialogue.
 
 | Input | Action |
 | --- | --- |
@@ -97,9 +87,9 @@ Survive eight training turrets, then choose one of five aircraft for formation b
 
 **Engineering.** XML separates progression from weapon and wave tuning. Menu and battle controllers share a dialogue player. Pooled enemies have spawn versions so a missile cannot follow a recycled instance. A fixed combat viewport keeps movement and aiming consistent across aspect ratios.
 
-**Crew credits.** oilmanCN expanded a paid Unity tutorial, designed the game and outlined the story. Dragon Girl (ChatGPT / Codex) demonstrated unfamiliar programming techniques. Big Fish (DeepSeek) helped explain and plan parts of the architecture. Hachimi the Cat (Gemini) pitched story ideas. Dragon Girl and Lady Claude reviewed the writing. These are playful nicknames for AI assistants. The developer made the final calls.
+**Crew credits.** oilmanCN took a training flight, designed a game around it and wrote the story outline. Dragon Girl (ChatGPT / Codex) demonstrated unfamiliar programming techniques. Big Fish (DeepSeek) helped explain and plan parts of the architecture. Hachimi the Cat (Gemini) pitched story ideas. Dragon Girl and Lady Claude reviewed the writing. The onboard translator is still under investigation.
 
-**Binary distribution only.** Parts of the code were developed from a paid tutorial. The Unity project, C# source and tutorial materials are not distributed. Personal, non-commercial play only. See [terms](LICENSE) and [asset credits](CREDITS.md).
+**About this release.** The Windows build comes with 16 class diagrams. Parts of the game grew out of a paid Unity course, so the project is shared in compiled form. See [asset credits](CREDITS.md) and [terms](LICENSE).
 
 <a id="uml"></a>
 
@@ -107,7 +97,7 @@ Survive eight training turrets, then choose one of five aircraft for formation b
 
 [按顺序浏览全部 16 张图](docs/uml/README.md) · 点击下表里的标题可单独放大。
 
-覆盖项目运行与编辑器目录中 87 个脚本声明的 **149 个类、17 个枚举和 4 个结构体**。不展开 Unity、NGUI 或外部特效包。蓝色表示教程基础，橙色表示在教程职责上扩展，绿色表示项目新增。颜色按设计沿革划分，不代表源码逐行归属。
+这 16 张图把运行和编辑器目录中的 87 个脚本按功能分组，共有 **149 个类、17 个枚举和 4 个结构体**。蓝色表示教程基础，橙色表示在教程基础上扩展，绿色表示项目新增。
 
 | 模块 | 阅读提示 |
 | --- | --- |
@@ -125,8 +115,8 @@ Survive eight training turrets, then choose one of five aircraft for formation b
 | [12　编队弹、命中与回收](docs/uml/12.svg) | 先形成弹阵，再释放。弹药和爆炸特效在不同时间归还对象池。 |
 | [13　音乐、音效与设置](docs/uml/13.svg) | 音乐负责切换和恢复曲目，音效负责播放与回放。两者共享玩家设置。 |
 | [14　视口、边界与鼠标](docs/uml/14.svg) | 战斗范围和装饰区域分别处理。准星跟随可消弹状态更新。 |
-| [15　数据服务与通用工具](docs/uml/15.svg) | 数据管理器连接配置与进度。独立工具卡片只列用途，省略分散的调用关系。 |
-| [16　编辑器工具](docs/uml/16.svg) | 开发工具只标注各自用途。玩家无需使用这些工具。 |
+| [15　数据服务与通用工具](docs/uml/15.svg) | 数据管理器连接配置与进度。工具卡片介绍各个模块共用的功能。 |
+| [16　编辑器工具](docs/uml/16.svg) | 从这里了解开发期间使用的调试和测试工具。 |
 
 ### 阅读示例 · 从菜单走到选机
 

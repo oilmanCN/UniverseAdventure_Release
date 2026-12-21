@@ -2,18 +2,18 @@
 
 [返回项目介绍与目录](../../README.md#uml)
 
-每张卡片列出类型名和一项主要职责。图中只画主要关系。重复出现的卡片指同一个类型，方便跨图阅读。
+从感兴趣的模块开始，先看卡片里的类型名和职责，再顺着箭头找它的协作对象。同名卡片可以串起不同模块。
 
 | 标记 | 含义 |
 | --- | --- |
-| 蓝色 · 基础 | 原教程或配套工具的基础职责，可能有维护性调整 |
-| 橙色 · 扩展 | 在教程职责上增加了新的用途，卡片内简述当前职责 |
+| 蓝色 · 基础 | 沿用教程或配套工具的功能 |
+| 橙色 · 扩展 | 从教程延伸出的功能 |
 | 绿色 · 新增 | 项目后续增加的系统和配套数据 |
 | 虚线箭头 | 使用、读取或引用，箭头指向被使用的类型 |
 | 实线空心三角 | 继承，三角指向基类 |
 | 实线圈加号 | 嵌套类型，圈加号一端是外层类型 |
 
-范围包括 Assets/Scripts 和 Assets/Editor。依据早期设计图、脚本沿革和当前职责归类。部分早期类已更名，图中统一采用现名。未附源码、私有成员、关卡数值或剧情内容。
+想跟着一次出击看完整流程，可以从第 01 图的选机界面跳到第 06 图的战斗流程，再看第 08 图的机体与武器。
 
 Blue marks tutorial foundations, amber marks extensions and teal marks new project types. Dashed arrows point to dependencies, triangles point to base classes, and circled plus signs mark enclosing types.
 

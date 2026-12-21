@@ -121,7 +121,7 @@
       <Main lang="CH">(怎么又喊少尉了……算了，懒得纠正)</Main>
     </Line>
     <Line id="r0032" actor="pilot" displayName="飞行员">
-      <Main lang="CH">收到。这地方我头一次来，但是飞船我开过十年，安抚新兵那套可以省了，按你们基地的习惯来就好。</Main>
+      <Main lang="CH">收到，这地方我头一次来，但是飞船我开过十年，安抚新兵那套可以省了，按你们基地的习惯来就好。</Main>
     </Line>
     <Line id="r0033" actor="training" displayName="???">
       <Main lang="CH">正在核实身份……验证成功。已记录：偏好简短。我是随身终端附属的训练系统程序，之后您的数据将会记录在我们的数据库中。</Main>
@@ -145,7 +145,7 @@
       <Main lang="CH">已修正：“诚实”可能含有反语，置信度降低。</Main>
     </Line>
     <Line id="r0041" actor="pilot" displayName="飞行员">
-      <Main lang="CH">(下意识就说出去了，差点忘记这个地方没有同步个性化档案……)</Main>
+      <Main lang="CH">(下意识就说出去了，差点忘记这个地方没有同步个性化档案，那我还是别给它取名叫贾维斯算了……)</Main>
     </Line>
     <Line id="r0042" actor="pilot" displayName="飞行员">
       <Main lang="CH">呃，我在非紧急时刻喜欢跟你们开点玩笑来缓和气氛，不要全部当真，也别什么都往日志里写。我的基地上级没有安排好档案同步，恐怕你找不到我的个性化档案记忆吧。</Main>
@@ -157,7 +157,7 @@
       <Main lang="CH">顺便播报一条来自本基地上级的补充说明：由于近期人员调动频繁，上批新兵的训练数据不太好看，长官默许在训练场中启用力场辅助消弹。</Main>
     </Line>
     <Line id="r0045" actor="training" displayName="训练系统">
-      <Main lang="CH">方法很简单，在您的作战屏幕上[b][FF6868]左键点中来弹，[-][/b]即可消除。消弹采用地面的设施进行，这是本基地的新型实验内容，您属于部分可知情范围，切勿外传，否则可能受到军事处分。</Main>
+      <Main lang="CH">方法很简单，在您的作战屏幕上[b][FF6868]左键点中来弹，[-][/b]即可消除。消弹采用地面的设施进行，这是本基地的新型实验内容，您的身份属于部分可知情范围，切勿外传，否则可能受到军事处分。</Main>
     </Line>
     <Line id="r0046" actor="pilot" displayName="飞行员">
       <Main lang="CH">(早就听说这个基地有一些新鲜的技术，有点意思)</Main>
@@ -184,7 +184,7 @@
       <Main lang="CH">这是刚才那种“反语”吗？</Main>
     </Line>
     <Line id="r0055" actor="pilot" displayName="飞行员">
-      <Main lang="CH">这次是真问。</Main>
+      <Main lang="CH">你可以理解为这是真的问题。</Main>
     </Line>
     <Line id="r0056" actor="training" displayName="训练系统">
       <Main lang="CH">炮台不会等待。用您的作战辅助系统输入 WASD 移动，第一波马上开始。</Main>
@@ -206,14 +206,14 @@
       <Main lang="CH">名单上会写谁用了系统辅助消弹吗？</Main>
     </Line>
     <Line id="r0065" actor="training" displayName="训练系统">
-      <Main lang="CH">不会，表彰栏的版面没有事故报告宽。</Main>
+      <Main lang="CH">不会，表彰栏的版面没有平时的事故报告宽。</Main>
     </Line>
   </Scene>
   <Scene id="RankBriefing" bgm="Menu">
     <!-- 沿用主菜单星云，显示训练榜，翻页层仅压暗榜单，读完后原位浏览。 -->
     <Background overlay="true"/>
     <Narration id="r0066">
-      <Main lang="CH">飞行员好奇着打开了排名系统</Main>
+      <Main lang="CH">飞行员好奇地打开了排名系统</Main>
     </Narration>
     <Line id="r0067" actor="pilot" displayName="飞行员">
       <Main lang="CH">(好家伙，这一列原来叫分数)</Main>
@@ -274,13 +274,13 @@
       <Main lang="CH">顺便告诉我你们这里哪架DPS最高。</Main>
     </Line>
     <Line id="r0088" actor="system" displayName="舰载系统">
-      <Main lang="CH">收到。一号机：机头左中右三门主炮，外侧两具火箭架稍靠后。备注：“最均衡的机体，适合不想思考快速出击的飞行员”</Main>
+      <Main lang="CH">收到，一号机：机头左中右三门主炮，外侧两具火箭架稍靠后。备注：“最均衡的机体，适合不想思考快速出击的飞行员”</Main>
     </Line>
   </Scene>
   <Scene id="SortieAircraftSelection2" bgm="Menu">
     <Background overlay="true"/>
     <Line id="r0089" actor="system" displayName="舰载系统">
-      <Main lang="CH">二号机：双主炮分列机头，正中留空，两具火箭从外侧收拢。备注：“鼻尖是空的，不要用来做手术刀战术”</Main>
+      <Main lang="CH">二号机：双主炮分列机头，正中留空，两具火箭从外侧收拢。备注：“鼻尖是空的，就算挂了旗子也不能用来做手术刀战术”</Main>
     </Line>
   </Scene>
   <Scene id="SortieAircraftSelection3" bgm="Menu">
@@ -466,7 +466,7 @@
       <Main lang="CH">舷窗外突然飞过一群黑漆漆的、带着尾焰的柱状推进器</Main>
     </Narration>
     <Line id="r0028" actor="pilot" displayName="飞行员">
-      <Main lang="CH">What the f**k，这些人真的在呼叫增援？别把空投舱砸我机翼上！</Main>
+      <Main lang="CH">What the f**k，这些人在呼叫增援？别把空投舱砸我机翼上！</Main>
     </Line>
     <Narration id="r0029">
       <Main lang="CH">话音未落，又一道干脆利落的陌生女声切了进来</Main>
@@ -474,19 +474,19 @@
     <Sound resource="StoryAudio/PelikaVoice" volume="1" duck="0.3" attack="0.15" release="0.8"/>
     <Line id="r0030" actor="radio" displayName="???">
       <Main lang="CH">帝江号，清空区域！</Main>
-      <Sub lang="CH" label="舰载译文"/>
+      <Sub lang="CH" label="舰载译文">???</Sub>
     </Line>
     <Line id="r0031" actor="pilot" displayName="飞行员">
-      <Main lang="CH">帝江号……哪个舰队的？怎么直接让人把区域清空，这片星域到底在打什么神仙仗？</Main>
+      <Main lang="CH">帝江号又是哪个舰队的？怎么直接让人把区域清空，这片星域到底在打什么神仙仗？</Main>
     </Line>
     <Line id="r0032" actor="system" displayName="舰载系统">
-      <Main lang="CH">联军名册无此舰名。资料库里检索到前文明远古神怪志条目：古老神兽，没有面孔，状如黄色布袋，六足四翼，擅长歌舞。</Main>
+      <Main lang="CH">联军名册无此舰名。资料库里检索到符合您过去种族身份的前文明远古神怪志条目：古老神兽，没有面孔，状如黄色布袋，六足四翼，擅长歌舞。</Main>
     </Line>
     <Line id="r0033" actor="pilot" displayName="飞行员">
       <Main lang="CH">所以一个长得像黄布袋的神话生物，刚对这片星区下达了轨道轰炸？</Main>
     </Line>
     <Line id="r0034" actor="system" displayName="舰载系统">
-      <Main lang="CH">或者只是某个喜欢给重武器起神兽名字的友军战区，建议不要靠近他们的作战区域。</Main>
+      <Main lang="CH">或者只是某个喜欢给重武器起神兽名字的友军战区，建议不要靠近他们的作战区域，以免像刚才一样被不明飞行舱砸到。</Main>
     </Line>
     <Narration id="r0035">
       <Main lang="CH">静电又跳，一段欢快的剥皮声和咀嚼声挤了进来</Main>
@@ -511,7 +511,7 @@
       <Sub lang="CH" label="舰载译文">不要回答！不要回答！！不要回答！！！</Sub>
     </Line>
     <Line id="r0041" actor="pilot" displayName="飞行员">
-      <Main lang="CH">(这又是闹哪一出……之前长途跃迁无聊时翻过一本旧的黑暗科幻小说，怎么说话的方式都如此相似？)</Main>
+      <Main lang="CH">(这又是闹哪一出……之前长途跃迁无聊时看过旧时代的黑暗科幻作品，怎么说话的方式都如此相似？)</Main>
     </Line>
     <Line id="r0042" actor="pilot" displayName="飞行员">
       <Main lang="EN">Hello? Anyone here?</Main>
@@ -524,13 +524,13 @@
       <Main lang="CH">远处响起一段近似歌声的载波，一颗亮星在光谱图上悄然熄灭</Main>
     </Narration>
     <Line id="r0045" actor="pilot" displayName="飞行员">
-      <Main lang="CH">把麦克风静音！接下来要是有谁扔一张小纸条，也别接。</Main>
+      <Main lang="CH">把麦克风静音，然后赶紧离开这里！接下来要是有谁扔一张小纸条就绕着走！</Main>
     </Line>
     <Narration id="r0046">
       <Main lang="CH">……</Main>
     </Narration>
     <Narration id="r0047">
-      <Main lang="CH">在各种奇怪的通讯中又航行了一段时间，飞行员终于在前面见到了形似基地的驻扎点，远处还有大批侦察机巡逻</Main>
+      <Main lang="CH">离开奇怪的星区后，又经过了一段时间，飞行员终于在前面见到了形似基地的驻扎点，远处还有大批侦察机巡逻</Main>
     </Narration>
     <Line id="r0048" actor="system" displayName="舰载系统">
       <Main lang="CH">收到矿务巡防制式应答。识别码原则上正确——但星图上没有这座殖民地。</Main>
@@ -545,13 +545,13 @@
       <Main lang="CH">打开识别灯，也许能问问他们情况。</Main>
     </Line>
     <Line id="r0052" actor="system" displayName="舰载系统">
-      <Main lang="CH">收到。已打开。</Main>
+      <Main lang="CH">收到，已打开。</Main>
     </Line>
     <Narration id="r0053">
-      <Main lang="CH">识别灯刚亮起，一串曳光弹迎面劈来</Main>
+      <Main lang="CH">识别灯刚亮起，一串曳光弹便迎面劈来</Main>
     </Narration>
     <Line id="r0054" actor="pilot" displayName="飞行员">
-      <Main lang="CH">这帮家伙疯了吗？看都不看就开打？</Main>
+      <Main lang="CH">这帮家伙疯了吗，看都不看就开打？</Main>
     </Line>
     <Line id="r0055" actor="system" displayName="舰载系统">
       <Main lang="CH">古战场定律第一条，识别灯不保证对方愿意读。</Main>
@@ -571,19 +571,19 @@
       <Main lang="CH">通过作战输入设备的WASD移动，您的机炮将会自动开火。不用担心子弹存量，本基地军械库后勤充足，上级之前还示意清掉一些库存。</Main>
     </Line>
     <Line id="t0212" actor="pilot" displayName="飞行员">
-      <Main lang="CH">(这家基地倒是不像上家一样精打细算，看来之前在上家接受的严苛的精准开火训练在这用不上了)</Main>
+      <Main lang="CH">(这家基地倒是不像上家一样精打细算，看来在上家接受的严苛的精准开火训练在这用不上了)</Main>
     </Line>
     <Line id="t0213" actor="system" displayName="舰载系统">
-      <Main lang="CH">按住作战设备的Shift进入低速模式。机体将减速，展开流形力场，将体积收缩至机体核心附近的圆环区域，您会在作战指示器上看到大致范围。</Main>
+      <Main lang="CH">按住作战设备的Shift进入低速模式。机体将减速，展开流形力场，将实际体积等效收缩至机体核心附近的圆环区域，您会在作战指示器上看到大致范围。</Main>
     </Line>
     <Line id="t0214" actor="system" displayName="舰载系统">
       <Main lang="CH">这将有助于您灵活躲避并穿越狭窄的弹幕缝隙。该模式下主炮会降低射速，主炮内部结构会自行变化，将每轮齐射合成一颗制导弹。副炮照常发射制导火箭。</Main>
     </Line>
     <Line id="t0215" actor="system" displayName="舰载系统">
-      <Main lang="CH" color="#FF6868">但要注意，流形力场只能抵消子弹带来的影响，并不能防止您与其他机体碰撞，所以请尽量避开。</Main>
+      <Main lang="CH" color="#FF6868">但要注意，流形力场只能抵消子弹带来的冲击影响，并不能防止您与其他机体碰撞，所以请尽量避开。</Main>
     </Line>
     <Line id="t0216" actor="pilot" displayName="飞行员">
-      <Main lang="CH">我们以前的基地就有特化机体，专门用来干这种事，在课本上应该叫"宇宙手术刀"。不过确实不是常见的作战方式，以前跟那帮人出任务，虽然很可靠，但看得我也心惊胆战。</Main>
+      <Main lang="CH">我们以前的基地就有特化机体，专门用来干这种事，在课本上应该叫"宇宙手术刀"。不过确实不是常见的作战方式，跟那帮人出任务，虽然很可靠，但看得我也心惊胆战。</Main>
     </Line>
     <Line id="t0217" actor="system" displayName="舰载系统">
       <Main lang="CH">(检索数据库)确实存在联盟官方记录证明您的旧基地有这样的机体，但我们的基地没有，所以还请小心。</Main>
@@ -599,7 +599,7 @@
   <Scene id="FirstCombatClear" bgm="Pause">
     <Background overlay="true"/>
     <Narration id="r0001">
-      <Main lang="CH">面对迎面而来的弹幕，飞行员下意识地动用了之前在训练场里面使用的消弹功能，但子弹竟然真的消除了</Main>
+      <Main lang="CH">面对迎面而来的弹幕，飞行员下意识地动用了之前在训练场里面提到的消弹功能，但子弹竟然真的消除了</Main>
     </Narration>
     <Line id="r0002" actor="pilot">
       <Main lang="CH">(刚才那一下怎么回事……还有怎么感觉反应一瞬间慢了一下？新基地的“新型实验内容”，该不会……)</Main>
@@ -638,7 +638,7 @@
       <Main lang="CH" color="#FF6868" size="55">警告，机体严重损毁，启动保护程序。</Main>
     </Line>
     <Line id="r0002" actor="system" displayName="舰载系统">
-      <Main lang="CH" color="#FF6868" size="50">正在对齐训练场基地坐标，开始回收……</Main>
+      <Main lang="CH" color="#FF6868" size="50">正在对齐基地坐标，开始紧急回收……</Main>
     </Line>
   </Scene>
   <Scene id="PriestessSignal" bgm="Eclipse">
@@ -662,15 +662,15 @@
       <Main lang="CH">那就是心理战，别接。</Main>
     </Line>
     <Line id="r0007" actor="system" displayName="舰载系统">
-      <Main lang="CH">无法拒绝。信号已经绕过了系统防火墙，正在紧急关闭相关设备。</Main>
+      <Main lang="CH">拦截失败，信号已经绕过了系统防火墙，正在紧急关闭相关设备。</Main>
     </Line>
     <Narration id="r0008">
-      <Main lang="CH">就在飞行员想手动关闭通讯设备的时候，一段信号已经隔空窜了进来</Main>
+      <Main lang="CH">就在飞行员想手动关闭设备的时候，一段信号已经隔空窜了进来</Main>
     </Narration>
     <Show actor="priestess" slot="1" portrait="UI_item/Priestess/Priestess_EyesOpenSmile" duration="2"/>
     <Line id="r0009" actor="priestess" displayName="???">
       <Main lang="CH">??? … ???</Main>
-      <Sub lang="CH" label="舰载译文">解析失败。已保存原始波形。</Sub>
+      <Sub lang="CH" label="舰载译文">解析失败，已保存原始波形。</Sub>
     </Line>
     <Line id="r0010" actor="pilot" displayName="飞行员">
       <Main lang="CH">(……敲门的，要么是邻居，要么是来拆门的)</Main>
@@ -690,16 +690,16 @@
       <Main lang="CH">并未检测到实体，共鸣框架也处于断电模式。另外，之前的异常信号似乎影响到了本机的防御系统，现在已从异常关闭状态恢复正常。</Main>
     </Line>
     <Line id="r0015" actor="pilot" displayName="飞行员">
-      <Main lang="CH">(同步过载？……不对，刚才只用过几次，数值在安全线内)</Main>
+      <Main lang="CH">(同步过载？……不对，数值在安全线内)</Main>
     </Line>
     <Line id="r0016" actor="pilot" displayName="飞行员">
-      <Main lang="CH">草，刚才的一瞬我的头怎么这么疼？</Main>
+      <Main lang="CH">操，刚才一瞬间我的头怎么这么疼？</Main>
     </Line>
     <Line id="r0017" actor="system" displayName="舰载系统">
       <Main lang="CH">检测到之前的信号正在减弱，是否尝试联系？虽然我会建议您在陌生星域尽量保持无线电静默，这是手册和前文明的经历共同总结的。</Main>
     </Line>
     <Narration id="r0018">
-      <Main lang="CH">周围静的只能听见飞行员的心跳声，他产生了前所未有的犹豫</Main>
+      <Main lang="CH">周围静得只能听见飞行员的心跳声，他产生了前所未有的犹豫</Main>
     </Narration>
     <Line id="r0019" actor="pilot" displayName="飞行员">
       <Main lang="CH">(这种频段，说不定是失真的求救信号，看着也不像外星域敌人，他们要攻击也不会搞这种小把戏。如果是所谓“外星人”，我好歹还算个旧时代继承而来的唯物主义者)</Main>
@@ -736,7 +736,7 @@
       <Sub lang="CH" label="舰载译文">只差一个字母，真巧……但你不是他。</Sub>
     </Line>
     <Line id="r0027" actor="pilot" displayName="飞行员">
-      <Main lang="CH">(这个人怎么自言自语)你是谁，你从哪个星域来的，你的目的地在哪？</Main>
+      <Main lang="CH">(这个人怎么自言自语？)你是谁，你从哪个星域来的，你的目的地在哪？</Main>
       <Sub lang="EO" label="系统发出">Kiu vi estas, el kiu stelsektoro vi venas, kaj kie estas via celloko?</Sub>
     </Line>
     <Show actor="priestess" slot="1" portrait="UI_item/Priestess/Priestess_EyesOpenSmile"/>
@@ -756,7 +756,7 @@
       <Main lang="CH">飞行员握着通讯器的手抖了一下。</Main>
     </Narration>
     <Line id="r0032" actor="pilot" displayName="飞行员">
-      <Main lang="CH">(没有船，没有发信机，但却能在宇宙中发通讯？这位又是个什么神仙，难不成是幽灵？但至少目前没有什么威胁性……)</Main>
+      <Main lang="CH">(没有船，没有发信机，但却能在宇宙中发通讯？这位又是个什么神仙，还能是幽灵不成？)</Main>
     </Line>
     <Line id="r0033" actor="pilot" displayName="飞行员">
       <Main lang="CH">这种语言……是什么。为什么选它？我几乎从未在联盟中见过有人使用。</Main>
@@ -787,7 +787,7 @@
     </Line>
     <Line id="r0041" actor="priestess" displayName="Priestess">
       <Main lang="EO">Homoj venis kaj foriris. Tabuloj ŝanĝiĝis. La nomo restis.</Main>
-      <Sub lang="CH" label="舰载译文">人来人往，船板换了一茬又一茬。名字留着。</Sub>
+      <Sub lang="CH" label="舰载译文">人来人往，船板换了一茬又一茬，名字却留着。</Sub>
     </Line>
     <Line id="r0042" actor="pilot" displayName="飞行员">
       <Main lang="CH">(每一块板都换过了，名字没换……这不是那个很老的说法吗，船板一块块换完，还算不算原来那条船。军校宿舍熄灯以后，经常有人聊这个)</Main>
@@ -881,7 +881,7 @@
       <Sub lang="CH" label="舰载译文">我还有个请求：如果见到 Oracle，告诉他，船还在航行，我还在呼叫，我会永远等着他。</Sub>
     </Line>
     <Line id="r0066" actor="pilot" displayName="飞行员">
-      <Main lang="CH">(哈，这一段回去简直可以写成小说了……)</Main>
+      <Main lang="CH">(哈，这一段回去简直可以写成故事集了……)</Main>
     </Line>
     <Line id="r0067" actor="pilot" displayName="飞行员">
       <Main lang="CH">好的，女士。你如果一直待在这片星域，后面如果我执勤途中顺路经过，有消息我会回来告诉你。我们的古文明有句名言：一言既出……</Main>
@@ -916,11 +916,11 @@
     <WaitClick id="r0001"/>
     <ClearStamp/>
     <Narration id="r0002">
-      <Main lang="CH">第二波战机全灭，随之而来的又是沉寂。飞行员选择绕开前方航路继续前行</Main>
+      <Main lang="CH">第二波战机全灭，随之而来的又是一片沉寂。飞行员选择绕开前方航路继续前行</Main>
     </Narration>
     <Background resource="StoryBgImg/Door_Ajar"/>
     <Narration id="r0003">
-      <Main lang="CH">一段时间后，他们赫然发现一扇挂着铜把手的老式木质双开门静静悬在真空里。门缝里漏出暖红色的微光，但再往里看就是一片漆黑</Main>
+      <Main lang="CH">一段时间后，他的前方赫然出现了一扇挂着铜把手的老式木质双开门，就那么安静地悬在真空里。门缝里漏出暖红色的微光，但再往里看就是一片漆黑</Main>
     </Narration>
     <Line id="r0004" actor="system" displayName="舰载系统">
       <Main lang="CH">前方检测到一股神秘的……(检索资料库)东方力量。</Main>
@@ -935,7 +935,7 @@
       <Main lang="CH">这是陷阱，不是什么斗兽场。</Main>
     </Line>
     <Line id="r0008" actor="system" displayName="舰载系统">
-      <Main lang="CH">旧电影里的上将也这么说。不过陷阱通常不挂门牌，也不散发红茶与铁锈的味道。</Main>
+      <Main lang="CH">旧娱乐作品里的上将也这么说。不过陷阱通常不挂门牌，也不散发红茶与铁锈的味道。</Main>
     </Line>
     <Narration id="r0009">
       <Main lang="CH">门被推开一条缝。一个戴着白色荷叶边睡帽、背后张着两扇挂满七彩结晶的奇怪翅膀的金发少女探出头来。</Main>
@@ -970,16 +970,16 @@
       <Main lang="CH">我没有打开门，我打开的是导航，而且我刚刚才来到这里。我倒是想问问你，这里为什么凭空出现一道门？</Main>
       <Sub lang="JP" label="系统发出">俺は扉を開けていない。開いたのは航法画面だ。それに、ここに着いたばかりなんだ。むしろこっちが聞きたい。どうしてここに突然扉が現れたんだ？</Sub>
     </Line>
-    <Show actor="flandre" slot="1" portrait="UI_item/TouhouChara/Flandre_01_Neutral" offsetY="-60"/>
+    <Show actor="flandre" slot="1" portrait="UI_item/TouhouChara/Flandre_06_Serious" offsetY="-60"/>
     <Line id="r0018" actor="flandre" displayName="???">
       <Main lang="JP">私にも分からないわ。ここは私の家なの。ちゃんと部屋にいたのに、扉を開けたらあなたがいたのよ。</Main>
-      <Sub lang="CH" label="舰载译文">我也不清楚，这里本来是我家，我待的好好的，一开门就见到你了。</Sub>
+      <Sub lang="CH" label="舰载译文">我也不清楚，这里本来是我家，我待得好好的，一开门就见到你了。</Sub>
     </Line>
     <Line id="r0019" actor="pilot" displayName="飞行员">
       <Main lang="CH">孩子，你叫什么名字？我的名字是ORAKLE。</Main>
       <Sub lang="JP" label="系统发出">お嬢ちゃん、名前は？ 俺はORAKLEだ。</Sub>
     </Line>
-    <Show actor="flandre" slot="1" portrait="UI_item/TouhouChara/Flandre_15_Smug" offsetY="-60"/>
+    <Show actor="flandre" slot="1" portrait="UI_item/TouhouChara/Flandre_01_Neutral" offsetY="-60"/>
     <Line id="r0020" actor="flandre" displayName="???">
       <Main lang="JP">フランドール・スカーレット。長かったらフランでいいわ。</Main>
       <Sub lang="CH" label="舰载译文">芙兰朵露·斯卡蕾特。嫌长的话，叫芙兰就行。</Sub>
@@ -1009,11 +1009,11 @@
       <Sub lang="CH" label="舰载译文">小气鬼——那我拆开看看总行吧？过会儿会装回去的。大概。</Sub>
     </Line>
     <Line id="r0027" actor="pilot" displayName="飞行员">
-      <Main lang="CH">更不行。</Main>
+      <Main lang="CH">那更不行了。</Main>
       <Sub lang="JP" label="系统发出">それはもっと駄目だ。</Sub>
     </Line>
     <Narration id="r0028">
-      <Main lang="CH">飞行员随手确认了飞船舱门状态，已全部锁紧</Main>
+      <Main lang="CH">谈话期间，飞行员顺便确认了飞船舱门状态，已全部锁紧</Main>
     </Narration>
     <Show actor="flandre" slot="1" portrait="UI_item/TouhouChara/Flandre_10_Worried" offsetY="-60"/>
     <Line id="r0029" actor="flandre" displayName="芙兰朵露">
@@ -1021,7 +1021,7 @@
       <Sub lang="CH" label="舰载译文">喂，你所处的外面的世界，是什么地方？会下雨吗？姐姐大人总说下雨天不许出门，因为讨厌流动的水嘛。</Sub>
     </Line>
     <Line id="r0030" actor="pilot" displayName="飞行员">
-      <Main lang="CH">这里只有真空，不下雨。也没有流水。</Main>
+      <Main lang="CH">这里只有真空，不下雨，也没有流水。</Main>
       <Sub lang="JP" label="系统发出">ここは真空だ。雨は降らないし、流れる水もない。</Sub>
     </Line>
     <Show actor="flandre" slot="1" portrait="UI_item/TouhouChara/Flandre_03_Smile" offsetY="-60"/>
@@ -1056,7 +1056,7 @@
       <Sub lang="CH" label="舰载译文">公主，请别那么激动，我们还不知道前方的宇宙是不是我们熟悉的那片。</Sub>
     </Line>
     <Line id="r0040" actor="radio" displayName="???">
-      <Main lang="JP">あなや、ただ見まほしかりつるのみ。一足踏み出でて試みむ……あっ、えーりん！ えーりん！ 助けてえーりん！</Main>
+      <Main lang="JP">あなや、ただ見まほしかりつるのみ。一足踏み出でて試みむ……あっ、えーりん！ えーりん！ 助けて！</Main>
       <Sub lang="CH" label="舰载译文">哎呀，我就是好奇看一下嘛，踏一步出去试试——??！??！救救我！</Sub>
     </Line>
     <Line id="r0041" actor="radio" displayName="???">
@@ -1064,20 +1064,20 @@
       <Sub lang="CH" label="舰载译文">公主小心……哎呀呀，我都说了这片宇宙的重力系数跟我们熟悉的不一样。不过看您这样子，倒也没什么大碍。</Sub>
     </Line>
     <Line id="r0042" actor="system" displayName="舰载系统">
-      <Main lang="CH">监听到三次连续呼名，按联军手册标准，标识为求救。</Main>
+      <Main lang="CH">监听到多次连续呼名，按联军手册标准，标识为求救。</Main>
     </Line>
     <Line id="r0043" actor="pilot" displayName="飞行员">
       <Main lang="CH">门后面还有高手？谁家的构造这么神奇？</Main>
     </Line>
     <Narration id="r0044">
-      <Main lang="CH">此时，飞行员突然注意到，小女孩的旁边不远处，停着几架大型战机。这明显不是之前他遇到的那些低级机体，更像是大规模作战用的</Main>
+      <Main lang="CH">此时，飞行员突然注意到，小女孩(疑似吸血鬼)的旁边不远处，停着几架大型战机。这明显不是之前他遇到的那些低级机体，更像是大规模作战用的支援母舰</Main>
     </Narration>
     <Narration id="r0045">
       <Main lang="CH">但奇怪的是，那些机体只是停留悬浮在空中，并没有任何攻击迹象</Main>
     </Narration>
     <Line id="r0046" actor="pilot" displayName="飞行员">
-      <Main lang="CH">对了，那三架机器怎么全停在你后面不动了？刚刚我还被他们的人追着。</Main>
-      <Sub lang="JP" label="系统发出">ところで、あの三機の機械はどうしてそっちに並んで動かないんだ？ さっきまで俺を追ってたのに。</Sub>
+      <Main lang="CH">对了，那几架机器怎么全停在你后面不动了？刚刚我还被他们的人追着。</Main>
+      <Sub lang="JP" label="系统发出">ところで、あの機械はどうしてそっちに並んで動かないんだ？ さっきまで俺を追ってたのに。</Sub>
     </Line>
     <Show actor="flandre" slot="1" portrait="UI_item/TouhouChara/Flandre_05_EyesClosed" offsetY="-60"/>
     <Line id="r0047" actor="flandre" displayName="芙兰朵露">
@@ -1086,7 +1086,7 @@
     </Line>
     <Show actor="flandre" slot="1" portrait="UI_item/TouhouChara/Flandre_15_Smug" offsetY="-60"/>
     <Narration id="r0048">
-      <Main lang="CH">说罢，她抬起右手，对着真空虚虚一握。一架废机残骸像易拉罐一样悄无声息地瘪成了废铁</Main>
+      <Main lang="CH">说罢，小女孩(疑似吸血鬼)抬起右手，对着真空虚虚一握。一架废机残骸像易拉罐一样悄无声息地瘪成了废铁</Main>
     </Narration>
     <Line id="r0049" actor="pilot" displayName="飞行员">
       <Main lang="CH">(擦了擦手上冒的冷汗)把舱门再锁一遍。</Main>
@@ -1102,7 +1102,7 @@
     <Hide actor="flandre" duration="0.5"/>
     <Background resource="StoryBgImg/Flandre_FourOfAKind"/>
     <Narration id="r0052">
-      <Main lang="CH">她的身影忽然一分为四，四个一模一样的少女同时歪头笑了起来。</Main>
+      <Main lang="CH">她的身影忽然一分为四，四个一模一样的少女同时歪头笑了起来。同时，远处的机体不再静止，开始缓慢的启动</Main>
     </Narration>
     <Line id="r0053" actor="system" displayName="舰载系统">
       <Main lang="CH">检索到旧纸牌娱乐：同点数四张称为“四条”，牌型极强。</Main>
@@ -1115,7 +1115,7 @@
       <Sub lang="JP" label="系统发出">待ってくれ、道を間違えただけなんだ！ すみません、すみません！</Sub>
     </Line>
     <Narration id="r0056">
-      <Main lang="CH">她抬手，掌心里出现了一把与她身形不符的，带着火焰的大剑</Main>
+      <Main lang="CH">她抬手，掌心里出现了一把与她身形不符的，带着火焰的大剑。身后的机体似乎逐渐开始散发出能量波动</Main>
     </Narration>
     <Line id="r0057" actor="flandre" displayName="芙兰朵露">
       <Main lang="JP">さっき、あんなに上手によけたでしょう？ じゃあ、どこまで持つか見せてよ。……だって、あなたが、コンティニュー出来ないのさ！</Main>
@@ -1126,7 +1126,7 @@
       <Sub lang="CH" label="舰载译文">啊，今天她把那句话说出来了呢。</Sub>
     </Line>
     <Line id="r0059" actor="system" displayName="舰载系统">
-      <Main lang="CH">视觉检索结果：古老神话中的一件兵器，名称字面是“树枝”，实际上为一把剑。</Main>
+      <Main lang="CH">已调用视觉检索，结果显示为古老神话中的一件兵器，名称字面是“树枝”，实际上为一把剑。</Main>
     </Line>
     <Line id="r0060" actor="pilot" displayName="飞行员">
       <Main lang="CH">一根着火的树枝/剑？</Main>
@@ -1138,14 +1138,14 @@
       <Main lang="CH">这算什么建议？！</Main>
     </Line>
     <Line id="r0063" actor="system" displayName="舰载系统">
-      <Main lang="CH">已识别到炮口能量波动。从她的笑容看，她打算用行动补充说明。</Main>
+      <Main lang="CH">已识别到炮口能量聚合。从她的笑容看，她打算用行动补充说明。</Main>
     </Line>
   </Scene>
   <Scene id="EmergencyRescue" bgm="Pause">
     <Background overlay="true"/>
     <!-- EXTRA 09 借来的一秒。救援立即演出，避免致命伤时新增一次等待。 -->
     <Narration id="r0001">
-      <Main lang="CH">漫天弹幕如同潮水一般袭来，飞行员连续使用力场消弹，精神已经逐渐支撑不住。他绝望的看着正中间射过来的那一批散射弹，仿佛在宣判自己的命运</Main>
+      <Main lang="CH">漫天弹幕如同潮水一般袭来，即使是久经前线的飞行员也未曾见过如此绝景，且连续的消弹使得他的精神消耗越来越大。那一排排射过来的散射弹，仿佛在宣判他的命运</Main>
     </Narration>
     <Narration id="r0002">
       <Main lang="CH">就在子弹即将击碎驾驶舱的玻璃时，突然一瞬间，整个世界仿佛僵住了，一动不动</Main>
@@ -1177,13 +1177,13 @@
       <Sub lang="CH" label="舰载译文">稍微借您一点时间。那孩子太贪玩而且玩的太过了，作为惩罚，让她见识一下您的技术吧。</Sub>
     </Line>
     <Narration id="r0010">
-      <Main lang="CH">时间恢复，致死弹幕擦着机翼掠过。</Main>
+      <Main lang="CH">时间恢复，致死弹幕擦着机翼掠过</Main>
     </Narration>
     <Line id="r0011" actor="system" displayName="舰载系统">
       <Main lang="CH">检测到异常位移，异常日志：上一秒钟凭空缺失。</Main>
     </Line>
     <Narration id="r0012">
-      <Main lang="CH">飞行员只觉一阵头晕，大脑灌铅似的沉重</Main>
+      <Main lang="CH">意识恢复过来的飞行员只觉一阵头晕，大脑灌铅似的沉重</Main>
     </Narration>
     <Line id="r0013" actor="pilot" displayName="飞行员">
       <Main lang="CH">先别记录，那一秒我不太想要……还有，刚才那个“The World”，我是不是在老动画片里面听过……</Main>
@@ -1201,7 +1201,7 @@
     <Narration id="r0001">
       <Main lang="CH">战机全数爆炸。停火后，芙兰蹲在门槛边，好奇的查看着一片飘回来的战机漆片</Main>
     </Narration>
-    <Show actor="flandre" slot="2" portrait="UI_item/TouhouChara/Flandre_03_Smile" offsetY="-60"/>
+    <Show actor="flandre" slot="1" portrait="UI_item/TouhouChara/Flandre_03_Smile" offsetY="-60"/>
     <Line id="r0002" actor="flandre" displayName="芙兰朵露">
       <Main lang="JP">なあんだ、この鉄の塊、そんなに硬くないのね。……でも、さっきのよけ方、ちょっとかっこよかったわ。</Main>
       <Sub lang="CH" label="舰载译文">看来这些铁皮疙瘩也就这样嘛，感觉也不怎么硬啊。你刚才的躲避动作倒是挺帅的。</Sub>
@@ -1238,14 +1238,14 @@
       <Sub lang="CH" label="舰载译文">结果我就看到一大堆这样的铁皮在外面飞，其中的一些还特别吵，我就让它们安静了。直到刚刚这个家伙过来，我看他这个铁皮箱子挺有意思，就陪他玩了一下而已嘛。</Sub>
     </Line>
     <Narration id="r0010">
-      <Main lang="CH">自称咲夜的女仆无奈的叹了口气</Main>
+      <Main lang="CH">自称咲夜的女仆无奈地叹了口气</Main>
     </Narration>
     <Show actor="sakuya" slot="0" portrait="UI_item/TouhouChara/Sakuya_14_Resigned" offsetY="-60"/>
     <Line id="r0011" actor="sakuya" displayName="咲夜">
       <Main lang="JP">はあ……また後片付けが増えてしまいました。壊されたものは、数も大きさも、なかなかのものですね。罰として、後ほど妹様にもお片付けを手伝っていただきます。</Main>
       <Sub lang="CH" label="舰载译文">唉，这下又要收拾烂摊子了。这弄坏的东西可不少，也不小啊。作为惩罚，请二小姐等会也来帮忙清理一下吧。</Sub>
     </Line>
-    <Show actor="flandre" slot="2" portrait="UI_item/TouhouChara/Flandre_15_Smug" offsetY="-60"/>
+    <Show actor="flandre" slot="2" portrait="UI_item/TouhouChara/Flandre_10_Worried" offsetY="-60"/>
     <Line id="r0012" actor="flandre" displayName="芙兰朵露">
       <Main lang="JP">えー、握り潰すのは得意だけど、お片付けは苦手なのに。</Main>
       <Sub lang="CH" label="舰载译文">诶~捏碎我最拿手，但收拾我可不会啊。</Sub>
@@ -1377,7 +1377,7 @@
     <Narration id="r0045">
       <Main lang="CH">其中一位女士摇着折扇、穿着十二单服饰，形似公主；另一位女士扎着银发长辫，穿着护士装，却又带着弓箭</Main>
     </Narration>
-    <Show actor="kaguya" slot="2" portrait="UI_item/TouhouChara/Kaguya_15_Smug" duration="1"/>
+    <Show actor="kaguya" slot="2" portrait="UI_item/TouhouChara/Kaguya_03_Smile" duration="1"/>
     <Line id="r0046" actor="kaguya" displayName="???">
       <Main lang="JP">客人の来意も明らかとなりぬれば、今は胸襟を開きて語らふべき折なり。われは蓬莱山輝夜と申す。</Main>
       <Sub lang="CH" label="舰载译文">既然客人的来意也查明了，我想现在应该可以打开天窗说亮话了。您好，我是蓬莱山辉夜。</Sub>
@@ -1468,7 +1468,7 @@
       <Main lang="CH">我发誓，绝不是故意入侵你们的地盘，我也不知道这扇莫名其妙飘在真空中的门会连接到你们这。</Main>
       <Sub lang="JP" label="系统发出">誓って、あなた方の領地に侵入するつもりはなかった。真空に浮かんでいたこの奇妙な扉が、ここに繋がっているとは知らなかったんだ。</Sub>
     </Line>
-    <Show actor="flandre" slot="1" portrait="UI_item/TouhouChara/Flandre_03_Smile" offsetY="-60"/>
+    <Show actor="flandre" slot="1" portrait="UI_item/TouhouChara/Flandre_01_Neutral" offsetY="-60"/>
     <Line id="r0069" actor="flandre" displayName="芙兰朵露">
       <Main lang="JP">ここは紅魔館。私とお姉様は、もともとここに住んでるの。種族は吸血鬼。それに、あなたの言う「友軍」なんて、見たことないわ。</Main>
       <Sub lang="CH" label="舰载译文">这里是红魔馆，我和姐姐本来就住在这。种族是吸血鬼，而且我也没见过你的什么“友军”哦。</Sub>
@@ -1577,7 +1577,7 @@
       <Main lang="CH">像之前一样，把星图和非隐私数据发出去。</Main>
     </Line>
     <Line id="r0096" actor="system" displayName="舰载系统">
-      <Main lang="CH">收到。已发送。</Main>
+      <Main lang="CH">收到，已发送。</Main>
     </Line>
     <Show actor="eirin" slot="0" portrait="UI_item/TouhouChara/Eirin_01_Neutral"/>
     <Line id="r0097" actor="eirin" displayName="永琳">
@@ -1600,7 +1600,7 @@
     </Line>
     <Show actor="sakuya" slot="1" portrait="UI_item/TouhouChara/Sakuya_02_Speaking" offsetY="-60"/>
     <Line id="r0101" actor="sakuya" displayName="咲夜">
-      <Main lang="JP">接縫の出口は割り出せました。お客様、再調整をお試しくださいませ。</Main>
+      <Main lang="JP">継ぎ目の出口は割り出せました。お客様、再調整をお試しくださいませ。</Main>
       <Sub lang="CH" label="舰载译文">接缝的出口已经算出来了。客人您试试重新校准一下。</Sub>
     </Line>
     <Narration id="r0102">
@@ -1672,7 +1672,7 @@
       <Main lang="CH">……</Main>
     </Narration>
     <Narration id="r0121">
-      <Main lang="CH">任务圆满的结束了，在大部队集体准备折跃回基地的途中...</Main>
+      <Main lang="CH">支援任务圆满地结束了。在大部队集体准备折跃回基地的途中...</Main>
     </Narration>
     <Line id="r0122" actor="pilot" displayName="飞行员">
       <Main lang="CH">把之前那条异常频段留着。要是再有人找Oracle，或者他直接就这么叫呼号，直接接进来。</Main>
@@ -1693,7 +1693,7 @@
       <Main lang="CH">蛤蛤，这次的经历足够让我退休后成为星际著名作家了。</Main>
     </Line>
     <Line id="r0128" actor="system" displayName="舰载系统">
-      <Main lang="CH">检测到战区总部刚刚发布了公告，大概率要根据服役年龄延长退休，按照档案您可能不会这么快就能……</Main>
+      <Main lang="CH">检测到战区总部之前发布了公告，大概率要根据服役年龄延长退休，按照档案您可能不会这么快就能……</Main>
     </Line>
     <Line id="r0129" actor="pilot" displayName="飞行员">
       <Main lang="CH">WHAT THE ***********</Main>
